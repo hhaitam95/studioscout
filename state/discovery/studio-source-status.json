@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T13:04:05+00:00",
-  "discovery_state_updated_at": "2026-11-29T13:02:58.841335+00:00",
-  "workflow_run_id": "46263487282",
-  "workflow_run_number": "252",
-  "workflow_commit": "a3480a4361f89dd74765736192aa87be4d97221f",
+  "updated_at": "2026-11-29T13:55:28+00:00",
+  "discovery_state_updated_at": "2026-11-29T13:54:43.472229+00:00",
+  "workflow_run_id": "46267910503",
+  "workflow_run_number": "253",
+  "workflow_commit": "c8d65a89016c8ca15b13cf6b7ae652d072e0b8d4",
   "igdb_enabled": true,
   "source_count": 7,
   "enabled_source_count": 7,
@@ -60,7 +60,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-28T22:11:11.374112+00:00",
-      "last_success_at": "2026-11-29T12:47:17.005793+00:00",
+      "last_success_at": "2026-11-29T13:54:43.128951+00:00",
       "next_retry_at": null
     },
     "wikidata_game_developer_credits": {
@@ -270,7 +270,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-24T05:17:08.610271+00:00",
-      "last_success_at": "2026-11-29T12:49:57.222565+00:00",
+      "last_success_at": "2026-11-29T13:34:15.595581+00:00",
       "next_retry_at": null
     }
   }
