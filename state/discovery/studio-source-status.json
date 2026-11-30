@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T22:13:39+00:00",
-  "discovery_state_updated_at": "2026-11-29T22:12:43.854411+00:00",
-  "workflow_run_id": "46314336223",
-  "workflow_run_number": "255",
-  "workflow_commit": "c58faffaca34fbab72c80d738512b224219cb981",
+  "updated_at": "2026-11-30T03:22:08+00:00",
+  "discovery_state_updated_at": "2026-11-30T03:20:56.626632+00:00",
+  "workflow_run_id": "46344098448",
+  "workflow_run_number": "256",
+  "workflow_commit": "98333d1ed1e51d1997c079e5a29f9646fb4d4470",
   "igdb_enabled": true,
   "source_count": 7,
   "enabled_source_count": 7,
@@ -12,19 +12,19 @@
   "candidate_pool_size": 23179,
   "candidate_due_counts": {
     "queued": 1,
-    "retry": 475,
+    "retry": 1047,
     "no_route": 0,
     "needs_review": 0
   },
-  "candidate_due_total": 476,
+  "candidate_due_total": 1048,
   "identity_review_queue_count": 5319,
   "candidate_status_counts": {
     "queued": 1,
-    "retry": 5011,
-    "needs_review": 7410,
+    "retry": 5012,
+    "needs_review": 7408,
     "no_route": 10388,
     "published": 141,
-    "duplicate": 113,
+    "duplicate": 114,
     "excluded": 115
   },
   "sources": {
@@ -60,17 +60,17 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-29T21:17:08.242896+00:00",
-      "last_success_at": "2026-11-29T22:03:39.940878+00:00",
+      "last_success_at": "2026-11-30T03:20:13.649108+00:00",
       "next_retry_at": null
     },
     "wikidata_game_developer_credits": {
       "label": "Wikidata: organizations credited as video-game developers",
       "enabled": true,
-      "cycle": 135,
-      "empty_complete_passes": 122,
+      "cycle": 136,
+      "empty_complete_passes": 123,
       "saturated": true,
       "last_pass_status": "saturated",
-      "last_pass_completed_at": "2026-11-28T14:56:12.429691+00:00",
+      "last_pass_completed_at": "2026-11-30T03:20:56.620713+00:00",
       "new_candidate_entities_last_pass": 0,
       "verified_routes_last_pass": 0,
       "incomplete_candidates_last_pass": 0,
@@ -79,20 +79,20 @@
       "candidate_status_counts": {},
       "candidate_reason_counts": {},
       "candidate_due_counts": {},
-      "consecutive_failures": 7,
-      "last_error": "RuntimeError: Wikidata batch failed safely: TimeoutError",
+      "consecutive_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-11-29T20:58:49.691246+00:00",
-      "last_success_at": "2026-11-28T14:44:13.391768+00:00",
-      "next_retry_at": "2026-11-29T22:58:49.691265+00:00"
+      "last_success_at": "2026-11-30T03:11:15.696117+00:00",
+      "next_retry_at": null
     },
     "wikidata_video_game_companies": {
       "label": "Wikidata: video-game company entities",
       "enabled": true,
-      "cycle": 166,
-      "empty_complete_passes": 164,
+      "cycle": 167,
+      "empty_complete_passes": 165,
       "saturated": true,
       "last_pass_status": "saturated",
-      "last_pass_completed_at": "2026-11-29T22:12:43.848306+00:00",
+      "last_pass_completed_at": "2026-11-30T03:20:56.620713+00:00",
       "new_candidate_entities_last_pass": 0,
       "verified_routes_last_pass": 0,
       "incomplete_candidates_last_pass": 0,
@@ -104,7 +104,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-21T02:36:55.240087+00:00",
-      "last_success_at": "2026-11-29T22:04:47.059329+00:00",
+      "last_success_at": "2026-11-30T03:03:25.515785+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_industry": {
@@ -135,11 +135,13 @@
         "portfolio_or_company_content_exclusion": 8,
         "relevant_career_page_unavailable": 4
       },
-      "candidate_due_counts": {},
+      "candidate_due_counts": {
+        "retry": 54
+      },
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-20T19:05:20.657906+00:00",
-      "last_success_at": "2026-11-29T22:05:55.807773+00:00",
+      "last_success_at": "2026-11-30T03:04:34.190048+00:00",
       "next_retry_at": null
     },
     "gamedevmap": {
@@ -159,18 +161,18 @@
         "no_route": 6738,
         "published": 117,
         "retry": 990,
-        "needs_review": 292,
-        "duplicate": 86,
+        "needs_review": 291,
+        "duplicate": 87,
         "excluded": 43
       },
       "candidate_reason_counts": {
         "no_explicit_speculative_route_found": 6738,
         "unspecified": 117,
         "robots-disallowed": 725,
-        "candidate_without_direct_game_development_evidence_on_official_site": 243,
-        "explicit_route_text_without_a_detectable_submission_method": 33,
+        "candidate_without_direct_game_development_evidence_on_official_site": 246,
+        "explicit_route_text_without_a_detectable_submission_method": 29,
         "http-status": 195,
-        "official_domain_already_in_directory": 86,
+        "official_domain_already_in_directory": 87,
         "portfolio_or_company_content_exclusion": 41,
         "non-public-host-or-dns-failure": 59,
         "response-too-large": 8,
@@ -187,7 +189,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-08T10:07:45.439016+00:00",
-      "last_success_at": "2026-11-29T22:07:06.619818+00:00",
+      "last_success_at": "2026-11-30T03:05:42.352984+00:00",
       "next_retry_at": null
     },
     "igdb_companies": {
@@ -229,13 +231,13 @@
         "unexpected-content-type": 1
       },
       "candidate_due_counts": {
-        "retry": 473,
+        "retry": 985,
         "queued": 1
       },
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": null,
-      "last_success_at": "2026-11-29T22:07:07.230237+00:00",
+      "last_success_at": "2026-11-30T03:05:43.793882+00:00",
       "next_retry_at": null
     },
     "scottish_games_industry": {
@@ -264,11 +266,13 @@
         "http-status": 2,
         "relevant_career_page_unavailable": 1
       },
-      "candidate_due_counts": {},
+      "candidate_due_counts": {
+        "retry": 6
+      },
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-24T05:17:08.610271+00:00",
-      "last_success_at": "2026-11-29T21:51:10.893313+00:00",
+      "last_success_at": "2026-11-30T03:07:43.384537+00:00",
       "next_retry_at": null
     }
   }

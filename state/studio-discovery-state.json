@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-29T22:12:43.854411+00:00",
+  "updated_at": "2026-11-30T03:20:56.626632+00:00",
   "feed_cursors": {
-    "wikidata_video_game_developers": "",
+    "wikidata_video_game_developers": "Q116838691",
     "wikidata_game_developer_credits": "",
     "wikidata_video_game_companies": "",
-    "gamedevmap": "8601",
-    "wikidata_video_game_industry": "",
-    "igdb_companies": "51999",
-    "scottish_games_industry": ""
+    "gamedevmap": "8701",
+    "wikidata_video_game_industry": "Q105221824",
+    "igdb_companies": "52320",
+    "scottish_games_industry": "200"
   },
   "feed_done": {
     "wikidata_video_game_developers": false,
@@ -19,8 +19,8 @@
     "igdb_companies": false,
     "scottish_games_industry": false
   },
-  "feed_index": 6,
-  "cycle": 166,
+  "feed_index": 1,
+  "cycle": 167,
   "cycle_additions": 1,
   "empty_cycles": 0,
   "saturated": false,
@@ -185309,11 +185309,11 @@
       "company_type": "Mobile",
       "status": "needs_review",
       "discovered_at": "2026-10-30T19:17:02.617289+00:00",
-      "checked_at": "2026-10-31T02:21:43.637374+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 1,
+      "checked_at": "2026-11-30T03:20:14.314278+00:00",
+      "next_check_at": "2026-12-30",
+      "attempts": 2,
       "cycle": 1,
-      "reason": "explicit_route_text_without_a_detectable_submission_method",
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site",
       "source_cycle": 2,
       "sources_seen": [
         "gamedevmap",
@@ -187934,11 +187934,11 @@
       "company_type": "Publisher",
       "status": "needs_review",
       "discovered_at": "2026-10-30T19:17:05.052364+00:00",
-      "checked_at": "2026-10-31T02:23:30.031810+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 1,
+      "checked_at": "2026-11-30T03:20:14.314306+00:00",
+      "next_check_at": "2026-12-30",
+      "attempts": 2,
       "cycle": 1,
-      "reason": "explicit_route_text_without_a_detectable_submission_method",
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site",
       "source_cycle": 2,
       "sources_seen": [
         "gamedevmap",
@@ -189084,13 +189084,13 @@
       "hq_city": "Stockholm",
       "country_code": "",
       "company_type": "Mobile",
-      "status": "needs_review",
+      "status": "duplicate",
       "discovered_at": "2026-10-30T19:17:05.052855+00:00",
-      "checked_at": "2026-10-31T02:24:05.843222+00:00",
+      "checked_at": "2026-11-30T03:20:14.314319+00:00",
       "next_check_at": "2026-11-30",
-      "attempts": 1,
+      "attempts": 2,
       "cycle": 1,
-      "reason": "explicit_route_text_without_a_detectable_submission_method",
+      "reason": "official_domain_already_in_directory",
       "source_cycle": 2,
       "sources_seen": [
         "gamedevmap",
@@ -190509,9 +190509,9 @@
       "company_type": "Mobile",
       "status": "needs_review",
       "discovered_at": "2026-10-30T19:17:06.073275+00:00",
-      "checked_at": "2026-10-31T02:24:51.081116+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 1,
+      "checked_at": "2026-11-30T03:20:14.314326+00:00",
+      "next_check_at": "2026-12-30",
+      "attempts": 2,
       "cycle": 1,
       "reason": "explicit_route_text_without_a_detectable_submission_method",
       "source_cycle": 2,
@@ -191790,9 +191790,9 @@
       "company_type": "Developer",
       "status": "needs_review",
       "discovered_at": "2026-10-30T19:17:06.073714+00:00",
-      "checked_at": "2026-10-31T02:25:30.034342+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 1,
+      "checked_at": "2026-11-30T03:20:14.314335+00:00",
+      "next_check_at": "2026-12-30",
+      "attempts": 2,
       "cycle": 1,
       "reason": "explicit_route_text_without_a_detectable_submission_method",
       "source_cycle": 2,
@@ -196660,9 +196660,9 @@
       "company_type": "Developer",
       "status": "needs_review",
       "discovered_at": "2026-10-30T19:17:09.810482+00:00",
-      "checked_at": "2026-10-31T02:29:36.230620+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 1,
+      "checked_at": "2026-11-30T03:20:14.314343+00:00",
+      "next_check_at": "2026-12-30",
+      "attempts": 2,
       "cycle": 1,
       "reason": "explicit_route_text_without_a_detectable_submission_method",
       "source_cycle": 2,
@@ -196884,9 +196884,9 @@
       "company_type": "Mobile",
       "status": "needs_review",
       "discovered_at": "2026-10-30T19:17:09.810561+00:00",
-      "checked_at": "2026-10-31T02:29:44.999507+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 1,
+      "checked_at": "2026-11-30T03:20:14.314351+00:00",
+      "next_check_at": "2026-12-30",
+      "attempts": 2,
       "cycle": 1,
       "reason": "verified_route_name_matches_existing_studio_but_domain_differs",
       "route": {
@@ -196900,6 +196900,7 @@
         ],
         "source_type": "official_company_site",
         "evidence_excerpt": "open application",
+        "development_evidence_excerpt": "Mobile game development",
         "work_model": "not_stated"
       },
       "source_cycle": 2,
@@ -205284,9 +205285,9 @@
       "company_type": "Developer",
       "status": "needs_review",
       "discovered_at": "2026-10-30T19:17:15.850878+00:00",
-      "checked_at": "2026-10-31T02:35:21.281514+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 1,
+      "checked_at": "2026-11-30T03:20:14.314358+00:00",
+      "next_check_at": "2026-12-30",
+      "attempts": 2,
       "cycle": 1,
       "reason": "explicit_route_text_without_a_detectable_submission_method",
       "source_cycle": 2,
@@ -205759,11 +205760,11 @@
       "company_type": "Mobile",
       "status": "needs_review",
       "discovered_at": "2026-10-30T19:17:15.851088+00:00",
-      "checked_at": "2026-10-31T02:35:54.286348+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 1,
+      "checked_at": "2026-11-30T03:20:14.314365+00:00",
+      "next_check_at": "2026-12-30",
+      "attempts": 2,
       "cycle": 1,
-      "reason": "explicit_route_text_without_a_detectable_submission_method",
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site",
       "source_cycle": 2,
       "sources_seen": [
         "gamedevmap"
@@ -220855,9 +220856,9 @@
       "company_type": "Developer",
       "status": "needs_review",
       "discovered_at": "2026-10-31T09:12:18.597130+00:00",
-      "checked_at": "2026-10-31T09:19:58.233224+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 1,
+      "checked_at": "2026-11-30T03:20:28.215408+00:00",
+      "next_check_at": "2026-12-30",
+      "attempts": 2,
       "cycle": 1,
       "reason": "explicit_route_text_without_a_detectable_submission_method",
       "source_id": "legacy_unattributed",
@@ -222571,11 +222572,11 @@
       "company_type": "Developer",
       "status": "needs_review",
       "discovered_at": "2026-10-31T09:13:27.941033+00:00",
-      "checked_at": "2026-10-31T09:20:56.062385+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 1,
+      "checked_at": "2026-11-30T03:20:28.215440+00:00",
+      "next_check_at": "2026-12-30",
+      "attempts": 2,
       "cycle": 1,
-      "reason": "explicit_route_text_without_a_detectable_submission_method",
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site",
       "source_id": "legacy_unattributed",
       "sources_seen": [
         "wikidata_video_game_developers",
@@ -223369,13 +223370,13 @@
       "hq_city": "",
       "country_code": "US",
       "company_type": "Developer",
-      "status": "needs_review",
+      "status": "retry",
       "discovered_at": "2026-10-31T09:14:35.845543+00:00",
-      "checked_at": "2026-10-31T09:21:27.331231+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 1,
+      "checked_at": "2026-11-30T03:20:28.215457+00:00",
+      "next_check_at": "2026-12-07",
+      "attempts": 2,
       "cycle": 1,
-      "reason": "explicit_route_text_without_a_detectable_submission_method",
+      "reason": "response-too-large",
       "source_id": "legacy_unattributed",
       "sources_seen": [
         "wikidata_video_game_developers",
@@ -234341,11 +234342,11 @@
       "company_type": "Developer",
       "status": "needs_review",
       "discovered_at": "2026-10-31T09:44:04.695506+00:00",
-      "checked_at": "2026-10-31T09:51:22.773331+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 1,
+      "checked_at": "2026-11-30T03:20:28.215469+00:00",
+      "next_check_at": "2026-12-30",
+      "attempts": 2,
       "cycle": 1,
-      "reason": "verified_route_name_matches_existing_studio_but_domain_differs",
+      "reason": "explicit_route_text_without_a_detectable_submission_method",
       "route": {
         "status": "verified",
         "application_url": "https://www.triangularpixels.com/jobs",
@@ -237375,11 +237376,11 @@
       "company_type": "Developer",
       "status": "needs_review",
       "discovered_at": "2026-10-31T09:55:48.019401+00:00",
-      "checked_at": "2026-10-31T10:03:30.429382+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 1,
+      "checked_at": "2026-11-30T03:20:28.215481+00:00",
+      "next_check_at": "2026-12-30",
+      "attempts": 2,
       "cycle": 1,
-      "reason": "verified_route_name_matches_existing_studio_but_domain_differs",
+      "reason": "explicit_route_text_without_a_detectable_submission_method",
       "route": {
         "status": "verified",
         "application_url": "https://www.stunlock.com/careers/",
@@ -243634,9 +243635,9 @@
       "company_type": "Developer",
       "status": "needs_review",
       "discovered_at": "2026-10-31T10:01:25.448011+00:00",
-      "checked_at": "2026-10-31T10:08:42.535443+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 1,
+      "checked_at": "2026-11-30T03:20:28.215493+00:00",
+      "next_check_at": "2026-12-30",
+      "attempts": 2,
       "cycle": 1,
       "reason": "explicit_route_text_without_a_detectable_submission_method",
       "source_id": "legacy_unattributed",
@@ -253025,9 +253026,9 @@
       "source_cycle": 20,
       "status": "retry",
       "discovered_at": "2026-11-02T10:07:37.787322+00:00",
-      "checked_at": "2026-11-23T00:12:41.946607+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 4,
+      "checked_at": "2026-11-30T03:20:28.215503+00:00",
+      "next_check_at": "2026-12-07",
+      "attempts": 5,
       "cycle": 20,
       "reason": "http-status"
     },
@@ -253137,9 +253138,9 @@
       "source_cycle": 20,
       "status": "retry",
       "discovered_at": "2026-11-02T10:15:41.556215+00:00",
-      "checked_at": "2026-11-23T00:12:41.946635+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 4,
+      "checked_at": "2026-11-30T03:20:28.215515+00:00",
+      "next_check_at": "2026-12-07",
+      "attempts": 5,
       "cycle": 20,
       "reason": "non-public-host-or-dns-failure"
     },
@@ -253204,9 +253205,9 @@
       "source_cycle": 20,
       "status": "retry",
       "discovered_at": "2026-11-02T10:15:41.556575+00:00",
-      "checked_at": "2026-11-23T00:12:41.946645+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 4,
+      "checked_at": "2026-11-30T03:20:34.827880+00:00",
+      "next_check_at": "2026-12-07",
+      "attempts": 5,
       "cycle": 20,
       "reason": "http-status"
     },
@@ -253270,9 +253271,9 @@
       "source_cycle": 20,
       "status": "retry",
       "discovered_at": "2026-11-02T10:15:41.556818+00:00",
-      "checked_at": "2026-11-23T00:12:41.946652+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 4,
+      "checked_at": "2026-11-30T03:20:34.827907+00:00",
+      "next_check_at": "2026-12-07",
+      "attempts": 5,
       "cycle": 20,
       "reason": "robots-disallowed"
     },
@@ -253314,9 +253315,9 @@
       "source_cycle": 20,
       "status": "retry",
       "discovered_at": "2026-11-02T10:19:08.759139+00:00",
-      "checked_at": "2026-11-23T00:12:41.946657+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 4,
+      "checked_at": "2026-11-30T03:20:34.827920+00:00",
+      "next_check_at": "2026-12-07",
+      "attempts": 5,
       "cycle": 20,
       "reason": "non-public-host-or-dns-failure"
     },
@@ -253336,9 +253337,9 @@
       "source_cycle": 20,
       "status": "retry",
       "discovered_at": "2026-11-02T10:19:08.759222+00:00",
-      "checked_at": "2026-11-23T00:12:41.946662+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 4,
+      "checked_at": "2026-11-30T03:20:34.827929+00:00",
+      "next_check_at": "2026-12-07",
+      "attempts": 5,
       "cycle": 20,
       "reason": "robots-disallowed"
     },
@@ -253358,9 +253359,9 @@
       "source_cycle": 20,
       "status": "retry",
       "discovered_at": "2026-11-02T10:19:08.759591+00:00",
-      "checked_at": "2026-11-23T00:12:41.946668+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 4,
+      "checked_at": "2026-11-30T03:20:34.827938+00:00",
+      "next_check_at": "2026-12-07",
+      "attempts": 5,
       "cycle": 20,
       "reason": "robots-disallowed"
     },
@@ -253380,9 +253381,9 @@
       "source_cycle": 20,
       "status": "retry",
       "discovered_at": "2026-11-02T10:19:08.759621+00:00",
-      "checked_at": "2026-11-23T00:12:41.946673+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 4,
+      "checked_at": "2026-11-30T03:20:34.827946+00:00",
+      "next_check_at": "2026-12-07",
+      "attempts": 5,
       "cycle": 20,
       "reason": "robots-disallowed"
     },
@@ -253403,9 +253404,9 @@
       "source_cycle": 20,
       "status": "retry",
       "discovered_at": "2026-11-02T10:19:08.759734+00:00",
-      "checked_at": "2026-11-23T00:12:52.183024+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 4,
+      "checked_at": "2026-11-30T03:20:34.827954+00:00",
+      "next_check_at": "2026-12-07",
+      "attempts": 5,
       "cycle": 20,
       "reason": "robots-disallowed"
     },
@@ -253447,9 +253448,9 @@
       "source_cycle": 20,
       "status": "retry",
       "discovered_at": "2026-11-02T10:19:08.760035+00:00",
-      "checked_at": "2026-11-23T00:12:52.183063+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 4,
+      "checked_at": "2026-11-30T03:20:34.827963+00:00",
+      "next_check_at": "2026-12-07",
+      "attempts": 5,
       "cycle": 20,
       "reason": "robots-disallowed"
     },
@@ -253469,9 +253470,9 @@
       "source_cycle": 20,
       "status": "retry",
       "discovered_at": "2026-11-02T10:20:33.117043+00:00",
-      "checked_at": "2026-11-23T00:12:52.183073+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 4,
+      "checked_at": "2026-11-30T03:20:45.568819+00:00",
+      "next_check_at": "2026-12-07",
+      "attempts": 5,
       "cycle": 20,
       "reason": "robots-disallowed"
     },
@@ -253491,9 +253492,9 @@
       "source_cycle": 20,
       "status": "retry",
       "discovered_at": "2026-11-02T10:20:33.117088+00:00",
-      "checked_at": "2026-11-23T00:12:52.183080+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 4,
+      "checked_at": "2026-11-30T03:20:45.568853+00:00",
+      "next_check_at": "2026-12-07",
+      "attempts": 5,
       "cycle": 20,
       "reason": "robots-disallowed"
     },
@@ -253535,9 +253536,9 @@
       "source_cycle": 20,
       "status": "retry",
       "discovered_at": "2026-11-02T10:20:33.117177+00:00",
-      "checked_at": "2026-11-23T00:12:52.183087+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 4,
+      "checked_at": "2026-11-30T03:20:45.568865+00:00",
+      "next_check_at": "2026-12-07",
+      "attempts": 5,
       "cycle": 20,
       "reason": "http-status"
     },
@@ -253647,9 +253648,9 @@
       "source_cycle": 20,
       "status": "retry",
       "discovered_at": "2026-11-02T10:20:33.117630+00:00",
-      "checked_at": "2026-11-23T00:12:52.183095+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 4,
+      "checked_at": "2026-11-30T03:20:45.568876+00:00",
+      "next_check_at": "2026-12-07",
+      "attempts": 5,
       "cycle": 20,
       "reason": "robots-disallowed"
     },
@@ -253691,9 +253692,9 @@
       "source_cycle": 20,
       "status": "retry",
       "discovered_at": "2026-11-02T10:20:33.117748+00:00",
-      "checked_at": "2026-11-23T00:12:52.183101+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 4,
+      "checked_at": "2026-11-30T03:20:45.568885+00:00",
+      "next_check_at": "2026-12-07",
+      "attempts": 5,
       "cycle": 20,
       "reason": "http-status"
     },
@@ -253759,9 +253760,9 @@
       "source_cycle": 20,
       "status": "retry",
       "discovered_at": "2026-11-02T10:20:33.118055+00:00",
-      "checked_at": "2026-11-23T00:12:52.183109+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 4,
+      "checked_at": "2026-11-30T03:20:45.568896+00:00",
+      "next_check_at": "2026-12-07",
+      "attempts": 5,
       "cycle": 20,
       "reason": "robots-disallowed"
     },
@@ -253870,9 +253871,9 @@
       "source_cycle": 20,
       "status": "retry",
       "discovered_at": "2026-11-02T10:21:50.403175+00:00",
-      "checked_at": "2026-11-23T00:13:02.243705+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 4,
+      "checked_at": "2026-11-30T03:20:45.568904+00:00",
+      "next_check_at": "2026-12-07",
+      "attempts": 5,
       "cycle": 20,
       "reason": "robots-disallowed"
     },
@@ -253892,9 +253893,9 @@
       "source_cycle": 20,
       "status": "retry",
       "discovered_at": "2026-11-02T10:21:50.403319+00:00",
-      "checked_at": "2026-11-23T00:13:02.243745+00:00",
-      "next_check_at": "2026-11-30",
-      "attempts": 4,
+      "checked_at": "2026-11-30T03:20:45.568913+00:00",
+      "next_check_at": "2026-12-07",
+      "attempts": 5,
       "cycle": 20,
       "reason": "robots-disallowed"
     },
@@ -559561,55 +559562,55 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-22T22:54:38.954637+00:00"
+      "last_checked_at": "2026-11-30T02:58:34.502874+00:00"
     },
     "Katal Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-23T00:15:06.500335+00:00"
+      "last_checked_at": "2026-11-30T02:58:41.311886+00:00"
     },
     "Keen Software House": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-23T00:15:08.866478+00:00"
+      "last_checked_at": "2026-11-30T02:58:43.129668+00:00"
     },
     "Kerberos Productions": {
       "negative_count": 0,
       "gone_count": 0,
-      "last_result": "active",
-      "last_checked_at": "2026-11-23T00:15:10.482934+00:00"
+      "last_result": "unknown",
+      "last_checked_at": "2026-11-30T02:58:44.626660+00:00"
     },
     "Kiagu Studios": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-23T00:15:12.025556+00:00"
+      "last_checked_at": "2026-11-30T02:58:46.133262+00:00"
     },
     "Kinetic Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-23T00:15:13.601115+00:00"
+      "last_checked_at": "2026-11-30T02:58:47.701240+00:00"
     },
     "Kitfox Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-23T00:15:15.216533+00:00"
+      "last_checked_at": "2026-11-30T02:58:49.525377+00:00"
     },
     "Kolibri Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-23T04:10:01.327331+00:00"
+      "last_checked_at": "2026-11-30T02:58:53.980089+00:00"
     },
     "KORION": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-23T04:10:03.997094+00:00"
+      "last_checked_at": "2026-11-30T02:58:56.265052+00:00"
     },
     "Krillbite Studios": {
       "negative_count": 0,
@@ -561007,19 +561008,19 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-23T00:15:02.148253+00:00"
+      "last_checked_at": "2026-11-30T02:58:37.977921+00:00"
     },
     "Kabam": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-23T00:15:04.771361+00:00"
+      "last_checked_at": "2026-11-30T02:58:39.397159+00:00"
     },
     "Kokku": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-23T04:09:53.052698+00:00"
+      "last_checked_at": "2026-11-30T02:58:52.301451+00:00"
     },
     "Laki Studios": {
       "negative_count": 0,
@@ -561148,13 +561149,13 @@
       "last_checked_at": "2026-11-25T10:52:32.316761+00:00"
     }
   },
-  "route_check_index": 144,
+  "route_check_index": 156,
   "stats": {
     "candidates_seen": 28498,
     "routes_verified": 142,
     "excluded": 115,
     "no_route": 10388,
-    "needs_review": 7474
+    "needs_review": 7487
   },
   "source_stats": {
     "wikidata_video_game_developers": {
@@ -561172,34 +561173,34 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-29T21:17:08.242896+00:00",
-      "last_success_at": "2026-11-29T22:03:39.940878+00:00",
+      "last_success_at": "2026-11-30T03:20:13.649108+00:00",
       "next_retry_at": null
     },
     "wikidata_game_developer_credits": {
-      "cycle": 135,
+      "cycle": 136,
       "cycle_additions": 0,
-      "empty_cycles": 122,
+      "empty_cycles": 123,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-11-28T14:56:12.429691+00:00",
+      "last_pass_completed_at": "2026-11-30T03:20:56.620713+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
       "last_pass_incomplete_candidates": 0,
       "cycle_candidate_entities": 0,
-      "consecutive_failures": 7,
-      "last_error": "RuntimeError: Wikidata batch failed safely: TimeoutError",
+      "consecutive_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-11-29T20:58:49.691246+00:00",
-      "last_success_at": "2026-11-28T14:44:13.391768+00:00",
-      "next_retry_at": "2026-11-29T22:58:49.691265+00:00"
+      "last_success_at": "2026-11-30T03:11:15.696117+00:00",
+      "next_retry_at": null
     },
     "wikidata_video_game_companies": {
-      "cycle": 166,
+      "cycle": 167,
       "cycle_additions": 0,
-      "empty_cycles": 164,
+      "empty_cycles": 165,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-11-29T22:12:43.848306+00:00",
+      "last_pass_completed_at": "2026-11-30T03:20:56.620713+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -561208,7 +561209,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-21T02:36:55.240087+00:00",
-      "last_success_at": "2026-11-29T22:04:47.059329+00:00",
+      "last_success_at": "2026-11-30T03:03:25.515785+00:00",
       "next_retry_at": null
     },
     "gamedevmap": {
@@ -561226,7 +561227,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-08T10:07:45.439016+00:00",
-      "last_success_at": "2026-11-29T22:07:06.619818+00:00",
+      "last_success_at": "2026-11-30T03:05:42.352984+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_industry": {
@@ -561244,7 +561245,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-20T19:05:20.657906+00:00",
-      "last_success_at": "2026-11-29T22:05:55.807773+00:00",
+      "last_success_at": "2026-11-30T03:04:34.190048+00:00",
       "next_retry_at": null
     },
     "igdb_companies": {
@@ -561262,7 +561263,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": null,
-      "last_success_at": "2026-11-29T22:07:07.230237+00:00",
+      "last_success_at": "2026-11-30T03:05:43.793882+00:00",
       "next_retry_at": null
     },
     "scottish_games_industry": {
@@ -561280,7 +561281,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-24T05:17:08.610271+00:00",
-      "last_success_at": "2026-11-29T21:51:10.893313+00:00",
+      "last_success_at": "2026-11-30T03:07:43.384537+00:00",
       "next_retry_at": null
     }
   },
