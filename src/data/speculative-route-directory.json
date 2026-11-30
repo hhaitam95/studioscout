@@ -3904,7 +3904,7 @@
     "applicationUrl": "https://ironrootgames.com/",
     "evidenceUrl": "https://ironrootgames.com/",
     "notes": "Official studio-controlled page explicitly invites speculative applications. Evidence: speculative applications. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-11-22",
+    "checkedAt": "2026-11-30",
     "applicationResearch": {
       "routeType": "speculative",
       "submissionMethods": [
@@ -3916,7 +3916,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-20"
+      "nextReviewAt": "2027-02-28"
     }
   },
   {
@@ -3926,7 +3926,7 @@
     "applicationUrl": "https://join.com/companies/iterationonecom/spontaneous-application",
     "evidenceUrl": "https://www.iterationone.com/",
     "notes": "The official homepage links its Career section directly to the employer's JOIN recruitment page. The JOIN page includes a dedicated Spontaneous Application and explicitly says there may be no suitable job available now, but candidates' skills may match a future role; it invites applicants to upload a CV and cover letter. Iteration One is a self-funded independent gaming studio and publisher in Karlsruhe, developing free-to-play mobile idle/tycoon games. Its live title Nightclub Tycoon is described by the employer as having been played by millions. The employer profile lists 1–10 employees. Current listed positions are in Karlsruhe, but the open application itself does not state work model or applicant-country eligibility.",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -3949,7 +3949,7 @@
       ],
       "routeStatus": "active",
       "sourceType": "employer_managed_career_platform",
-      "nextReviewAt": "2027-02-21"
+      "nextReviewAt": "2027-02-28"
     }
   },
   {
@@ -3959,7 +3959,7 @@
     "applicationUrl": "https://jobs.lever.co/kabam/d62974d9-8d92-4c7b-8d56-8ee23d35904d",
     "evidenceUrl": "https://jobs.lever.co/kabam/d62974d9-8d92-4c7b-8d56-8ee23d35904d",
     "notes": "Official Lever General Application invites resumes for future consideration when no perfect role is available. The current listing is full-time, on-site in Vancouver and says applicants must already be in one of Kabam's studio cities or plan to relocate. The company lists offices in Vancouver, Montreal and Charlottetown (Canada), Los Angeles and San Francisco (United States), and Seoul (South Korea). This is not a remote application route.",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -3981,7 +3981,7 @@
       ],
       "routeStatus": "active",
       "sourceType": "employer_managed_career_platform",
-      "nextReviewAt": "2027-02-21"
+      "nextReviewAt": "2027-02-28"
     }
   },
   {
@@ -3991,7 +3991,7 @@
     "applicationUrl": "https://katal.games/careers/",
     "evidenceUrl": "https://katal.games/careers/",
     "notes": "Official careers page says there are no open roles but welcomes open applications by email with a CV or portfolio and a note about the candidate's interests.",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -4003,7 +4003,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-21"
+      "nextReviewAt": "2027-02-28"
     }
   },
   {
@@ -4013,7 +4013,7 @@
     "applicationUrl": "https://www.keenswh.com/job/spontaneous-applications/",
     "evidenceUrl": "https://www.keenswh.com/job/spontaneous-applications/",
     "notes": "Official spontaneous-application route for candidates who do not fit a listed opening. Remote applications are considered with CET overlap; the studio is looking for experienced, senior people rather than juniors.",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -4027,7 +4027,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-21"
+      "nextReviewAt": "2027-02-28"
     }
   },
   {
@@ -4059,7 +4059,7 @@
     "applicationUrl": "https://www.kiagu.com/careers",
     "evidenceUrl": "https://www.kiagu.com/careers",
     "notes": "Official Careers page explicitly welcomes unsolicited applications at contact@kiagu.com and provides an application form for CVs and work samples. Studio is remote-first and headquartered in Seoul; applicant-country eligibility is not explicitly stated.",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "applicationResearch": {
       "routeType": "unsolicited",
       "submissionMethods": [
@@ -4081,7 +4081,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-21"
+      "nextReviewAt": "2027-02-28"
     }
   },
   {
@@ -4091,7 +4091,7 @@
     "applicationUrl": "https://ats.rippling.com/pt-PT/kinetic-games-careers/jobs/b665dfab-9e85-445d-b5a7-765d34b9dc43",
     "evidenceUrl": "https://ats.rippling.com/pt-PT/kinetic-games-careers/jobs/b665dfab-9e85-445d-b5a7-765d34b9dc43",
     "notes": "Official ATS route welcomes speculative applications across disciplines. Hybrid in Southampton; applicants must already have UK right to work and sponsorship is unavailable. Eligible locations: United Kingdom.",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "applicationResearch": {
       "routeType": "speculative",
       "submissionMethods": [
@@ -4105,7 +4105,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-21"
+      "nextReviewAt": "2027-02-28"
     }
   },
   {
@@ -4115,7 +4115,7 @@
     "applicationUrl": "https://www.kitfoxgames.com/en/contact",
     "evidenceUrl": "https://www.kitfoxgames.com/en/contact",
     "notes": "Official studio-controlled page explicitly invites unsolicited applications. Evidence: unsolicited applications. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "applicationResearch": {
       "routeType": "unsolicited",
       "submissionMethods": [
@@ -4128,7 +4128,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-21"
+      "nextReviewAt": "2027-02-28"
     }
   },
   {
@@ -4138,7 +4138,7 @@
     "applicationUrl": "https://kokkugames.factorialhr.com.br/job_posting/haven-t-found-the-perfect-job-position-yet-submit-your-resume-here-240529",
     "evidenceUrl": "https://kokkugames.factorialhr.com.br/",
     "notes": "Official careers site has an Open Application for candidates who have not found the right role and says it stores resumes in a talent bank for future opportunities. A separate official application form has an optional consent checkbox for inclusion in the talent pool and contact about future jobs. Current remote talent-pool roles include QA, backend/game programming, rendering, UI/UX and production. Individual roles have their own country, language and experience requirements; worldwide eligibility is not stated.",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -4167,7 +4167,7 @@
       ],
       "routeStatus": "active",
       "sourceType": "employer_managed_career_platform",
-      "nextReviewAt": "2027-02-21"
+      "nextReviewAt": "2027-02-28"
     }
   },
   {
@@ -4177,7 +4177,7 @@
     "applicationUrl": "https://jobs.lever.co/kolibrigames/d2ff05ad-e219-4dd9-985a-825d72bcf671/apply",
     "evidenceUrl": "https://www.kolibrigames.com/career/position/d2ff05ad-e219-4dd9-985a-825d72bcf671/",
     "notes": "Official Open/Speculative Application is a full-time Berlin role for candidates who do not see a suitable posting; applicants are asked to describe their proposed role and first 90 days in English. Hybrid working and relocation support are stated. Applicant-country eligibility is not stated.",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "applicationResearch": {
       "routeType": "speculative",
       "submissionMethods": [
@@ -4191,7 +4191,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "employer_managed_career_platform",
-      "nextReviewAt": "2027-02-21"
+      "nextReviewAt": "2027-02-28"
     }
   },
   {
@@ -4201,7 +4201,7 @@
     "applicationUrl": "https://korion.de/karriere/",
     "evidenceUrl": "https://korion.de/karriere/",
     "notes": "Official Careers page accepts digital applications by email to career@korion.de, including a short cover note, CV and relevant work samples. It says it is not currently considering unsolicited applications for Data Analyst, Cloud Engineer, System Administrator or Purchasing roles. The company is based in Ludwigsburg and says up to 100% remote work may be possible depending on the role; this is not a blanket remote guarantee for all open applications.",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -4222,7 +4222,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-21"
+      "nextReviewAt": "2027-02-28"
     }
   },
   {
