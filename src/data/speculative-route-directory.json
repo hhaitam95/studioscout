@@ -8224,7 +8224,7 @@
     "applicationUrl": "https://thought-pennies.careers-page.com/open-application",
     "evidenceUrl": "https://www.thoughtpennies.com/",
     "notes": "The official Thought Pennies website links directly to its “Join Us” page on the employer's careers-page.com subdomain. That linked page explicitly invites candidates to submit a resume even when no suitable position is listed and provides a dedicated Open application route. The studio describes itself as a fully remote, story-first RPG developer focused on emotional storytelling and technically ambitious role-playing games. The official site identifies the legal entity as Thought Pennies, Inc. but does not state a registered country or headquarters city. Remote work is stated; applicant-country and contracting eligibility are not.",
-    "checkedAt": "2026-11-27",
+    "checkedAt": "2026-12-04",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -8248,7 +8248,7 @@
       ],
       "routeStatus": "active",
       "sourceType": "employer_managed_career_platform",
-      "nextReviewAt": "2027-02-25"
+      "nextReviewAt": "2027-03-04"
     }
   },
   {
@@ -8282,7 +8282,7 @@
     "applicationUrl": "https://thunderlotusgames.com/careers/",
     "evidenceUrl": "https://thunderlotusgames.com/jobs/",
     "notes": "Official studio-controlled page explicitly invites spontaneous applications. Evidence: spontaneous applications. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-11-27",
+    "checkedAt": "2026-12-04",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -8295,7 +8295,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-25"
+      "nextReviewAt": "2027-03-04"
     }
   },
   {
@@ -8305,7 +8305,7 @@
     "applicationUrl": "https://www.thundermark.gg/careers",
     "evidenceUrl": "https://www.thundermark.gg/careers",
     "notes": "Official studio-controlled page explicitly invites general applications. Evidence: general application. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-11-27",
+    "checkedAt": "2026-12-04",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -8317,7 +8317,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-25"
+      "nextReviewAt": "2027-03-04"
     }
   },
   {
@@ -8327,7 +8327,7 @@
     "applicationUrl": "https://emp.jobylon.com/jobs/78681-toca-boca-spontaneous-application/",
     "evidenceUrl": "https://www.tocaboca.com/careers",
     "notes": "Toca Boca's official Careers page explicitly invites spontaneous applications when no listed position fits and links to its Jobylon application. The employer describes its work across programming, play design, art, animation, production and QA; Jobylon identifies the spontaneous application as Stockholm-based and confirms Toca Boca develops digital games. The company is Toca Boca AB, a subsidiary of Spin Master Corp. Work model and international eligibility are not stated.",
-    "checkedAt": "2026-11-27",
+    "checkedAt": "2026-12-04",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -8343,7 +8343,7 @@
       ],
       "routeStatus": "active",
       "sourceType": "employer_managed_career_platform",
-      "nextReviewAt": "2027-02-25"
+      "nextReviewAt": "2027-03-04"
     }
   },
   {
@@ -8353,7 +8353,7 @@
     "applicationUrl": "https://www.traega.com/careers",
     "evidenceUrl": "https://www.traega.com/careers",
     "notes": "Official studio-controlled page explicitly invites general applications. Evidence: general application. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-11-27",
+    "checkedAt": "2026-12-04",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -8365,7 +8365,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-25"
+      "nextReviewAt": "2027-03-04"
     }
   },
   {
@@ -8375,7 +8375,7 @@
     "applicationUrl": "https://www.triangularpixels.net/jobs",
     "evidenceUrl": "https://www.triangularpixels.net/jobs",
     "notes": "Official studio-controlled page explicitly invites speculative applications. Evidence: speculative applications. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-11-27",
+    "checkedAt": "2026-12-04",
     "applicationResearch": {
       "routeType": "speculative",
       "submissionMethods": [
@@ -8387,7 +8387,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-25"
+      "nextReviewAt": "2027-03-04"
     }
   },
   {
@@ -8396,8 +8396,8 @@
     "websiteUrl": "https://tripwireinteractive.com/",
     "applicationUrl": "https://job-boards.greenhouse.io/tripwireinteractive/jobs/8282003002",
     "evidenceUrl": "https://tripwireinteractive.com/careers",
-    "notes": "Official studio-controlled page explicitly invites general applications. Evidence: General Application. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-11-02",
+    "notes": "Official studio-controlled page explicitly invites general applications. Evidence: General Application. Hiring geography is not inferred from headquarters. Automated route review: paused pending manual confirmation after the configured submission endpoint returned HTTP 404/410.",
+    "checkedAt": "2026-12-04",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -8407,9 +8407,24 @@
       "eligibleLocations": [],
       "disciplineScope": [],
       "relatedApplicationUrls": [],
-      "routeStatus": "active",
+      "routeStatus": "paused",
       "sourceType": "employer_managed_career_platform",
-      "nextReviewAt": "2027-01-31"
+      "nextReviewAt": "2026-12-04",
+      "routeReview": {
+        "status": "pending",
+        "reason": "submission_endpoint_unavailable",
+        "firstDetectedAt": "2026-12-04",
+        "lastDetectedAt": "2026-12-04",
+        "consecutiveDetections": 1,
+        "originalRouteStatus": "active",
+        "evidence": [
+          {
+            "url": "https://job-boards.greenhouse.io/tripwireinteractive/jobs/8282003002",
+            "text": "Submission endpoint returned HTTP 404.",
+            "httpStatus": 404
+          }
+        ]
+      }
     }
   },
   {
@@ -8459,7 +8474,7 @@
     "applicationUrl": "https://twinharbour.teamtailor.com/jobs/6958619-unsolicited-application-twin-harbour-interactive/applications/new",
     "evidenceUrl": "https://twinharbour.teamtailor.com/jobs/6958619-unsolicited-application-twin-harbour-interactive/applications/new",
     "notes": "Official Teamtailor Unsolicited Application supports future opportunities and asks candidates to select Hamburg (Germany) or San Ġiljan (Malta), provide current residence and confirm work-permit status for Germany or Malta. Hybrid; this is not a worldwide-remote route.",
-    "checkedAt": "2026-11-27",
+    "checkedAt": "2026-12-04",
     "applicationResearch": {
       "routeType": "unsolicited",
       "submissionMethods": [
@@ -8474,7 +8489,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "studio_controlled_ats",
-      "nextReviewAt": "2027-02-25"
+      "nextReviewAt": "2027-03-04"
     }
   },
   {
@@ -8484,7 +8499,7 @@
     "applicationUrl": "https://saguenay.ubisoft.com/fr/emplois/",
     "evidenceUrl": "https://saguenay.ubisoft.com/fr/emplois/",
     "notes": "The official Ubisoft Saguenay careers page has a Candidature Spontanée section. It explicitly says that if the desired position is not advertised, applicants should send their CV and portfolio to rhsaguenay@ubisoft.com. The route is tied to the Saguenay studio; applicant-country and remote-work eligibility are not stated.",
-    "checkedAt": "2026-11-19",
+    "checkedAt": "2026-12-04",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -8498,7 +8513,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-17"
+      "nextReviewAt": "2027-03-04"
     }
   },
   {
@@ -8508,7 +8523,7 @@
     "applicationUrl": "https://job-boards.greenhouse.io/unknownworlds/jobs/7535230002",
     "evidenceUrl": "https://job-boards.greenhouse.io/unknownworlds/jobs/7535230002",
     "notes": "Official Greenhouse General Application accepts candidates for future opportunities. Team is globally distributed; eligible hiring countries are not listed. Work model: remote.",
-    "checkedAt": "2026-11-27",
+    "checkedAt": "2026-12-04",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -8520,7 +8535,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-25"
+      "nextReviewAt": "2027-03-04"
     }
   },
   {
@@ -8530,7 +8545,7 @@
     "applicationUrl": "https://www.uplift.games/careers/general-application",
     "evidenceUrl": "https://www.uplift.games/careers/general-application",
     "notes": "The official General Application is remote-first, but the studio does not publish a confirmed headquarters country on the reviewed pages. Applicants must live in and be authorized to work in the United States or United Kingdom.",
-    "checkedAt": "2026-11-27",
+    "checkedAt": "2026-12-04",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -8544,7 +8559,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-25"
+      "nextReviewAt": "2027-03-04"
     }
   },
   {
