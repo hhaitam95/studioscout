@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-04T20:10:10.299618+00:00",
+  "updated_at": "2026-12-04T22:58:40.888758+00:00",
   "feed_cursors": {
-    "wikidata_video_game_developers": "",
+    "wikidata_video_game_developers": "Q122382429",
     "wikidata_game_developer_credits": "",
     "wikidata_video_game_companies": "",
-    "gamedevmap": "",
-    "wikidata_video_game_industry": "",
-    "igdb_companies": "70722",
-    "scottish_games_industry": ""
+    "gamedevmap": "101",
+    "wikidata_video_game_industry": "Q105221824",
+    "igdb_companies": "71126",
+    "scottish_games_industry": "200"
   },
   "feed_done": {
     "wikidata_video_game_developers": false,
@@ -19,8 +19,8 @@
     "igdb_companies": false,
     "scottish_games_industry": false
   },
-  "feed_index": 6,
-  "cycle": 180,
+  "feed_index": 1,
+  "cycle": 181,
   "cycle_additions": 0,
   "empty_cycles": 0,
   "saturated": false,
@@ -559445,6 +559445,54 @@
       "attempts": 1,
       "cycle": 179,
       "reason": "no_explicit_speculative_route_found"
+    },
+    "GDM:c25f6d8b553b77e8389c": {
+      "qid": "GDM:c25f6d8b553b77e8389c",
+      "entity_url": "https://www.gamedevmap.com/index.php?city=&count=100&country=&location=&query=&start=1&state=&type=",
+      "source_id": "gamedevmap",
+      "source_name": "GameDevMap",
+      "source_start": "1",
+      "name": "3 Frog Studio",
+      "website": "https://3frogstudio.com/",
+      "country": "United States",
+      "hq_city": "Sacramento, California",
+      "country_code": "",
+      "company_type": "Microstudio",
+      "sources_seen": [
+        "gamedevmap"
+      ],
+      "source_cycle": 6,
+      "status": "queued",
+      "discovered_at": "2026-12-04T22:43:55.028810+00:00",
+      "checked_at": null,
+      "next_check_at": null,
+      "attempts": 0,
+      "cycle": 180,
+      "reason": null
+    },
+    "GDM:a74386bbc4f73586367e": {
+      "qid": "GDM:a74386bbc4f73586367e",
+      "entity_url": "https://www.gamedevmap.com/index.php?city=&count=100&country=&location=&query=&start=1&state=&type=",
+      "source_id": "gamedevmap",
+      "source_name": "GameDevMap",
+      "source_start": "1",
+      "name": "3rd Shift Studio",
+      "website": "https://3rdshiftstudios.com/",
+      "country": "United States",
+      "hq_city": "Lakewood, California",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "gamedevmap"
+      ],
+      "source_cycle": 6,
+      "status": "queued",
+      "discovered_at": "2026-12-04T22:43:55.028870+00:00",
+      "checked_at": null,
+      "next_check_at": null,
+      "attempts": 0,
+      "cycle": 180,
+      "reason": null
     }
   },
   "route_checks": {
@@ -560868,7 +560916,7 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-27T14:47:55.584775+00:00"
+      "last_checked_at": "2026-12-04T22:35:59.872164+00:00"
     },
     "THQ Nordic GmbH": {
       "negative_count": 0,
@@ -560880,55 +560928,55 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-27T15:37:45.251586+00:00"
+      "last_checked_at": "2026-12-04T22:36:02.653319+00:00"
     },
     "Traega Entertainment": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-27T15:37:52.087254+00:00"
+      "last_checked_at": "2026-12-04T22:36:09.407065+00:00"
     },
     "Triangular Pixels": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-27T15:37:54.498713+00:00"
+      "last_checked_at": "2026-12-04T22:36:11.716336+00:00"
     },
     "Tripwire Interactive": {
       "negative_count": 0,
-      "gone_count": 0,
-      "last_result": "unknown",
-      "last_checked_at": "2026-11-27T15:37:57.269492+00:00"
+      "gone_count": 1,
+      "last_result": "gone",
+      "last_checked_at": "2026-12-04T22:36:13.234889+00:00"
     },
     "Tropical Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "unknown",
-      "last_checked_at": "2026-11-27T15:37:59.138369+00:00"
+      "last_checked_at": "2026-12-04T22:36:15.063945+00:00"
     },
     "Twin Harbour Interactive": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-27T15:38:01.372059+00:00"
+      "last_checked_at": "2026-12-04T22:36:17.265786+00:00"
     },
     "Ubisoft Saguenay": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-19T12:35:17.373562+00:00"
+      "last_checked_at": "2026-12-04T22:36:19.592537+00:00"
     },
     "Unknown Worlds": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-27T17:42:22.095524+00:00"
+      "last_checked_at": "2026-12-04T22:36:19.837058+00:00"
     },
     "Uplift Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-27T17:42:23.797366+00:00"
+      "last_checked_at": "2026-12-04T22:36:21.479856+00:00"
     },
     "Vanara Games": {
       "negative_count": 0,
@@ -561480,7 +561528,7 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-27T15:37:50.743333+00:00"
+      "last_checked_at": "2026-12-04T22:36:08.038886+00:00"
     },
     "welevel": {
       "negative_count": 0,
@@ -561510,7 +561558,7 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-27T15:37:46.996633+00:00"
+      "last_checked_at": "2026-12-04T22:36:04.310879+00:00"
     },
     "Yuka Factory": {
       "negative_count": 0,
@@ -561561,9 +561609,9 @@
       "last_checked_at": "2026-12-02T22:06:28.044878+00:00"
     }
   },
-  "route_check_index": 312,
+  "route_check_index": 324,
   "stats": {
-    "candidates_seen": 28516,
+    "candidates_seen": 28519,
     "routes_verified": 142,
     "excluded": 118,
     "no_route": 10415,
@@ -561585,7 +561633,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-30T15:51:36.358424+00:00",
-      "last_success_at": "2026-12-03T05:24:47.767172+00:00",
+      "last_success_at": "2026-12-04T22:58:40.229308+00:00",
       "next_retry_at": null
     },
     "wikidata_game_developer_credits": {
@@ -561600,19 +561648,19 @@
       "last_pass_verified": 0,
       "last_pass_incomplete_candidates": 0,
       "cycle_candidate_entities": 0,
-      "consecutive_failures": 5,
+      "consecutive_failures": 6,
       "last_error": "RuntimeError: Wikidata batch failed safely: TimeoutError",
-      "last_failure_at": "2026-12-04T19:58:37.926184+00:00",
+      "last_failure_at": "2026-12-04T22:40:32.298258+00:00",
       "last_success_at": "2026-12-04T06:15:28.077018+00:00",
-      "next_retry_at": "2026-12-04T21:18:37.926204+00:00"
+      "next_retry_at": "2026-12-05T00:40:32.298277+00:00"
     },
     "wikidata_video_game_companies": {
-      "cycle": 180,
+      "cycle": 181,
       "cycle_additions": 0,
-      "empty_cycles": 178,
+      "empty_cycles": 179,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-12-04T20:10:10.285861+00:00",
+      "last_pass_completed_at": "2026-12-04T22:58:40.885704+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -561621,7 +561669,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-21T02:36:55.240087+00:00",
-      "last_success_at": "2026-12-04T19:59:43.188039+00:00",
+      "last_success_at": "2026-12-04T22:41:37.440213+00:00",
       "next_retry_at": null
     },
     "gamedevmap": {
@@ -561635,11 +561683,11 @@
       "last_pass_candidates": 9,
       "last_pass_verified": 1,
       "last_pass_incomplete_candidates": 1281,
-      "cycle_candidate_entities": 0,
+      "cycle_candidate_entities": 3,
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-08T10:07:45.439016+00:00",
-      "last_success_at": "2026-12-04T06:19:18.236389+00:00",
+      "last_success_at": "2026-12-04T22:43:54.390694+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_industry": {
@@ -561657,7 +561705,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-30T14:35:49.346843+00:00",
-      "last_success_at": "2026-12-04T11:42:18.508896+00:00",
+      "last_success_at": "2026-12-04T22:42:46.864765+00:00",
       "next_retry_at": null
     },
     "igdb_companies": {
@@ -561675,7 +561723,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-04T20:03:23.942970+00:00",
+      "last_success_at": "2026-12-04T22:43:55.839816+00:00",
       "next_retry_at": null
     },
     "scottish_games_industry": {
@@ -561693,7 +561741,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-24T05:17:08.610271+00:00",
-      "last_success_at": "2026-12-04T20:03:15.332478+00:00",
+      "last_success_at": "2026-12-04T22:45:55.427656+00:00",
       "next_retry_at": null
     }
   },
@@ -625537,6 +625585,18 @@
       "reason": "same_official_domain_different_entity_name",
       "status": "needs_review",
       "discovered_at": "2026-12-03T22:05:48.152715+00:00"
+    },
+    {
+      "qid": "GDM:fd58cbf9a5f2dec72de6",
+      "name": "4Phase Games",
+      "website": "https://linktr.ee/4Phase_Aotearoa",
+      "source_id": "gamedevmap",
+      "source_name": "GameDevMap",
+      "entity_url": "https://www.gamedevmap.com/index.php?city=&count=100&country=&location=&query=&start=1&state=&type=",
+      "related_candidate_qid": "GDM:e90cd6685926d28e29db",
+      "reason": "same_official_domain_different_entity_name",
+      "status": "needs_review",
+      "discovered_at": "2026-12-04T22:43:55.029710+00:00"
     }
   ]
 }
