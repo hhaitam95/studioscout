@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-05T14:51:16.292569+00:00",
+  "updated_at": "2026-12-05T19:53:44.795884+00:00",
   "feed_cursors": {
-    "wikidata_video_game_developers": "",
+    "wikidata_video_game_developers": "Q115257433",
     "wikidata_game_developer_credits": "",
     "wikidata_video_game_companies": "",
-    "gamedevmap": "1101",
-    "wikidata_video_game_industry": "Q116897780",
-    "igdb_companies": "74664",
-    "scottish_games_industry": ""
+    "gamedevmap": "1201",
+    "wikidata_video_game_industry": "Q118558729",
+    "igdb_companies": "75255",
+    "scottish_games_industry": "200"
   },
   "feed_done": {
     "wikidata_video_game_developers": false,
@@ -19,8 +19,8 @@
     "igdb_companies": false,
     "scottish_games_industry": false
   },
-  "feed_index": 5,
-  "cycle": 185,
+  "feed_index": 1,
+  "cycle": 186,
   "cycle_additions": 0,
   "empty_cycles": 0,
   "saturated": false,
@@ -559735,6 +559735,102 @@
       "attempts": 1,
       "cycle": 184,
       "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:74742": {
+      "qid": "IGDB:74742",
+      "source_cursor": "74742",
+      "entity_url": "https://www.igdb.com/companies/windrose-crew",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Windrose Crew",
+      "website": "https://playwindrose.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-05T19:32:13.974733+00:00",
+      "checked_at": "2026-12-05T19:53:41.620124+00:00",
+      "next_check_at": "2027-01-04",
+      "attempts": 1,
+      "cycle": 185,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:74875": {
+      "qid": "IGDB:74875",
+      "source_cursor": "74875",
+      "entity_url": "https://www.igdb.com/companies/trojan-chicken",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Trojan Chicken",
+      "website": "https://www.trojanchicken.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "retry",
+      "discovered_at": "2026-12-05T19:32:13.979107+00:00",
+      "checked_at": "2026-12-05T19:53:41.620149+00:00",
+      "next_check_at": "2026-12-12",
+      "attempts": 1,
+      "cycle": 185,
+      "reason": "non-public-host-or-dns-failure"
+    },
+    "IGDB:75034": {
+      "qid": "IGDB:75034",
+      "source_cursor": "75034",
+      "entity_url": "https://www.igdb.com/companies/2xp-games",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "2xP Games",
+      "website": "https://2xpgames.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-05T19:39:54.207779+00:00",
+      "checked_at": "2026-12-05T19:53:41.620162+00:00",
+      "next_check_at": "2027-01-04",
+      "attempts": 1,
+      "cycle": 185,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:75116": {
+      "qid": "IGDB:75116",
+      "source_cursor": "75116",
+      "entity_url": "https://www.igdb.com/companies/dana-mckay",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Dana Mckay",
+      "website": "https://www.danamckaydesign.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-05T19:39:54.209128+00:00",
+      "checked_at": "2026-12-05T19:53:41.620171+00:00",
+      "next_check_at": "2027-01-04",
+      "attempts": 1,
+      "cycle": 185,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     }
   },
   "route_checks": {
@@ -559778,25 +559874,25 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "unknown",
-      "last_checked_at": "2026-11-28T08:02:05.669839+00:00"
+      "last_checked_at": "2026-12-05T19:31:44.510806+00:00"
     },
     "Aska Studios": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-28T08:02:09.920205+00:00"
+      "last_checked_at": "2026-12-05T19:31:48.892269+00:00"
     },
     "Asobo Studio": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-28T08:02:14.243791+00:00"
+      "last_checked_at": "2026-12-05T19:31:53.245082+00:00"
     },
     "Awe Interactive": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-28T08:02:23.551897+00:00"
+      "last_checked_at": "2026-12-05T19:32:02.768979+00:00"
     },
     "Bananagun": {
       "negative_count": 0,
@@ -561464,43 +561560,43 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-28T08:02:07.258895+00:00"
+      "last_checked_at": "2026-12-05T19:31:46.104011+00:00"
     },
     "AstroBeam": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-28T08:02:16.851929+00:00"
+      "last_checked_at": "2026-12-05T19:31:55.845356+00:00"
     },
     "Atvis": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-28T08:02:20.272043+00:00"
+      "last_checked_at": "2026-12-05T19:31:59.748587+00:00"
     },
     "AxesInMotion (gamigo Group)": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-28T08:02:29.201641+00:00"
+      "last_checked_at": "2026-12-05T19:32:06.582094+00:00"
     },
     "Axolot Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "unknown",
-      "last_checked_at": "2026-11-28T08:02:31.900518+00:00"
+      "last_checked_at": "2026-12-05T19:32:08.605961+00:00"
     },
     "Ayelet Studio": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-28T14:33:53.185753+00:00"
+      "last_checked_at": "2026-12-05T19:32:10.020554+00:00"
     },
     "Baby Robot Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-28T14:33:55.801947+00:00"
+      "last_checked_at": "2026-12-05T19:32:12.686425+00:00"
     },
     "Bandit Island Games": {
       "negative_count": 0,
@@ -561812,7 +561908,7 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-28T08:02:21.688519+00:00"
+      "last_checked_at": "2026-12-05T19:32:01.228305+00:00"
     },
     "Lost Gate Studios": {
       "negative_count": 0,
@@ -561851,13 +561947,13 @@
       "last_checked_at": "2026-12-02T22:06:28.044878+00:00"
     }
   },
-  "route_check_index": 26,
+  "route_check_index": 38,
   "stats": {
-    "candidates_seen": 28532,
+    "candidates_seen": 28538,
     "routes_verified": 142,
     "excluded": 118,
     "no_route": 10419,
-    "needs_review": 7989
+    "needs_review": 7992
   },
   "source_stats": {
     "wikidata_video_game_developers": {
@@ -561875,16 +561971,16 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-30T15:51:36.358424+00:00",
-      "last_success_at": "2026-12-05T11:24:17.536578+00:00",
+      "last_success_at": "2026-12-05T19:53:40.958575+00:00",
       "next_retry_at": null
     },
     "wikidata_game_developer_credits": {
-      "cycle": 147,
+      "cycle": 148,
       "cycle_additions": 0,
-      "empty_cycles": 134,
+      "empty_cycles": 135,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-12-05T14:51:16.278243+00:00",
+      "last_pass_completed_at": "2026-12-05T19:53:44.790039+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -561893,16 +561989,16 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-05T04:47:15.831268+00:00",
-      "last_success_at": "2026-12-05T14:39:54.542679+00:00",
+      "last_success_at": "2026-12-05T19:45:26.567925+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_companies": {
-      "cycle": 185,
+      "cycle": 186,
       "cycle_additions": 0,
-      "empty_cycles": 183,
+      "empty_cycles": 184,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-12-05T14:51:16.278243+00:00",
+      "last_pass_completed_at": "2026-12-05T19:53:44.790039+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -561911,7 +562007,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-21T02:36:55.240087+00:00",
-      "last_success_at": "2026-12-05T14:33:45.943135+00:00",
+      "last_success_at": "2026-12-05T19:37:36.627044+00:00",
       "next_retry_at": null
     },
     "gamedevmap": {
@@ -561929,7 +562025,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-08T10:07:45.439016+00:00",
-      "last_success_at": "2026-12-05T14:45:44.679915+00:00",
+      "last_success_at": "2026-12-05T19:39:52.814925+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_industry": {
@@ -561947,13 +562043,13 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-30T14:35:49.346843+00:00",
-      "last_success_at": "2026-12-05T14:44:38.509044+00:00",
+      "last_success_at": "2026-12-05T19:38:45.505331+00:00",
       "next_retry_at": null
     },
     "igdb_companies": {
       "cycle": 21,
       "cycle_additions": 0,
-      "cycle_candidate_entities": 172,
+      "cycle_candidate_entities": 178,
       "empty_cycles": 0,
       "saturated": false,
       "complete": false,
@@ -561965,7 +562061,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-05T14:44:04.481741+00:00",
+      "last_success_at": "2026-12-05T19:39:53.579327+00:00",
       "next_retry_at": null
     },
     "scottish_games_industry": {
@@ -561983,7 +562079,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-05T02:45:44.458566+00:00",
-      "last_success_at": "2026-12-05T14:42:37.178051+00:00",
+      "last_success_at": "2026-12-05T19:41:53.152627+00:00",
       "next_retry_at": null
     }
   },
@@ -625875,6 +625971,30 @@
       "reason": "same_official_domain_different_entity_name",
       "status": "needs_review",
       "discovered_at": "2026-12-05T14:44:04.893667+00:00"
+    },
+    {
+      "qid": "IGDB:74761",
+      "name": "Eeezee Products",
+      "website": "https://web.archive.org/web/20110905063142/http://www.eeezee-products.com/",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "entity_url": "https://www.igdb.com/companies/eeezee-products",
+      "related_candidate_qid": "Q964885",
+      "reason": "same_official_domain_different_entity_name",
+      "status": "needs_review",
+      "discovered_at": "2026-12-05T19:32:13.975232+00:00"
+    },
+    {
+      "qid": "IGDB:75120",
+      "name": "Irohani Soft",
+      "website": "https://irohani3789.livedoor.blog/",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "entity_url": "https://www.igdb.com/companies/irohani-soft",
+      "related_candidate_qid": "IGDB:63710",
+      "reason": "same_official_domain_different_entity_name",
+      "status": "needs_review",
+      "discovered_at": "2026-12-05T19:39:54.209595+00:00"
     }
   ]
 }
