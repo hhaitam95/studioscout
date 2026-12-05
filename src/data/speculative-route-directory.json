@@ -58,7 +58,7 @@
     "applicationUrl": "https://10tons.com/careers/",
     "evidenceUrl": "https://10tons.com/careers/",
     "notes": "Official Careers page says 10tons is not actively recruiting but accepts open applications by email to jobs@10tons.com. Applications are archived and may be searched when suitable positions open; the studio does not respond to open applications individually. The route does not state applicant-country or remote-work eligibility.",
-    "checkedAt": "2026-11-27",
+    "checkedAt": "2026-12-05",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -72,7 +72,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-25"
+      "nextReviewAt": "2027-03-05"
     }
   },
   {
@@ -82,7 +82,7 @@
     "applicationUrl": "https://1939games.com/career/",
     "evidenceUrl": "https://1939games.com/career/",
     "notes": "Official Careers page explicitly invites open applications. Applications must be in English and include a portfolio; submissions go to jobs@1939games.com. The company operates across Reykjavík and Helsinki; a current mobile-first project role is advertised for either city. The open-application page does not specify remote eligibility or applicant-country restrictions.",
-    "checkedAt": "2026-11-27",
+    "checkedAt": "2026-12-05",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -96,7 +96,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-25"
+      "nextReviewAt": "2027-03-05"
     }
   },
   {
@@ -106,7 +106,7 @@
     "applicationUrl": "https://22cans.co.uk/",
     "evidenceUrl": "https://22cans.co.uk/",
     "notes": "The official site says there are no open roles at present but still invites speculative applications by email to jobs@22cans.com. It lists the studio address in Guildford, Surrey. The page does not state applicant-country eligibility or remote-work terms.",
-    "checkedAt": "2026-11-27",
+    "checkedAt": "2026-12-05",
     "applicationResearch": {
       "routeType": "speculative",
       "submissionMethods": [
@@ -120,7 +120,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-25"
+      "nextReviewAt": "2027-03-05"
     }
   },
   {
@@ -130,7 +130,7 @@
     "applicationUrl": "https://www.4a-games.com.mt/other-cv",
     "evidenceUrl": "https://www.4a-games.com.mt/careers",
     "notes": "Official careers page explicitly links an “Unsolicited Application” route for applicants who do not see a suitable position. Studio operates in Malta and Kyiv; the general route does not state remote or applicant-country eligibility.",
-    "checkedAt": "2026-11-27",
+    "checkedAt": "2026-12-05",
     "applicationResearch": {
       "routeType": "unsolicited",
       "submissionMethods": [
@@ -144,7 +144,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-25"
+      "nextReviewAt": "2027-03-05"
     }
   },
   {
@@ -154,7 +154,7 @@
     "applicationUrl": "https://www.a4vr.com/jobs",
     "evidenceUrl": "https://www.a4vr.com/jobs",
     "notes": "A4VR's official About page still describes its VR production studio and in-house game-design unit, but the previously recorded /jobs application URL currently serves a domain-reserved placeholder. The spontaneous-application invitation therefore cannot be reconfirmed; route paused pending direct confirmation from the company.",
-    "checkedAt": "2026-11-27",
+    "checkedAt": "2026-12-05",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -166,7 +166,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "paused",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-25"
+      "nextReviewAt": "2027-03-05"
     }
   },
   {
@@ -176,7 +176,7 @@
     "applicationUrl": "https://www.aarise.games/jobs/",
     "evidenceUrl": "https://www.aarise.games/jobs/",
     "notes": "Official Jobs page invites spontaneous applications and provides a form; asks for a CV and portfolio/showreel. Studio is in La Rochelle; listed roles are on-site or hybrid.",
-    "checkedAt": "2026-11-20",
+    "checkedAt": "2026-12-05",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -188,7 +188,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-18"
+      "nextReviewAt": "2027-03-05"
     }
   },
   {
@@ -232,7 +232,7 @@
     "applicationUrl": "https://abbeygames.com/jobs/",
     "evidenceUrl": "https://abbeygames.com/jobs/",
     "notes": "Official studio-controlled page explicitly invites open applications. Evidence: Open applications. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-11-27",
+    "checkedAt": "2026-12-05",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -244,7 +244,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-25"
+      "nextReviewAt": "2027-03-05"
     }
   },
   {
@@ -254,7 +254,7 @@
     "applicationUrl": "https://www.about-fun.com/jobs-open-application",
     "evidenceUrl": "https://www.about-fun.com/jobs",
     "notes": "Official studio-controlled page explicitly invites open applications. Evidence: Open Application. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-11-27",
+    "checkedAt": "2026-12-05",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -266,7 +266,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-25"
+      "nextReviewAt": "2027-03-05"
     }
   },
   {
@@ -276,7 +276,7 @@
     "applicationUrl": "https://www.abrakam.com/contact",
     "evidenceUrl": "https://www.abrakam.com/careers",
     "notes": "Official Careers page links a “Spontaneous apply” route and invites candidates whose profile does not match a current opening to send a CV and portfolio. The official Contact page explicitly identifies careers@abrakam.com for spontaneous applications and includes “Job application” in its enquiry form. The company is based at an official address in Angleur, Liège; remote and applicant-country eligibility are not stated.",
-    "checkedAt": "2026-11-27",
+    "checkedAt": "2026-12-05",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -293,7 +293,7 @@
       ],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-25"
+      "nextReviewAt": "2027-03-05"
     }
   },
   {
@@ -327,7 +327,7 @@
     "applicationUrl": "https://www.abyssal-interactive.com/en/careers",
     "evidenceUrl": "https://www.abyssal-interactive.com/en/careers",
     "notes": "Official careers page invites spontaneous applications if no listed role fits. Current freelance roles are remote; speculative applicant eligibility is not stated.",
-    "checkedAt": "2026-11-28",
+    "checkedAt": "2026-12-05",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -339,7 +339,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-26"
+      "nextReviewAt": "2027-03-05"
     }
   },
   {
