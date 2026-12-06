@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-06T18:40:12.884015+00:00",
+  "updated_at": "2026-12-06T22:16:33.009953+00:00",
   "feed_cursors": {
-    "wikidata_video_game_developers": "Q110476713",
+    "wikidata_video_game_developers": "Q122382429",
     "wikidata_game_developer_credits": "",
     "wikidata_video_game_companies": "",
-    "gamedevmap": "2901",
-    "wikidata_video_game_industry": "Q4046528",
-    "igdb_companies": "81181",
-    "scottish_games_industry": "200"
+    "gamedevmap": "3101",
+    "wikidata_video_game_industry": "Q51540919",
+    "igdb_companies": "82328",
+    "scottish_games_industry": ""
   },
   "feed_done": {
     "wikidata_video_game_developers": false,
@@ -19,8 +19,8 @@
     "igdb_companies": false,
     "scottish_games_industry": false
   },
-  "feed_index": 5,
-  "cycle": 192,
+  "feed_index": 1,
+  "cycle": 193,
   "cycle_additions": 0,
   "empty_cycles": 0,
   "saturated": false,
@@ -25112,7 +25112,8 @@
       "reason": "robots-disallowed",
       "source_cycle": 2,
       "sources_seen": [
-        "gamedevmap"
+        "gamedevmap",
+        "igdb_companies"
       ]
     },
     "GDM:01ec92b887dbae3c573e": {
@@ -103874,7 +103875,8 @@
       "reason": "no_explicit_speculative_route_found",
       "source_cycle": 2,
       "sources_seen": [
-        "gamedevmap"
+        "gamedevmap",
+        "igdb_companies"
       ]
     },
     "GDM:77923e14cccc1a511249": {
@@ -150282,7 +150284,8 @@
       "reason": "no_explicit_speculative_route_found",
       "source_cycle": 2,
       "sources_seen": [
-        "gamedevmap"
+        "gamedevmap",
+        "igdb_companies"
       ]
     },
     "GDM:d8adb707ae296373ffef": {
@@ -187217,7 +187220,8 @@
       "reason": "no_explicit_speculative_route_found",
       "source_cycle": 2,
       "sources_seen": [
-        "gamedevmap"
+        "gamedevmap",
+        "igdb_companies"
       ]
     },
     "GDM:cfb0442f1770c4c44640": {
@@ -206407,7 +206411,8 @@
       "reason": "no_explicit_speculative_route_found",
       "source_cycle": 2,
       "sources_seen": [
-        "gamedevmap"
+        "gamedevmap",
+        "igdb_companies"
       ]
     },
     "GDM:5a5a7af6c0ecc166f131": {
@@ -229905,7 +229910,8 @@
       "reason": "no_explicit_speculative_route_found",
       "source_id": "legacy_unattributed",
       "sources_seen": [
-        "wikidata_video_game_developers"
+        "wikidata_video_game_developers",
+        "igdb_companies"
       ]
     },
     "Q141750249": {
@@ -229994,7 +230000,8 @@
       "sources_seen": [
         "wikidata_video_game_developers",
         "wikidata_video_game_industry",
-        "gamedevmap"
+        "gamedevmap",
+        "igdb_companies"
       ]
     },
     "Q141779585": {
@@ -561634,6 +561641,846 @@
       "attempts": 1,
       "cycle": 191,
       "reason": "no_explicit_speculative_route_found"
+    },
+    "IGDB:81321": {
+      "qid": "IGDB:81321",
+      "source_cursor": "81321",
+      "entity_url": "https://www.igdb.com/companies/blue-sunflower-games",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Blue Sunflower Games",
+      "website": "https://bluesunflowergames.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T21:57:21.352199+00:00",
+      "checked_at": "2026-12-06T22:16:09.630363+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:81417": {
+      "qid": "IGDB:81417",
+      "source_cursor": "81417",
+      "entity_url": "https://www.igdb.com/companies/holm-studio",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Holm Studio",
+      "website": "https://holmgamestudio.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T21:57:21.352698+00:00",
+      "checked_at": "2026-12-06T22:16:09.630403+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:81422": {
+      "qid": "IGDB:81422",
+      "source_cursor": "81422",
+      "entity_url": "https://www.igdb.com/companies/hello-world-studios",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Hello World Studios",
+      "website": "https://helloworldstudios.io/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T21:57:21.352715+00:00",
+      "checked_at": "2026-12-06T22:16:09.630412+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:81447": {
+      "qid": "IGDB:81447",
+      "source_cursor": "81447",
+      "entity_url": "https://www.igdb.com/companies/team-negative",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Team Negative",
+      "website": "https://www.floornegative.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T21:57:21.353139+00:00",
+      "checked_at": "2026-12-06T22:16:09.630419+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:81497": {
+      "qid": "IGDB:81497",
+      "source_cursor": "81497",
+      "entity_url": "https://www.igdb.com/companies/illuminum-games",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Illuminum Games",
+      "website": "https://illuminumgames.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T21:57:21.353160+00:00",
+      "checked_at": "2026-12-06T22:16:09.630436+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:81504": {
+      "qid": "IGDB:81504",
+      "source_cursor": "81504",
+      "entity_url": "https://www.igdb.com/companies/mil3ab",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Mil3ab",
+      "website": "https://mil3ab.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T21:57:21.353175+00:00",
+      "checked_at": "2026-12-06T22:16:09.630442+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:81509": {
+      "qid": "IGDB:81509",
+      "source_cursor": "81509",
+      "entity_url": "https://www.igdb.com/companies/lost-minds",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Lost Minds",
+      "website": "https://www.lostminds.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T21:57:21.353192+00:00",
+      "checked_at": "2026-12-06T22:16:09.630449+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:81519": {
+      "qid": "IGDB:81519",
+      "source_cursor": "81519",
+      "entity_url": "https://www.igdb.com/companies/brainsoft-games",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Brainsoft Games",
+      "website": "https://brainsoft.games/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "no_route",
+      "discovered_at": "2026-12-06T21:57:21.353604+00:00",
+      "checked_at": "2026-12-06T22:16:09.630456+00:00",
+      "next_check_at": "2027-03-06",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "no_explicit_speculative_route_found"
+    },
+    "IGDB:81566": {
+      "qid": "IGDB:81566",
+      "source_cursor": "81566",
+      "entity_url": "https://www.igdb.com/companies/jobexi",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Jobexi",
+      "website": "https://marblecrownfall.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T21:57:21.354439+00:00",
+      "checked_at": "2026-12-06T22:16:15.071345+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:81585": {
+      "qid": "IGDB:81585",
+      "source_cursor": "81585",
+      "entity_url": "https://www.igdb.com/companies/groundbreakers-games",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Groundbreakers Games",
+      "website": "https://groundbreakersgames.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "no_route",
+      "discovered_at": "2026-12-06T21:57:21.354473+00:00",
+      "checked_at": "2026-12-06T22:16:15.071371+00:00",
+      "next_check_at": "2027-03-06",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "no_explicit_speculative_route_found"
+    },
+    "GDM:83fdbd854b81e31d148e": {
+      "qid": "GDM:83fdbd854b81e31d148e",
+      "entity_url": "https://www.gamedevmap.com/index.php?city=&count=100&country=&location=&query=&start=2901&state=&type=",
+      "source_id": "gamedevmap",
+      "source_name": "GameDevMap",
+      "source_start": "2901",
+      "name": "Extra Mustard Games",
+      "website": "https://extramustard.itch.io/",
+      "country": "United States",
+      "hq_city": "Orlando, Florida",
+      "country_code": "",
+      "company_type": "Microstudio",
+      "sources_seen": [
+        "gamedevmap"
+      ],
+      "source_cycle": 6,
+      "status": "retry",
+      "discovered_at": "2026-12-06T22:03:07.998702+00:00",
+      "checked_at": "2026-12-06T22:16:15.071381+00:00",
+      "next_check_at": "2026-12-13",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "http-status"
+    },
+    "GDM:de653f6869e2cb80c016": {
+      "qid": "GDM:de653f6869e2cb80c016",
+      "entity_url": "https://www.gamedevmap.com/index.php?city=&count=100&country=&location=&query=&start=2901&state=&type=",
+      "source_id": "gamedevmap",
+      "source_name": "GameDevMap",
+      "source_start": "2901",
+      "name": "Fahrettin's House",
+      "website": "https://www.fahrettinshouse.com/",
+      "country": "Türkiye",
+      "hq_city": "Ankara",
+      "country_code": "",
+      "company_type": "Developer and Publisher",
+      "sources_seen": [
+        "gamedevmap"
+      ],
+      "source_cycle": 6,
+      "status": "no_route",
+      "discovered_at": "2026-12-06T22:03:07.998777+00:00",
+      "checked_at": "2026-12-06T22:16:15.071389+00:00",
+      "next_check_at": "2027-03-06",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "no_explicit_speculative_route_found"
+    },
+    "IGDB:81593": {
+      "qid": "IGDB:81593",
+      "source_cursor": "81593",
+      "entity_url": "https://www.igdb.com/companies/bvb-games",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "BVB Games",
+      "website": "https://ultimatelevelbuilder.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "no_route",
+      "discovered_at": "2026-12-06T22:03:08.625367+00:00",
+      "checked_at": "2026-12-06T22:16:15.071396+00:00",
+      "next_check_at": "2027-03-06",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "no_explicit_speculative_route_found"
+    },
+    "IGDB:81611": {
+      "qid": "IGDB:81611",
+      "source_cursor": "81611",
+      "entity_url": "https://www.igdb.com/companies/envile-media",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Envile Media",
+      "website": "https://www.envile-media.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:03:08.625447+00:00",
+      "checked_at": "2026-12-06T22:16:15.071403+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:81641": {
+      "qid": "IGDB:81641",
+      "source_cursor": "81641",
+      "entity_url": "https://www.igdb.com/companies/achtung-autobahn",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Achtung Autobahn",
+      "website": "https://achtungautobahn.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "no_route",
+      "discovered_at": "2026-12-06T22:03:08.626119+00:00",
+      "checked_at": "2026-12-06T22:16:15.071409+00:00",
+      "next_check_at": "2027-03-06",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "no_explicit_speculative_route_found"
+    },
+    "IGDB:81652": {
+      "qid": "IGDB:81652",
+      "source_cursor": "81652",
+      "entity_url": "https://www.igdb.com/companies/laconic-software",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Laconic Software",
+      "website": "https://laconic.software/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:03:08.626136+00:00",
+      "checked_at": "2026-12-06T22:16:15.071415+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:81742": {
+      "qid": "IGDB:81742",
+      "source_cursor": "81742",
+      "entity_url": "https://www.igdb.com/companies/njp-studios",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "NJP Studios",
+      "website": "https://njpstudios.netlify.app/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "no_route",
+      "discovered_at": "2026-12-06T22:03:08.626181+00:00",
+      "checked_at": "2026-12-06T22:16:24.252759+00:00",
+      "next_check_at": "2027-03-06",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "no_explicit_speculative_route_found"
+    },
+    "IGDB:81747": {
+      "qid": "IGDB:81747",
+      "source_cursor": "81747",
+      "entity_url": "https://www.igdb.com/companies/tropisoft",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "TropiSoft",
+      "website": "https://tropisoft.app/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:03:08.626195+00:00",
+      "checked_at": "2026-12-06T22:16:24.252792+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:81771": {
+      "qid": "IGDB:81771",
+      "source_cursor": "81771",
+      "entity_url": "https://www.igdb.com/companies/blackmountainsstudio",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "BlackMountainsStudio",
+      "website": "https://nwb-presskit.vercel.app/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:03:08.626214+00:00",
+      "checked_at": "2026-12-06T22:16:24.252803+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:81832": {
+      "qid": "IGDB:81832",
+      "source_cursor": "81832",
+      "entity_url": "https://www.igdb.com/companies/studio-f",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Studio-F",
+      "website": "https://journeytd.de/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:03:08.627676+00:00",
+      "checked_at": "2026-12-06T22:16:24.252811+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:81853": {
+      "qid": "IGDB:81853",
+      "source_cursor": "81853",
+      "entity_url": "https://www.igdb.com/companies/purple-milk",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Purple Milk",
+      "website": "https://purplemilk.games/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:03:08.627712+00:00",
+      "checked_at": "2026-12-06T22:16:24.252818+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:81880": {
+      "qid": "IGDB:81880",
+      "source_cursor": "81880",
+      "entity_url": "https://www.igdb.com/companies/foxhound",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Foxhound",
+      "website": "https://foxhound.su/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:03:08.627745+00:00",
+      "checked_at": "2026-12-06T22:16:24.252824+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:81886": {
+      "qid": "IGDB:81886",
+      "source_cursor": "81886",
+      "entity_url": "https://www.igdb.com/companies/hermit-hollow",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Hermit Hollow",
+      "website": "https://hermithollow.dev/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:03:08.627762+00:00",
+      "checked_at": "2026-12-06T22:16:24.252830+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:81900": {
+      "qid": "IGDB:81900",
+      "source_cursor": "81900",
+      "entity_url": "https://www.igdb.com/companies/red-merle-games",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Red Merle Games",
+      "website": "https://littlecrossroads.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:03:08.627795+00:00",
+      "checked_at": "2026-12-06T22:16:24.252836+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:81904": {
+      "qid": "IGDB:81904",
+      "source_cursor": "81904",
+      "entity_url": "https://www.igdb.com/companies/caitlin-fisher",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Caitlin Fisher",
+      "website": "https://caitlinfisher.ca/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:03:08.627821+00:00",
+      "checked_at": "2026-12-06T22:16:26.753716+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:81906": {
+      "qid": "IGDB:81906",
+      "source_cursor": "81906",
+      "entity_url": "https://www.igdb.com/companies/modern-mammoth-games",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Modern Mammoth Games",
+      "website": "https://www.modernmammothgames.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:03:08.627835+00:00",
+      "checked_at": "2026-12-06T22:16:26.753749+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:81950": {
+      "qid": "IGDB:81950",
+      "source_cursor": "81950",
+      "entity_url": "https://www.igdb.com/companies/onboard-maritime-gaming",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Onboard Maritime Gaming",
+      "website": "https://www.onboardmaritime.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:09:52.767749+00:00",
+      "checked_at": "2026-12-06T22:16:26.753761+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:81971": {
+      "qid": "IGDB:81971",
+      "source_cursor": "81971",
+      "entity_url": "https://www.igdb.com/companies/punch-interactive",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Punch Interactive",
+      "website": "https://www.punchinteractive.io/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "retry",
+      "discovered_at": "2026-12-06T22:09:52.768450+00:00",
+      "checked_at": "2026-12-06T22:16:26.753770+00:00",
+      "next_check_at": "2026-12-13",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "robots-disallowed"
+    },
+    "IGDB:82024": {
+      "qid": "IGDB:82024",
+      "source_cursor": "82024",
+      "entity_url": "https://www.igdb.com/companies/jumave-games",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "JuMaVe Games",
+      "website": "https://www.blocksbeyondthestars.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:09:52.769405+00:00",
+      "checked_at": "2026-12-06T22:16:26.753776+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:82108": {
+      "qid": "IGDB:82108",
+      "source_cursor": "82108",
+      "entity_url": "https://www.igdb.com/companies/seegrid",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "SeeGrid",
+      "website": "https://www.seegrid.it/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:09:52.769869+00:00",
+      "checked_at": "2026-12-06T22:16:26.753783+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:82159": {
+      "qid": "IGDB:82159",
+      "source_cursor": "82159",
+      "entity_url": "https://www.igdb.com/companies/flora-games",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Flora Games",
+      "website": "https://flora.games/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "no_route",
+      "discovered_at": "2026-12-06T22:09:52.770268+00:00",
+      "checked_at": "2026-12-06T22:16:26.753791+00:00",
+      "next_check_at": "2027-03-06",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "no_explicit_speculative_route_found"
+    },
+    "IGDB:82197": {
+      "qid": "IGDB:82197",
+      "source_cursor": "82197",
+      "entity_url": "https://www.igdb.com/companies/kunstaat",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Kunstaat",
+      "website": "https://kunstaat.net/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:09:52.770654+00:00",
+      "checked_at": "2026-12-06T22:16:26.753797+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:82209": {
+      "qid": "IGDB:82209",
+      "source_cursor": "82209",
+      "entity_url": "https://www.igdb.com/companies/space-turtles",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Space Turtles",
+      "website": "https://strp.games/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "no_route",
+      "discovered_at": "2026-12-06T22:09:52.770671+00:00",
+      "checked_at": "2026-12-06T22:16:30.495801+00:00",
+      "next_check_at": "2027-03-06",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "no_explicit_speculative_route_found"
+    },
+    "IGDB:82292": {
+      "qid": "IGDB:82292",
+      "source_cursor": "82292",
+      "entity_url": "https://www.igdb.com/companies/nishant-bhadana-games",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Nishant Bhadana Games",
+      "website": "https://nishantbhadanagames.blogspot.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:09:52.770702+00:00",
+      "checked_at": "2026-12-06T22:16:30.495828+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:82302": {
+      "qid": "IGDB:82302",
+      "source_cursor": "82302",
+      "entity_url": "https://www.igdb.com/companies/monoc",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Monoc",
+      "website": "https://riho96666.wixsite.com/candle",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 21,
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:09:52.770718+00:00",
+      "checked_at": "2026-12-06T22:16:30.495841+00:00",
+      "next_check_at": "2027-01-05",
+      "attempts": 1,
+      "cycle": 192,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     }
   },
   "route_checks": {
@@ -561994,56 +562841,56 @@
     "Funny Tales": {
       "negative_count": 0,
       "gone_count": 0,
-      "last_result": "unknown",
-      "last_checked_at": "2026-11-29T13:31:54.515765+00:00"
+      "last_result": "active",
+      "last_checked_at": "2026-12-06T21:56:56.075667+00:00"
     },
     "Futurats": {
       "negative_count": 0,
       "gone_count": 0,
-      "last_result": "unknown",
-      "last_checked_at": "2026-11-29T13:31:56.080832+00:00"
+      "last_result": "active",
+      "last_checked_at": "2026-12-06T21:56:57.912824+00:00"
     },
     "Futureplay Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-29T13:31:57.501281+00:00"
+      "last_checked_at": "2026-12-06T21:56:59.198155+00:00"
     },
     "G7 Studio": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-29T13:31:59.126768+00:00"
+      "last_checked_at": "2026-12-06T21:57:00.647078+00:00"
     },
     "Game Tailors": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-29T13:32:02.680341+00:00"
+      "last_checked_at": "2026-12-06T21:57:04.295739+00:00"
     },
     "GauravGo Games Technologies": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-29T13:32:09.674932+00:00"
+      "last_checked_at": "2026-12-06T21:57:11.311793+00:00"
     },
     "Ghost Ship Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "unknown",
-      "last_checked_at": "2026-11-29T13:32:10.125059+00:00"
+      "last_checked_at": "2026-12-06T21:57:11.455100+00:00"
     },
     "Glowmade": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-29T13:32:13.805980+00:00"
+      "last_checked_at": "2026-12-06T21:57:14.721460+00:00"
     },
     "GOALS": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-29T20:57:23.863504+00:00"
+      "last_checked_at": "2026-12-06T21:57:18.256007+00:00"
     },
     "Gold Town Games": {
       "negative_count": 0,
@@ -563567,19 +564414,19 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-29T13:32:01.041061+00:00"
+      "last_checked_at": "2026-12-06T21:57:02.626234+00:00"
     },
     "Garena": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-29T13:32:06.881910+00:00"
+      "last_checked_at": "2026-12-06T21:57:08.680813+00:00"
     },
     "GoE-Craft": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-11-29T20:57:25.582361+00:00"
+      "last_checked_at": "2026-12-06T21:57:20.007635+00:00"
     },
     "Halfbrick Studios": {
       "negative_count": 0,
@@ -563756,13 +564603,13 @@
       "last_checked_at": "2026-12-06T01:16:56.722407+00:00"
     }
   },
-  "route_check_index": 110,
+  "route_check_index": 122,
   "stats": {
-    "candidates_seen": 28638,
+    "candidates_seen": 28684,
     "routes_verified": 142,
     "excluded": 118,
-    "no_route": 10444,
-    "needs_review": 8197
+    "no_route": 10452,
+    "needs_review": 8222
   },
   "source_stats": {
     "wikidata_video_game_developers": {
@@ -563777,19 +564624,19 @@
       "last_pass_verified": 0,
       "last_pass_incomplete_candidates": 20,
       "cycle_candidate_entities": 0,
-      "consecutive_failures": 1,
-      "last_error": "RuntimeError: Wikidata returned HTTP 502",
+      "consecutive_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-06T18:35:44.881564+00:00",
-      "last_success_at": "2026-12-06T18:34:38.897025+00:00",
-      "next_retry_at": "2026-12-06T18:40:44.881584+00:00"
+      "last_success_at": "2026-12-06T22:16:09.189415+00:00",
+      "next_retry_at": null
     },
     "wikidata_game_developer_credits": {
-      "cycle": 151,
+      "cycle": 152,
       "cycle_additions": 0,
-      "empty_cycles": 138,
+      "empty_cycles": 139,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-12-06T18:40:12.879425+00:00",
+      "last_pass_completed_at": "2026-12-06T22:16:33.000266+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -563798,16 +564645,16 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-06T13:43:57.312221+00:00",
-      "last_success_at": "2026-12-06T18:31:15.604546+00:00",
+      "last_success_at": "2026-12-06T22:11:20.623470+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_companies": {
-      "cycle": 192,
+      "cycle": 193,
       "cycle_additions": 0,
-      "empty_cycles": 190,
+      "empty_cycles": 191,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-12-06T18:40:12.879425+00:00",
+      "last_pass_completed_at": "2026-12-06T22:16:33.000266+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -563815,8 +564662,8 @@
       "cycle_candidate_entities": 0,
       "consecutive_failures": 0,
       "last_error": null,
-      "last_failure_at": "2026-11-21T02:36:55.240087+00:00",
-      "last_success_at": "2026-12-06T18:23:30.272389+00:00",
+      "last_failure_at": "2026-12-06T22:00:53.147777+00:00",
+      "last_success_at": "2026-12-06T22:07:30.463548+00:00",
       "next_retry_at": null
     },
     "gamedevmap": {
@@ -563830,11 +564677,11 @@
       "last_pass_candidates": 9,
       "last_pass_verified": 1,
       "last_pass_incomplete_candidates": 1281,
-      "cycle_candidate_entities": 27,
+      "cycle_candidate_entities": 29,
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-08T10:07:45.439016+00:00",
-      "last_success_at": "2026-12-06T18:37:56.877567+00:00",
+      "last_success_at": "2026-12-06T22:09:51.602394+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_industry": {
@@ -563852,13 +564699,13 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-30T14:35:49.346843+00:00",
-      "last_success_at": "2026-12-06T18:36:50.815824+00:00",
+      "last_success_at": "2026-12-06T22:08:45.501586+00:00",
       "next_retry_at": null
     },
     "igdb_companies": {
       "cycle": 21,
       "cycle_additions": 0,
-      "cycle_candidate_entities": 258,
+      "cycle_candidate_entities": 302,
       "empty_cycles": 0,
       "saturated": false,
       "complete": false,
@@ -563870,17 +564717,17 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-06T18:25:43.622100+00:00",
+      "last_success_at": "2026-12-06T22:09:52.355563+00:00",
       "next_retry_at": null
     },
     "scottish_games_industry": {
-      "cycle": 99,
+      "cycle": 100,
       "cycle_additions": 0,
       "cycle_candidate_entities": 0,
       "empty_cycles": 0,
       "saturated": false,
       "complete": false,
-      "last_pass_completed_at": "2026-12-06T14:02:51.183305+00:00",
+      "last_pass_completed_at": "2026-12-06T22:16:33.000266+00:00",
       "last_pass_status": "incomplete",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -563888,7 +564735,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-05T02:45:44.458566+00:00",
-      "last_success_at": "2026-12-06T18:27:43.093540+00:00",
+      "last_success_at": "2026-12-06T21:57:49.345753+00:00",
       "next_retry_at": null
     }
   },
@@ -628104,6 +628951,138 @@
       "reason": "same_official_domain_different_entity_name",
       "status": "needs_review",
       "discovered_at": "2026-12-06T18:25:44.138646+00:00"
+    },
+    {
+      "qid": "IGDB:81295",
+      "name": "Brummelliana",
+      "website": "https://brummelliana.straw.page/",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "entity_url": "https://www.igdb.com/companies/brummelliana",
+      "related_candidate_qid": "IGDB:72579",
+      "reason": "same_official_domain_different_entity_name",
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T21:57:21.352148+00:00"
+    },
+    {
+      "qid": "IGDB:81413",
+      "name": "Sealog Studios",
+      "website": "https://www.facebook.com/sealogstudios/",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "entity_url": "https://www.igdb.com/companies/sealog-studios",
+      "related_candidate_qid": "GDM:20476e44db643e120351",
+      "reason": "same_official_domain_different_entity_name",
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T21:57:21.352669+00:00"
+    },
+    {
+      "qid": "IGDB:81446",
+      "name": "PontiusStone",
+      "website": "https://www.youtube.com/@pontius_stone",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "entity_url": "https://www.igdb.com/companies/pontiusstone",
+      "related_candidate_qid": "IGDB:24056",
+      "reason": "same_official_domain_different_entity_name",
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T21:57:21.353118+00:00"
+    },
+    {
+      "qid": "IGDB:81526",
+      "name": "Filly Gamez",
+      "website": "https://web.archive.org/web/20140209001417/http://www.fillygamez.com/",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "entity_url": "https://www.igdb.com/companies/filly-gamez",
+      "related_candidate_qid": "Q964885",
+      "reason": "same_official_domain_different_entity_name",
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T21:57:21.354006+00:00"
+    },
+    {
+      "qid": "IGDB:81804",
+      "name": "iShover",
+      "website": "https://rpg.blue/home.php?mod=space&uid=80923",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "entity_url": "https://www.igdb.com/companies/ishover",
+      "related_candidate_qid": "IGDB:64916",
+      "reason": "same_official_domain_different_entity_name",
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:03:08.626626+00:00"
+    },
+    {
+      "qid": "IGDB:81909",
+      "name": "Mercenary",
+      "website": "https://web.archive.org/web/20180806153838/http://apocaly-san.com/",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "entity_url": "https://www.igdb.com/companies/mercenary",
+      "related_candidate_qid": "Q964885",
+      "reason": "same_official_domain_different_entity_name",
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:03:08.628193+00:00"
+    },
+    {
+      "qid": "IGDB:82001",
+      "name": "Maxolith",
+      "website": "https://www.maxolith.com.au/",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "entity_url": "https://www.igdb.com/companies/maxolith",
+      "related_candidate_qid": "Q141735172",
+      "reason": "same_official_domain_different_entity_name",
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:09:52.768947+00:00"
+    },
+    {
+      "qid": "IGDB:82004",
+      "name": "Yoshikawa",
+      "website": "https://madeinroom.web.fc2.com/",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "entity_url": "https://www.igdb.com/companies/yoshikawa",
+      "related_candidate_qid": "Q114408713",
+      "reason": "same_official_domain_different_entity_name",
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:09:52.769376+00:00"
+    },
+    {
+      "qid": "IGDB:82047",
+      "name": "Bokujou no Gyuuniku",
+      "website": "https://usinoniku.blog130.fc2.com/",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "entity_url": "https://www.igdb.com/companies/bokujou-no-gyuuniku",
+      "related_candidate_qid": "Q114408713",
+      "reason": "same_official_domain_different_entity_name",
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:09:52.769822+00:00"
+    },
+    {
+      "qid": "IGDB:82127",
+      "name": "Cuelebre Cult",
+      "website": "https://impress.games/press-kit/cuelebre-cult",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "entity_url": "https://www.igdb.com/companies/cuelebre-cult",
+      "related_candidate_qid": "GDM:b6b63705328ff86655ff",
+      "reason": "same_official_domain_different_entity_name",
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:09:52.770229+00:00"
+    },
+    {
+      "qid": "IGDB:82309",
+      "name": "SpikeCation",
+      "website": "https://github.com/Bruhcation",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "entity_url": "https://www.igdb.com/companies/spikecation",
+      "related_candidate_qid": "IGDB:25547",
+      "reason": "same_official_domain_different_entity_name",
+      "status": "needs_review",
+      "discovered_at": "2026-12-06T22:09:52.771091+00:00"
     }
   ]
 }
