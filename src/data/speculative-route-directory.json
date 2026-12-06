@@ -2571,7 +2571,7 @@
     "applicationUrl": "https://favogames.com/careers",
     "evidenceUrl": "https://favogames.com/careers",
     "notes": "The official Careers page has an explicit Open application option for candidates with skills not listed in the current roles and asks how they would improve the studio's games. The site form accepts a CV and portfolio link, is used to consider applicants for jobs, and says the studio replies to every application. The five-person Istanbul team says it works remotely from anywhere; country-specific legal/contract arrangements are not detailed.",
-    "checkedAt": "2026-11-22",
+    "checkedAt": "2026-12-06",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -2585,7 +2585,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-20"
+      "nextReviewAt": "2027-03-06"
     }
   },
   {
@@ -2595,7 +2595,7 @@
     "applicationUrl": "https://fawkesgames.com/en/careers/",
     "evidenceUrl": "https://fawkesgames.com/en/careers/",
     "notes": "The official Careers page explicitly invites spontaneous applications by email and says work can be remote from anywhere. Its landing page still lists five freelance disciplines (Unity game engineering, 2D game art, game design, production and pixel art), with Europe-friendly time zones preferred. The linked Breezy ATS currently exposes one concrete vacancy: Senior Unreal Engineer (contractor), worldwide remote, 12-month contract, Eastern Europe preferred, requiring 5+ years of Unreal Engine and strong C++/Blueprint/shader experience. The landing-page role list and live ATS board are not fully aligned; confirm the specific role before applying.",
-    "checkedAt": "2026-11-29",
+    "checkedAt": "2026-12-06",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -2621,7 +2621,7 @@
       ],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-27"
+      "nextReviewAt": "2027-03-06"
     }
   },
   {
@@ -2631,7 +2631,7 @@
     "applicationUrl": "https://careers.fenris.com/en/register-your-interest/new",
     "evidenceUrl": "https://fenris.com/careers",
     "notes": "The official careers FAQ says applicants without a matching vacancy can make a general application and have their CV added to the database. The linked Pinpoint careers platform has a dedicated “Register Your Interest” form under “Speculative Applications”, with CV upload and location/department preferences.",
-    "checkedAt": "2026-11-29",
+    "checkedAt": "2026-12-06",
     "applicationResearch": {
       "routeType": "speculative",
       "submissionMethods": [
@@ -2645,7 +2645,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "employer_managed_career_platform",
-      "nextReviewAt": "2027-02-27"
+      "nextReviewAt": "2027-03-06"
     }
   },
   {
@@ -2655,7 +2655,7 @@
     "applicationUrl": "https://www.flashbulbgames.com/blank",
     "evidenceUrl": "https://www.flashbulbgames.com/blank",
     "notes": "The official Jobs page states there are currently no open positions and explicitly invites unsolicited applications by email to job@flashbulbgames.com. The studio's July 2026 privacy policy confirms that job applications are processed when submitted by email. Remote and cross-border applicant eligibility are not stated.",
-    "checkedAt": "2026-11-29",
+    "checkedAt": "2026-12-06",
     "applicationResearch": {
       "routeType": "unsolicited",
       "submissionMethods": [
@@ -2669,7 +2669,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-27"
+      "nextReviewAt": "2027-03-06"
     }
   },
   {
@@ -2679,7 +2679,7 @@
     "applicationUrl": "https://www.flowgamestudio.com/opportunities",
     "evidenceUrl": "https://www.flowgamestudio.com/opportunities",
     "notes": "The official Opportunities page invites Expressions of Interest and provides an email submission route. Flow Studio is based in Brisbane, Australia; remote and international eligibility are not stated.",
-    "checkedAt": "2026-11-29",
+    "checkedAt": "2026-12-06",
     "applicationResearch": {
       "routeType": "discipline_specific",
       "submissionMethods": [
@@ -2695,7 +2695,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-27"
+      "nextReviewAt": "2027-03-06"
     },
     "submissionMethods": [
       "email"
@@ -2714,7 +2714,7 @@
     "applicationUrl": "https://careers.foolstheory.com/connect",
     "evidenceUrl": "https://careers.foolstheory.com/",
     "notes": "The official Teamtailor Careers site provides an Open Applications/Connect form with discipline selections and future-opportunity notifications. The studio is based in Bielsko-Biała and says remote work is available within approximately two hours of GMT+1; confirm any role-specific country and work-authorisation constraints.",
-    "checkedAt": "2026-11-29",
+    "checkedAt": "2026-12-06",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -2737,7 +2737,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "employer_managed_career_platform",
-      "nextReviewAt": "2027-02-27"
+      "nextReviewAt": "2027-03-06"
     },
     "submissionMethods": [
       "ats"
@@ -2764,7 +2764,7 @@
     "applicationUrl": "https://formation.games/careers",
     "evidenceUrl": "https://formation.games/careers",
     "notes": "The official Careers page invites general applications and provides a CV/portfolio/cover-letter email route. The studio is identified as a UK-based independent sports-game developer; the page does not state remote or cross-border applicant eligibility.",
-    "checkedAt": "2026-11-29",
+    "checkedAt": "2026-12-06",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -2778,7 +2778,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-27"
+      "nextReviewAt": "2027-03-06"
     },
     "submissionMethods": [
       "email"
@@ -2794,7 +2794,7 @@
     "applicationUrl": "https://frimastudio.com/en/careers/",
     "evidenceUrl": "https://frimastudio.com/en/careers/",
     "notes": "Official Québec careers page lists a Spontaneous Application and invites interested candidates to send an English CV and cover letter.",
-    "checkedAt": "2026-11-29",
+    "checkedAt": "2026-12-06",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -2808,7 +2808,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-27"
+      "nextReviewAt": "2027-03-06"
     }
   },
   {
@@ -2818,7 +2818,7 @@
     "applicationUrl": "https://www.frozenbyte.com/careers/",
     "evidenceUrl": "https://www.frozenbyte.com/careers/",
     "notes": "The current official Careers page reports no open vacancies but explicitly accepts open applications year-round and asks for a portfolio plus a short introduction by email. Relocation to Helsinki is preferred; the current page says hybrid and remote arrangements may be supported for the right fit. This is a general spontaneous route, not a current advertised vacancy.",
-    "checkedAt": "2026-11-22",
+    "checkedAt": "2026-12-06",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -2834,7 +2834,7 @@
       ],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-20"
+      "nextReviewAt": "2027-03-06"
     }
   },
   {
@@ -2844,7 +2844,7 @@
     "applicationUrl": "https://www.full-fat.com/jobs/",
     "evidenceUrl": "https://www.full-fat.com/jobs/",
     "notes": "The official Jobs page states there are no current vacancies and explicitly invites speculative applications by email. The page identifies Warwick as the studio location; remote and international applicant eligibility are not stated.",
-    "checkedAt": "2026-11-29",
+    "checkedAt": "2026-12-06",
     "applicationResearch": {
       "routeType": "speculative",
       "submissionMethods": [
@@ -2858,7 +2858,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-27"
+      "nextReviewAt": "2027-03-06"
     },
     "submissionMethods": [
       "email"
@@ -2896,7 +2896,7 @@
     "applicationUrl": "https://joinus.fundaygames.dk/jobs/7277761-unsolicited-application",
     "evidenceUrl": "https://joinus.fundaygames.dk/jobs/7277761-unsolicited-application",
     "notes": "Official Teamtailor Unsolicited Application invites CVs and a brief introduction when no current position matches. The application is listed as hybrid in Aarhus; broader applicant-country eligibility is not stated.",
-    "checkedAt": "2026-11-29",
+    "checkedAt": "2026-12-06",
     "applicationResearch": {
       "routeType": "unsolicited",
       "submissionMethods": [
@@ -2908,7 +2908,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "employer_managed_career_platform",
-      "nextReviewAt": "2027-02-27"
+      "nextReviewAt": "2027-03-06"
     }
   },
   {
@@ -2918,7 +2918,7 @@
     "applicationUrl": "https://www.funder-games.com/careers/general-application/",
     "evidenceUrl": "https://www.funder-games.com/careers/",
     "notes": "Official General Application invites senior contributors with shipped work and production judgment. IMPORTANT: the studio says its current development roles are volunteer collaborations while its project pursues funding and publishing; there are no guaranteed paid roles at this stage. The team works fully remotely, mainly around US Central Time with flexibility for contributors elsewhere. The application page says the studio responds only when there is a strong fit.",
-    "checkedAt": "2026-11-29",
+    "checkedAt": "2026-12-06",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -2941,7 +2941,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-27"
+      "nextReviewAt": "2027-03-06"
     }
   },
   {
