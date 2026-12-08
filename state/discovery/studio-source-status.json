@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T23:43:52+00:00",
-  "discovery_state_updated_at": "2026-12-07T23:42:43.240359+00:00",
-  "workflow_run_id": "47943328986",
-  "workflow_run_number": "288",
-  "workflow_commit": "6531443d1cc6a02be780249635a9567b44a64a29",
+  "updated_at": "2026-12-08T05:33:40+00:00",
+  "discovery_state_updated_at": "2026-12-08T05:32:29.362696+00:00",
+  "workflow_run_id": "47992009492",
+  "workflow_run_number": "289",
+  "workflow_commit": "f88467e617cbea7affb330f0f950e2a54b04731d",
   "igdb_enabled": true,
   "source_count": 7,
   "enabled_source_count": 7,
@@ -12,12 +12,12 @@
   "candidate_pool_size": 23715,
   "candidate_due_counts": {
     "queued": 143,
-    "retry": 0,
+    "retry": 491,
     "no_route": 0,
-    "needs_review": 0
+    "needs_review": 618
   },
-  "candidate_due_total": 143,
-  "identity_review_queue_count": 5384,
+  "candidate_due_total": 1252,
+  "identity_review_queue_count": 5386,
   "candidate_status_counts": {
     "queued": 143,
     "retry": 5023,
@@ -56,11 +56,13 @@
         "non-public-host-or-dns-failure": 1,
         "official_domain_already_in_directory": 1
       },
-      "candidate_due_counts": {},
+      "candidate_due_counts": {
+        "retry": 1
+      },
       "consecutive_failures": 0,
       "last_error": null,
-      "last_failure_at": "2026-12-07T09:16:33.439585+00:00",
-      "last_success_at": "2026-12-07T15:51:05.778685+00:00",
+      "last_failure_at": "2026-12-08T05:15:03.788290+00:00",
+      "last_success_at": "2026-12-08T05:32:28.673257+00:00",
       "next_retry_at": null
     },
     "wikidata_game_developer_credits": {
@@ -79,20 +81,20 @@
       "candidate_status_counts": {},
       "candidate_reason_counts": {},
       "candidate_due_counts": {},
-      "consecutive_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-07T09:00:54.337769+00:00",
+      "consecutive_failures": 3,
+      "last_error": "RuntimeError: Wikidata batch failed safely: TimeoutError",
+      "last_failure_at": "2026-12-08T05:29:48.622935+00:00",
       "last_success_at": "2026-12-07T23:27:55.126164+00:00",
-      "next_retry_at": null
+      "next_retry_at": "2026-12-08T05:49:48.622953+00:00"
     },
     "wikidata_video_game_companies": {
       "label": "Wikidata: video-game company entities",
       "enabled": true,
-      "cycle": 198,
-      "empty_complete_passes": 196,
+      "cycle": 199,
+      "empty_complete_passes": 197,
       "saturated": true,
       "last_pass_status": "saturated",
-      "last_pass_completed_at": "2026-12-07T23:42:43.224612+00:00",
+      "last_pass_completed_at": "2026-12-08T05:32:29.356187+00:00",
       "new_candidate_entities_last_pass": 0,
       "verified_routes_last_pass": 0,
       "incomplete_candidates_last_pass": 0,
@@ -104,7 +106,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-06T22:00:53.147777+00:00",
-      "last_success_at": "2026-12-07T23:24:29.801892+00:00",
+      "last_success_at": "2026-12-08T05:12:43.016317+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_industry": {
@@ -135,11 +137,14 @@
         "portfolio_or_company_content_exclusion": 9,
         "relevant_career_page_unavailable": 4
       },
-      "candidate_due_counts": {},
+      "candidate_due_counts": {
+        "retry": 36,
+        "needs_review": 1
+      },
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-30T14:35:49.346843+00:00",
-      "last_success_at": "2026-12-07T23:25:36.358346+00:00",
+      "last_success_at": "2026-12-08T05:20:04.454949+00:00",
       "next_retry_at": null
     },
     "gamedevmap": {
@@ -183,12 +188,14 @@
         "verified_route_name_matches_existing_studio_but_domain_differs": 1
       },
       "candidate_due_counts": {
+        "retry": 2,
+        "needs_review": 19,
         "queued": 6
       },
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-08T10:07:45.439016+00:00",
-      "last_success_at": "2026-12-07T23:29:42.192263+00:00",
+      "last_success_at": "2026-12-08T05:21:10.857070+00:00",
       "next_retry_at": null
     },
     "igdb_companies": {
@@ -230,6 +237,8 @@
         "unexpected-content-type": 1
       },
       "candidate_due_counts": {
+        "retry": 452,
+        "needs_review": 598,
         "queued": 137
       },
       "consecutive_failures": 0,

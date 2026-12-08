@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-07T23:42:43.240359+00:00",
+  "updated_at": "2026-12-08T05:32:29.362696+00:00",
   "feed_cursors": {
-    "wikidata_video_game_developers": "",
+    "wikidata_video_game_developers": "Q113621065",
     "wikidata_game_developer_credits": "",
     "wikidata_video_game_companies": "",
-    "gamedevmap": "5301",
-    "wikidata_video_game_industry": "",
+    "gamedevmap": "5601",
+    "wikidata_video_game_industry": "Q108431347",
     "igdb_companies": "86516",
     "scottish_games_industry": "100"
   },
@@ -19,8 +19,8 @@
     "igdb_companies": true,
     "scottish_games_industry": false
   },
-  "feed_index": 5,
-  "cycle": 198,
+  "feed_index": 1,
+  "cycle": 199,
   "cycle_additions": 0,
   "empty_cycles": 0,
   "saturated": false,
@@ -423188,7 +423188,8 @@
       "country_code": "",
       "company_type": "Developer",
       "sources_seen": [
-        "igdb_companies"
+        "igdb_companies",
+        "gamedevmap"
       ],
       "source_cycle": 20,
       "status": "needs_review",
@@ -500179,7 +500180,8 @@
       "country_code": "",
       "company_type": "Developer",
       "sources_seen": [
-        "igdb_companies"
+        "igdb_companies",
+        "gamedevmap"
       ],
       "source_cycle": 20,
       "status": "retry",
@@ -572640,61 +572642,61 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-01T05:12:16.557898+00:00"
+      "last_checked_at": "2026-12-08T05:09:38.041122+00:00"
     },
     "Minder Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-01T05:12:18.217322+00:00"
+      "last_checked_at": "2026-12-08T05:09:39.388875+00:00"
     },
     "Mindstorm Studios": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-01T05:12:19.779881+00:00"
+      "last_checked_at": "2026-12-08T05:09:40.773653+00:00"
     },
     "Modern Wolf": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-01T05:12:23.404067+00:00"
+      "last_checked_at": "2026-12-08T05:09:43.917997+00:00"
     },
     "Monstronauts": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "unknown",
-      "last_checked_at": "2026-12-01T05:12:25.176261+00:00"
+      "last_checked_at": "2026-12-08T05:09:45.840025+00:00"
     },
     "MVRX games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-01T05:12:28.022452+00:00"
+      "last_checked_at": "2026-12-08T05:09:48.115191+00:00"
     },
     "Myrkur": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-01T05:12:31.448126+00:00"
+      "last_checked_at": "2026-12-08T05:09:51.324821+00:00"
     },
     "Nacon Studio Milan": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-01T05:12:35.845480+00:00"
+      "last_checked_at": "2026-12-08T05:09:54.994464+00:00"
     },
     "Ndemic Creations": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-01T05:12:38.060043+00:00"
+      "last_checked_at": "2026-12-08T05:09:57.059684+00:00"
     },
     "Next Level Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-01T07:01:11.360292+00:00"
+      "last_checked_at": "2026-12-08T05:09:59.854323+00:00"
     },
     "Nikity Games Studio": {
       "negative_count": 0,
@@ -574020,13 +574022,13 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-01T05:12:21.157831+00:00"
+      "last_checked_at": "2026-12-08T05:09:42.106288+00:00"
     },
     "Next Big Game Studio": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-01T07:01:09.979924+00:00"
+      "last_checked_at": "2026-12-08T05:09:58.527327+00:00"
     },
     "Playing History": {
       "negative_count": 0,
@@ -574053,9 +574055,9 @@
       "last_checked_at": "2026-12-06T01:16:56.722407+00:00"
     }
   },
-  "route_check_index": 182,
+  "route_check_index": 194,
   "stats": {
-    "candidates_seen": 29099,
+    "candidates_seen": 29101,
     "routes_verified": 142,
     "excluded": 120,
     "no_route": 10541,
@@ -574076,8 +574078,8 @@
       "cycle_candidate_entities": 0,
       "consecutive_failures": 0,
       "last_error": null,
-      "last_failure_at": "2026-12-07T09:16:33.439585+00:00",
-      "last_success_at": "2026-12-07T15:51:05.778685+00:00",
+      "last_failure_at": "2026-12-08T05:15:03.788290+00:00",
+      "last_success_at": "2026-12-08T05:32:28.673257+00:00",
       "next_retry_at": null
     },
     "wikidata_game_developer_credits": {
@@ -574092,19 +574094,19 @@
       "last_pass_verified": 0,
       "last_pass_incomplete_candidates": 0,
       "cycle_candidate_entities": 0,
-      "consecutive_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-07T09:00:54.337769+00:00",
+      "consecutive_failures": 3,
+      "last_error": "RuntimeError: Wikidata batch failed safely: TimeoutError",
+      "last_failure_at": "2026-12-08T05:29:48.622935+00:00",
       "last_success_at": "2026-12-07T23:27:55.126164+00:00",
-      "next_retry_at": null
+      "next_retry_at": "2026-12-08T05:49:48.622953+00:00"
     },
     "wikidata_video_game_companies": {
-      "cycle": 198,
+      "cycle": 199,
       "cycle_additions": 0,
-      "empty_cycles": 196,
+      "empty_cycles": 197,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-12-07T23:42:43.224612+00:00",
+      "last_pass_completed_at": "2026-12-08T05:32:29.356187+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -574113,7 +574115,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-06T22:00:53.147777+00:00",
-      "last_success_at": "2026-12-07T23:24:29.801892+00:00",
+      "last_success_at": "2026-12-08T05:12:43.016317+00:00",
       "next_retry_at": null
     },
     "gamedevmap": {
@@ -574127,11 +574129,11 @@
       "last_pass_candidates": 9,
       "last_pass_verified": 1,
       "last_pass_incomplete_candidates": 1281,
-      "cycle_candidate_entities": 38,
+      "cycle_candidate_entities": 40,
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-08T10:07:45.439016+00:00",
-      "last_success_at": "2026-12-07T23:29:42.192263+00:00",
+      "last_success_at": "2026-12-08T05:21:10.857070+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_industry": {
@@ -574149,7 +574151,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-30T14:35:49.346843+00:00",
-      "last_success_at": "2026-12-07T23:25:36.358346+00:00",
+      "last_success_at": "2026-12-08T05:20:04.454949+00:00",
       "next_retry_at": null
     },
     "igdb_companies": {
@@ -638797,6 +638799,30 @@
       "reason": "same_official_domain_different_entity_name",
       "status": "needs_review",
       "discovered_at": "2026-12-07T23:21:06.570211+00:00"
+    },
+    {
+      "qid": "GDM:2e6a32f0775b99893ea1",
+      "name": "Levelap Games",
+      "website": "https://levelapgames.pp.ua/",
+      "source_id": "gamedevmap",
+      "source_name": "GameDevMap",
+      "entity_url": "https://www.gamedevmap.com/index.php?city=&count=100&country=&location=&query=&start=5301&state=&type=",
+      "related_candidate_qid": "IGDB:72745",
+      "reason": "same_official_domain_different_entity_name",
+      "status": "needs_review",
+      "discovered_at": "2026-12-08T05:15:03.391886+00:00"
+    },
+    {
+      "qid": "GDM:ce436d605875ae714532",
+      "name": "Luke Vincent [Automaton Heart]",
+      "website": "https://lukewasthefish.com/",
+      "source_id": "gamedevmap",
+      "source_name": "GameDevMap",
+      "entity_url": "https://www.gamedevmap.com/index.php?city=&count=100&country=&location=&query=&start=5501&state=&type=",
+      "related_candidate_qid": "IGDB:56628",
+      "reason": "same_official_domain_different_entity_name",
+      "status": "needs_review",
+      "discovered_at": "2026-12-08T05:21:11.515536+00:00"
     }
   ]
 }
