@@ -6711,7 +6711,7 @@
     "applicationUrl": "https://sansstrings.studio/careers/",
     "evidenceUrl": "https://sansstrings.studio/careers/",
     "notes": "Official studio-controlled page explicitly invites discipline specific applications. Evidence: Expression of Interest. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-09",
     "applicationResearch": {
       "routeType": "discipline_specific",
       "submissionMethods": [
@@ -6723,7 +6723,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-03"
+      "nextReviewAt": "2027-03-09"
     }
   },
   {
@@ -6757,7 +6757,7 @@
     "applicationUrl": "https://sencorpgames.com/careers/",
     "evidenceUrl": "https://sencorpgames.com/careers/",
     "notes": "Official careers page lists Open application alongside role listings; the studio describes its work model as remote-friendly.",
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-09",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -6769,7 +6769,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-03"
+      "nextReviewAt": "2027-03-09"
     }
   },
   {
@@ -6779,7 +6779,7 @@
     "applicationUrl": "https://serenityforge.com/careers",
     "evidenceUrl": "https://serenityforge.com/careers",
     "notes": "Official Careers page accepts open applications for unlisted jobs by email to jobs@serenityforge.com. Applicants should include a résumé, optional cover letter and relevant supplementary materials or links. The page does not specify the applicant-country eligibility or work model for open applications.",
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-09",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -6798,7 +6798,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-03"
+      "nextReviewAt": "2027-03-09"
     }
   },
   {
@@ -6808,7 +6808,7 @@
     "applicationUrl": "https://jobs.shirogames.com/jobs/general-application/",
     "evidenceUrl": "https://jobs.shirogames.com/jobs/general-application/",
     "notes": "Official careers page has a General Application and invites experienced game developers to introduce themselves even when their profile does not match a listed vacancy. Applications are accepted by email at jobs@shirogames.com. The studio identifies Bordeaux as its home and explicitly invites candidates to live there; no remote or cross-border eligibility is stated.",
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-09",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -6824,7 +6824,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-03"
+      "nextReviewAt": "2027-03-09"
     }
   },
   {
@@ -6876,7 +6876,7 @@
     "applicationUrl": "https://careers.smartrecruiters.com/SilentGames",
     "evidenceUrl": "https://careers.smartrecruiters.com/SilentGames",
     "notes": "Official studio-controlled page explicitly invites speculative applications. Evidence: speculative application. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-09",
     "applicationResearch": {
       "routeType": "speculative",
       "submissionMethods": [
@@ -6889,7 +6889,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "employer_managed_career_platform",
-      "nextReviewAt": "2027-03-03"
+      "nextReviewAt": "2027-03-09"
     }
   },
   {
@@ -6899,7 +6899,7 @@
     "applicationUrl": "https://silkroadstudios.net/jobs/",
     "evidenceUrl": "https://silkroadstudios.net/jobs/",
     "notes": "Official studio-controlled page explicitly invites unsolicited applications. Evidence: unsolicited applications. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-09",
     "applicationResearch": {
       "routeType": "unsolicited",
       "submissionMethods": [
@@ -6912,7 +6912,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-03"
+      "nextReviewAt": "2027-03-09"
     }
   },
   {
@@ -6922,7 +6922,7 @@
     "applicationUrl": "https://simplysweetgames.ca/careers.html",
     "evidenceUrl": "https://simplysweetgames.ca/careers.html",
     "notes": "Official studio-controlled page explicitly invites open applications. Evidence: open application. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-09",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -6934,7 +6934,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-03"
+      "nextReviewAt": "2027-03-09"
     }
   },
   {
@@ -6944,7 +6944,7 @@
     "applicationUrl": "https://www.sinnstudio.com/careers",
     "evidenceUrl": "https://www.sinnstudio.com/careers",
     "notes": "Official studio-controlled page explicitly invites spontaneous applications. Evidence: spontaneous application. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-09",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -6956,7 +6956,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-03"
+      "nextReviewAt": "2027-03-09"
     }
   },
   {
@@ -6966,7 +6966,7 @@
     "applicationUrl": "https://app.skytale.fr/rejoindre",
     "evidenceUrl": "https://app.skytale.fr/rejoindre",
     "notes": "Official application page includes a “Candidature spontanée” route and invites people to join the studio. Skytale is a French non-profit, volunteer-run video-game studio: it reports 80+ volunteers across three continents, 100% remote work, no employees and no commercial budget. The application is for volunteering, not paid employment. Its projects include The Last Artifact, a free Minecraft adventure/puzzle game, and Z'Wonder Battle, a charity tower-defense project. Candidates can apply with a CV and two or three links; preserve the volunteer-only status prominently.",
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-09",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -6991,7 +6991,7 @@
       ],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-04"
+      "nextReviewAt": "2027-03-09"
     }
   },
   {
@@ -7001,7 +7001,7 @@
     "applicationUrl": "https://sleeprunnerstudios.com/jobs/",
     "evidenceUrl": "https://sleeprunnerstudios.com/jobs/",
     "notes": "Official Jobs page explicitly invites unsolicited applications from designers, programmers, artists, marketers and other contributors when no current vacancy fits. Applications must be sent by email to hello@sleeprunnerstudios.com in PDF format, with CV, portfolio and motivation letter. The five-person indie studio is based in Bayreuth and develops core PC/console games with Unreal Engine. The employer says employees must reside in Germany or the EU; freelance collaborations are possible worldwide. Its current workplace is hybrid, and relocation support is mentioned.",
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-09",
     "applicationResearch": {
       "routeType": "unsolicited",
       "submissionMethods": [
@@ -7027,7 +7027,7 @@
       ],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-04"
+      "nextReviewAt": "2027-03-09"
     }
   },
   {
