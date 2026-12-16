@@ -3397,7 +3397,7 @@
     "applicationUrl": "https://www.halfbrick.com/expression-of-interest",
     "evidenceUrl": "https://www.halfbrick.com/careers",
     "notes": "The official careers page directs applicants who do not see an ideal role to the Expression of Interest form. The form asks for location, role interest, portfolio link and resume upload. Halfbrick describes itself as fully remote and says its move to remote work opened recruitment to global hiring opportunities.",
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-16",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -3411,7 +3411,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-07"
+      "nextReviewAt": "2027-03-16"
     }
   },
   {
@@ -3421,7 +3421,7 @@
     "applicationUrl": "https://havocgames.co/careers",
     "evidenceUrl": "https://havocgames.co/careers",
     "notes": "The official Careers page provides a general application for candidates whose profile does not match a listed role; CV and portfolio are requested. The current careers listings include remote roles in India and accept applications across game-development and art disciplines. Remote hiring is stated for India; cross-border eligibility is not stated.",
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-16",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -3443,7 +3443,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-07"
+      "nextReviewAt": "2027-03-16"
     }
   },
   {
@@ -3453,7 +3453,7 @@
     "applicationUrl": "https://careers.hazelight.se/connect",
     "evidenceUrl": "https://hazelight.se/faq",
     "notes": "The official FAQ explicitly permits open applications when Hazelight is not currently hiring for an applicant's expertise and directs applicants to its official career site. The Teamtailor Connect page lets applicants select disciplines and consent to future job-opportunity updates or direct contact. The career site lists hybrid work; applicant-country eligibility is not stated.",
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-16",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -3480,7 +3480,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "employer_managed_career_platform",
-      "nextReviewAt": "2027-03-07"
+      "nextReviewAt": "2027-03-16"
     }
   },
   {
@@ -3522,7 +3522,7 @@
     "applicationUrl": "https://www.hindsight-studios.de/career.html",
     "evidenceUrl": "https://www.hindsight-studios.de/career.html",
     "notes": "Invites speculative applications when no listed position fits, with a speculative-application option on its official careers form. Location and country eligibility should be confirmed directly.",
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-16",
     "applicationResearch": {
       "routeType": "speculative",
       "submissionMethods": [
@@ -3534,7 +3534,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-07"
+      "nextReviewAt": "2027-03-16"
     }
   },
   {
@@ -3544,7 +3544,7 @@
     "applicationUrl": "https://honeyfrost.net/work",
     "evidenceUrl": "https://honeyfrost.net/work",
     "notes": "Official studio-controlled page explicitly invites spontaneous applications. Evidence: Spontaneous application. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-16",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -3556,7 +3556,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-07"
+      "nextReviewAt": "2027-03-16"
     }
   },
   {
@@ -3566,7 +3566,7 @@
     "applicationUrl": "https://jobs.hugecalf.com/speculative-application?src=hugecalf.com",
     "evidenceUrl": "https://hugecalf.com/careers",
     "notes": "Official careers page links a dedicated Speculative Application form for candidates even when no vacancy matches. Fully remote, but applicants must work from within the UK.",
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-16",
     "applicationResearch": {
       "routeType": "speculative",
       "submissionMethods": [
@@ -3580,7 +3580,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-07"
+      "nextReviewAt": "2027-03-16"
     }
   },
   {
@@ -3619,7 +3619,7 @@
     "applicationUrl": "https://hvnt.com/careers",
     "evidenceUrl": "https://hvnt.com/careers",
     "notes": "Official studio-controlled page explicitly invites open applications. Evidence: Open Application. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-16",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -3631,7 +3631,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-07"
+      "nextReviewAt": "2027-03-16"
     }
   },
   {
@@ -3670,7 +3670,7 @@
     "applicationUrl": "https://hypemasters.careers-page.com/open-application",
     "evidenceUrl": "https://hypemasters.careers-page.com/open-application",
     "notes": "Branded open-application page welcomes a resume even when no suitable listed position fits. Applicant-country eligibility and work arrangements are not specified.",
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-16",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -3682,7 +3682,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-07"
+      "nextReviewAt": "2027-03-16"
     }
   },
   {
@@ -3692,7 +3692,7 @@
     "applicationUrl": "https://hyperkani.com/",
     "evidenceUrl": "https://hyperkani.com/",
     "notes": "Official studio-controlled page explicitly invites open applications. Evidence: open application. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-16",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -3704,7 +3704,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-07"
+      "nextReviewAt": "2027-03-16"
     }
   },
   {
