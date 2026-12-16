@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-16T01:57:53.116679+00:00",
+  "updated_at": "2026-12-16T12:55:30.815560+00:00",
   "feed_cursors": {
-    "wikidata_video_game_developers": "Q122382429",
+    "wikidata_video_game_developers": "Q23774394",
     "wikidata_game_developer_credits": "",
     "wikidata_video_game_companies": "",
-    "gamedevmap": "101",
-    "wikidata_video_game_industry": "Q105221824",
-    "igdb_companies": "53685",
-    "scottish_games_industry": "200"
+    "gamedevmap": "201",
+    "wikidata_video_game_industry": "Q106753220",
+    "igdb_companies": "54092",
+    "scottish_games_industry": ""
   },
   "feed_done": {
     "wikidata_video_game_developers": false,
@@ -20,7 +20,7 @@
     "scottish_games_industry": false
   },
   "feed_index": 1,
-  "cycle": 224,
+  "cycle": 225,
   "cycle_additions": 0,
   "empty_cycles": 0,
   "saturated": false,
@@ -15063,7 +15063,8 @@
       "source_cycle": 2,
       "sources_seen": [
         "gamedevmap",
-        "igdb_companies"
+        "igdb_companies",
+        "wikidata_video_game_developers"
       ]
     },
     "GDM:d89b3bfd945be086472e": {
@@ -127109,7 +127110,8 @@
       "reason": "no_explicit_speculative_route_found",
       "source_cycle": 2,
       "sources_seen": [
-        "gamedevmap"
+        "gamedevmap",
+        "wikidata_video_game_developers"
       ]
     },
     "GDM:d27d447962019f011cb6": {
@@ -573535,6 +573537,116 @@
       "attempts": 1,
       "cycle": 222,
       "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "Q142540955": {
+      "qid": "Q142540955",
+      "entity_url": "https://www.wikidata.org/entity/Q142540955",
+      "name": "Brasshex",
+      "website": "https://brasshex.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "MA",
+      "company_type": "Developer",
+      "source_id": "wikidata_video_game_developers",
+      "sources_seen": [
+        "wikidata_video_game_developers"
+      ],
+      "source_cycle": 44,
+      "status": "queued",
+      "discovered_at": "2026-12-16T12:52:04.622494+00:00",
+      "checked_at": null,
+      "next_check_at": null,
+      "attempts": 0,
+      "cycle": 224,
+      "reason": null
+    },
+    "Q142557795": {
+      "qid": "Q142557795",
+      "entity_url": "https://www.wikidata.org/entity/Q142557795",
+      "name": "Luminids Studios",
+      "website": "https://luminids.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "GB",
+      "company_type": "Developer",
+      "source_id": "wikidata_video_game_developers",
+      "sources_seen": [
+        "wikidata_video_game_developers"
+      ],
+      "source_cycle": 44,
+      "status": "queued",
+      "discovered_at": "2026-12-16T12:52:04.622537+00:00",
+      "checked_at": null,
+      "next_check_at": null,
+      "attempts": 0,
+      "cycle": 224,
+      "reason": null
+    },
+    "Q142584787": {
+      "qid": "Q142584787",
+      "entity_url": "https://www.wikidata.org/entity/Q142584787",
+      "name": "Grounded Studio",
+      "website": "https://grounded-studio.app/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "source_id": "wikidata_video_game_developers",
+      "sources_seen": [
+        "wikidata_video_game_developers"
+      ],
+      "source_cycle": 44,
+      "status": "queued",
+      "discovered_at": "2026-12-16T12:52:04.622558+00:00",
+      "checked_at": null,
+      "next_check_at": null,
+      "attempts": 0,
+      "cycle": 224,
+      "reason": null
+    },
+    "Q142589168": {
+      "qid": "Q142589168",
+      "entity_url": "https://www.wikidata.org/entity/Q142589168",
+      "name": "NoAt",
+      "website": "https://www.guessthepassword.online/about",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "MA",
+      "company_type": "Developer",
+      "source_id": "wikidata_video_game_developers",
+      "sources_seen": [
+        "wikidata_video_game_developers"
+      ],
+      "source_cycle": 44,
+      "status": "queued",
+      "discovered_at": "2026-12-16T12:52:04.622603+00:00",
+      "checked_at": null,
+      "next_check_at": null,
+      "attempts": 0,
+      "cycle": 224,
+      "reason": null
+    },
+    "Q142593123": {
+      "qid": "Q142593123",
+      "entity_url": "https://www.wikidata.org/entity/Q142593123",
+      "name": "Qulvar Game Studio",
+      "website": "https://game.qulvar.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "TR",
+      "company_type": "Developer",
+      "source_id": "wikidata_video_game_developers",
+      "sources_seen": [
+        "wikidata_video_game_developers"
+      ],
+      "source_cycle": 44,
+      "status": "queued",
+      "discovered_at": "2026-12-16T12:52:04.622623+00:00",
+      "checked_at": null,
+      "next_check_at": null,
+      "attempts": 0,
+      "cycle": 224,
+      "reason": null
     }
   },
   "route_checks": {
@@ -574069,62 +574181,62 @@
     "Keen Software House": {
       "negative_count": 0,
       "gone_count": 0,
-      "last_result": "active",
-      "last_checked_at": "2026-12-07T09:00:08.585435+00:00"
+      "last_result": "unknown",
+      "last_checked_at": "2026-12-16T12:32:04.205684+00:00"
     },
     "Kerberos Productions": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-07T09:00:10.208847+00:00"
+      "last_checked_at": "2026-12-16T12:32:05.679256+00:00"
     },
     "Kiagu Studios": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-07T09:00:11.605684+00:00"
+      "last_checked_at": "2026-12-16T12:32:06.947099+00:00"
     },
     "Kinetic Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-07T09:00:13.142433+00:00"
+      "last_checked_at": "2026-12-16T12:32:08.403570+00:00"
     },
     "Kitfox Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-07T09:00:14.728979+00:00"
+      "last_checked_at": "2026-12-16T12:32:10.309188+00:00"
     },
     "Kolibri Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-07T09:00:21.805093+00:00"
+      "last_checked_at": "2026-12-16T12:32:15.699408+00:00"
     },
     "KORION": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-07T09:00:24.908754+00:00"
+      "last_checked_at": "2026-12-16T12:32:17.764750+00:00"
     },
     "Krillbite Studios": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-07T09:00:26.444870+00:00"
+      "last_checked_at": "2026-12-16T12:32:19.374602+00:00"
     },
     "Kuuasema": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-07T09:00:27.883662+00:00"
+      "last_checked_at": "2026-12-16T12:32:20.801868+00:00"
     },
     "Kylotonn": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-07T15:40:56.641011+00:00"
+      "last_checked_at": "2026-12-16T12:32:23.919110+00:00"
     },
     "Larian Studios": {
       "negative_count": 0,
@@ -575516,13 +575628,13 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-07T09:00:17.602360+00:00"
+      "last_checked_at": "2026-12-16T12:32:12.985547+00:00"
     },
     "Laki Studios": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-07T15:40:58.182008+00:00"
+      "last_checked_at": "2026-12-16T12:32:25.219335+00:00"
     },
     "Liquid Ice Studios": {
       "negative_count": 0,
@@ -575657,9 +575769,9 @@
       "last_checked_at": "2026-12-13T16:11:27.276774+00:00"
     }
   },
-  "route_check_index": 148,
+  "route_check_index": 160,
   "stats": {
-    "candidates_seen": 29195,
+    "candidates_seen": 29201,
     "routes_verified": 142,
     "excluded": 122,
     "no_route": 10630,
@@ -575677,20 +575789,20 @@
       "last_pass_candidates": 5,
       "last_pass_verified": 0,
       "last_pass_incomplete_candidates": 25,
-      "cycle_candidate_entities": 0,
+      "cycle_candidate_entities": 6,
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-08T05:15:03.788290+00:00",
-      "last_success_at": "2026-12-16T01:57:52.696577+00:00",
+      "last_success_at": "2026-12-16T12:55:30.395844+00:00",
       "next_retry_at": null
     },
     "wikidata_game_developer_credits": {
-      "cycle": 178,
+      "cycle": 179,
       "cycle_additions": 0,
-      "empty_cycles": 165,
+      "empty_cycles": 166,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-12-16T01:57:53.113257+00:00",
+      "last_pass_completed_at": "2026-12-16T12:55:30.811620+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -575698,17 +575810,17 @@
       "cycle_candidate_entities": 0,
       "consecutive_failures": 0,
       "last_error": null,
-      "last_failure_at": "2026-12-16T00:37:13.650323+00:00",
-      "last_success_at": "2026-12-16T01:40:09.660521+00:00",
+      "last_failure_at": "2026-12-16T12:33:20.286953+00:00",
+      "last_success_at": "2026-12-16T12:44:05.801348+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_companies": {
-      "cycle": 221,
+      "cycle": 222,
       "cycle_additions": 0,
-      "empty_cycles": 20,
+      "empty_cycles": 21,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-12-16T01:57:53.113257+00:00",
+      "last_pass_completed_at": "2026-12-16T12:55:30.811620+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -575717,7 +575829,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-06T22:00:53.147777+00:00",
-      "last_success_at": "2026-12-16T01:41:15.203113+00:00",
+      "last_success_at": "2026-12-16T12:34:25.998842+00:00",
       "next_retry_at": null
     },
     "gamedevmap": {
@@ -575735,7 +575847,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-08T10:07:45.439016+00:00",
-      "last_success_at": "2026-12-16T01:43:29.870178+00:00",
+      "last_success_at": "2026-12-16T12:36:59.801655+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_industry": {
@@ -575753,7 +575865,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-30T14:35:49.346843+00:00",
-      "last_success_at": "2026-12-16T01:42:22.860825+00:00",
+      "last_success_at": "2026-12-16T12:35:52.576136+00:00",
       "next_retry_at": null
     },
     "igdb_companies": {
@@ -575771,17 +575883,17 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-16T01:43:30.851402+00:00",
+      "last_success_at": "2026-12-16T12:37:01.049851+00:00",
       "next_retry_at": null
     },
     "scottish_games_industry": {
-      "cycle": 115,
+      "cycle": 116,
       "cycle_additions": 0,
       "cycle_candidate_entities": 0,
       "empty_cycles": 0,
       "saturated": false,
       "complete": false,
-      "last_pass_completed_at": "2026-12-16T00:50:14.249945+00:00",
+      "last_pass_completed_at": "2026-12-16T12:55:30.811620+00:00",
       "last_pass_status": "incomplete",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -575789,7 +575901,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-05T02:45:44.458566+00:00",
-      "last_success_at": "2026-12-16T01:45:30.204360+00:00",
+      "last_success_at": "2026-12-16T12:37:29.393759+00:00",
       "next_retry_at": null
     }
   },
@@ -640749,6 +640861,18 @@
       "reason": "same_official_domain_different_entity_name",
       "status": "needs_review",
       "discovered_at": "2026-12-16T00:40:53.658859+00:00"
+    },
+    {
+      "qid": "Q139563922",
+      "name": "Q139563922",
+      "website": "https://alliance-arts.co.jp/",
+      "source_id": "wikidata_video_game_developers",
+      "source_name": "",
+      "entity_url": "https://www.wikidata.org/entity/Q139563922",
+      "related_candidate_qid": "GDM:d67b161e0f624bb25d3c",
+      "reason": "same_official_domain_different_entity_name",
+      "status": "needs_review",
+      "discovered_at": "2026-12-16T12:49:41.741561+00:00"
     }
   ]
 }
