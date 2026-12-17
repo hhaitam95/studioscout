@@ -5543,7 +5543,7 @@
     "applicationUrl": "https://paintbucket.de/en/jobs",
     "evidenceUrl": "https://paintbucket.de/en/jobs",
     "notes": "Official Jobs page lists a full-time Unsolicited Application and explicitly welcomes candidates when no current job offer fits. Applicants are asked to send their application by email to jobs@paintbucket.de.",
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-12-17",
     "applicationResearch": {
       "routeType": "unsolicited",
       "submissionMethods": [
@@ -5555,7 +5555,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-08"
+      "nextReviewAt": "2027-03-17"
     }
   },
   {
@@ -5565,7 +5565,7 @@
     "applicationUrl": "https://career.paradoxplaza.com/jobs/3359477-open-application-for-senior-game-programmers",
     "evidenceUrl": "https://career.paradoxplaza.com/jobs/3359477-open-application-for-senior-game-programmers",
     "notes": "Paradox Interactive's official company page describes the group as a developer and publisher, with five internal studios in five countries. Its current Teamtailor listing explicitly invites spontaneous applications for future opportunities, but this route is specifically for Senior Game Programmers using C++; it is not a general all-disciplines application. The listing is based in Stockholm, Sweden. Work model is not stated.",
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-12-17",
     "applicationResearch": {
       "routeType": "discipline_specific",
       "submissionMethods": [
@@ -5583,7 +5583,7 @@
       ],
       "routeStatus": "active",
       "sourceType": "employer_managed_career_platform",
-      "nextReviewAt": "2027-03-08"
+      "nextReviewAt": "2027-03-17"
     }
   },
   {
@@ -5592,8 +5592,8 @@
     "websiteUrl": "https://paranoidinteractive.net/",
     "applicationUrl": "https://paranoidinteractive.net/career/",
     "evidenceUrl": "https://paranoidinteractive.net/career/",
-    "notes": "Official studio-controlled page explicitly invites general applications. Evidence: general application. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-11-24",
+    "notes": "Official studio-controlled page explicitly invites general applications. Evidence: general application. Hiring geography is not inferred from headquarters. Automated route review: paused pending manual confirmation after the configured submission endpoint returned HTTP 404/410.",
+    "checkedAt": "2026-12-17",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -5603,9 +5603,24 @@
       "eligibleLocations": [],
       "disciplineScope": [],
       "relatedApplicationUrls": [],
-      "routeStatus": "active",
+      "routeStatus": "paused",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-02-22"
+      "nextReviewAt": "2026-12-17",
+      "routeReview": {
+        "status": "pending",
+        "reason": "submission_endpoint_unavailable",
+        "firstDetectedAt": "2026-12-17",
+        "lastDetectedAt": "2026-12-17",
+        "consecutiveDetections": 1,
+        "originalRouteStatus": "active",
+        "evidence": [
+          {
+            "url": "https://paranoidinteractive.net/career/",
+            "text": "Submission endpoint returned HTTP 404.",
+            "httpStatus": 404
+          }
+        ]
+      }
     }
   },
   {
@@ -5615,7 +5630,7 @@
     "applicationUrl": "https://piktiv.com/careers",
     "evidenceUrl": "https://piktiv.com/careers",
     "notes": "Official studio-controlled page explicitly invites open applications. Evidence: Open application. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-12-17",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -5627,7 +5642,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-08"
+      "nextReviewAt": "2027-03-17"
     }
   },
   {
@@ -5670,7 +5685,7 @@
     "applicationUrl": "https://playagames.teamtailor.com/jobs/4985632-initiativbewerbung-playa-games",
     "evidenceUrl": "https://playagames.teamtailor.com/jobs/4985632-initiativbewerbung-playa-games",
     "notes": "The official Teamtailor job list includes an Initiativbewerbung - Playa Games route. Its description invites candidates to join the talent pool when no exact vacancy fits and states Hamburg (Alstertor 9), hybrid. The listing describes Playa as a developer of mobile and browser games and part of Stillfront Group.",
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-12-17",
     "applicationResearch": {
       "routeType": "unsolicited",
       "submissionMethods": [
@@ -5690,7 +5705,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "employer_managed_career_platform",
-      "nextReviewAt": "2027-03-08"
+      "nextReviewAt": "2027-03-17"
     }
   },
   {
@@ -5700,7 +5715,7 @@
     "applicationUrl": "https://playdead.breezy.hr/p/fbda7a56839001-speculative-applications",
     "evidenceUrl": "https://playdead.breezy.hr/p/fbda7a56839001-speculative-applications",
     "notes": "Official Breezy page lists a Speculative Applications route for experienced candidates. Full-time, Copenhagen office; the posting requests relevant professional experience and a portfolio. It is not advertised as remote.",
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-12-17",
     "applicationResearch": {
       "routeType": "speculative",
       "submissionMethods": [
@@ -5716,7 +5731,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-08"
+      "nextReviewAt": "2027-03-17"
     }
   },
   {
@@ -5760,7 +5775,7 @@
     "applicationUrl": "https://playinghistory.de/en/main-home/jobs/",
     "evidenceUrl": "https://playinghistory.de/en/main-home/jobs/",
     "notes": "Official studio-controlled page explicitly invites speculative applications. Evidence: Speculative application. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-12-17",
     "applicationResearch": {
       "routeType": "speculative",
       "submissionMethods": [
@@ -5772,7 +5787,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-08"
+      "nextReviewAt": "2027-03-17"
     }
   },
   {
@@ -5782,7 +5797,7 @@
     "applicationUrl": "https://job-boards.greenhouse.io/playq/jobs/3055199",
     "evidenceUrl": "https://www.playq.com/careers",
     "notes": "Official Careers page explicitly invites applicants who do not see a suitable opening to submit a resume for future matching and links directly to its Greenhouse General Application. The form lists Santa Monica, California and asks applicants about US work authorization and current/future visa sponsorship; remote eligibility for speculative applicants is not stated.",
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-12-17",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -5803,7 +5818,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "employer_managed_career_platform",
-      "nextReviewAt": "2027-03-08"
+      "nextReviewAt": "2027-03-17"
     }
   },
   {
@@ -5813,7 +5828,7 @@
     "applicationUrl": "https://www.playrion.com/recruitment/",
     "evidenceUrl": "https://www.playrion.com/recruitment/",
     "notes": "Official studio-controlled page explicitly invites unsolicited applications. Evidence: unsolicited applications. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-12-17",
     "applicationResearch": {
       "routeType": "unsolicited",
       "submissionMethods": [
@@ -5825,7 +5840,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-08"
+      "nextReviewAt": "2027-03-17"
     }
   },
   {
@@ -5835,7 +5850,7 @@
     "applicationUrl": "https://www.playsportgames.com/careers/",
     "evidenceUrl": "https://www.playsportgames.com/careers/",
     "notes": "Official careers page explicitly welcomes speculative applications when no advertised role fits. Applicants are asked to email a CV and covering letter. Studio describes itself as a small team in Guildford.",
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-12-17",
     "applicationResearch": {
       "routeType": "speculative",
       "submissionMethods": [
@@ -5849,7 +5864,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-08"
+      "nextReviewAt": "2027-03-17"
     }
   },
   {
