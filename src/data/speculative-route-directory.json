@@ -453,7 +453,7 @@
     "applicationUrl": "https://agate.id/job/open-application-lead-3d-artist/",
     "evidenceUrl": "https://agate.id/job/open-application-lead-3d-artist/",
     "notes": "Official Open Application pages place candidates into Agate's future-role pool. These are discipline-specific listings for Lead 3D Artist, Technical Artist, 3D Artist and 2D Artist rather than an unrestricted general application. The primary route is the Lead 3D Artist pool; the additional official discipline-specific routes are linked as related application URLs. The pages describe a hybrid work system.",
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-19",
     "applicationResearch": {
       "routeType": "discipline_specific",
       "submissionMethods": [
@@ -476,7 +476,7 @@
       ],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-12"
+      "nextReviewAt": "2027-03-19"
     }
   },
   {
@@ -486,7 +486,7 @@
     "applicationUrl": "https://www.ahoiii.com/en/jobs",
     "evidenceUrl": "https://www.ahoiii.com/en/contact",
     "notes": "Official Contact page explicitly lists both open positions and speculative applications and directs candidates to the Jobs page. The Jobs page asks applicants to send a portfolio and a few words about themselves to jobs@ahoiii.com. The studio is based in Cologne and develops children's and family games; remote and applicant-country eligibility for speculative applications are not stated.",
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-19",
     "applicationResearch": {
       "routeType": "speculative",
       "submissionMethods": [
@@ -502,7 +502,7 @@
       ],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-12"
+      "nextReviewAt": "2027-03-19"
     }
   },
   {
@@ -512,7 +512,7 @@
     "applicationUrl": "https://aliceingames.com/career/",
     "evidenceUrl": "https://aliceingames.com/career/",
     "notes": "Official Career page explicitly provides an Open Application and invites artists, developers, designers and other creatives even when no specific role fits. It asks for a resume, portfolio or a short introduction by email to info@aliceingames.com. The official Contact page lists an office in Berlin, Germany. The About page describes a small independent studio and says its first story-driven game is in development, but no title, platform, release date or team size is publicly disclosed. Remote and applicant-country eligibility are not stated.",
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-19",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -534,7 +534,7 @@
       ],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-12"
+      "nextReviewAt": "2027-03-19"
     }
   },
   {
@@ -544,7 +544,7 @@
     "applicationUrl": "https://altereyes.com/jobs/",
     "evidenceUrl": "https://altereyes.com/jobs/",
     "notes": "Official Jobs page explicitly invites open applications and provides a general application form. A separate listed Senior Unity Developer role is on-site in Hasselt; the open-application route itself does not state applicant geography or remote eligibility.",
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-19",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -556,7 +556,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-12"
+      "nextReviewAt": "2027-03-19"
     }
   },
   {
@@ -566,7 +566,7 @@
     "applicationUrl": "https://www.ambertailgames.com/jobs",
     "evidenceUrl": "https://www.ambertailgames.com/jobs",
     "notes": "Official Jobs page has a dedicated Speculative Applications section and invites applicants to submit for future opportunities. The studio says it supports in-house or remote working, but remote-country eligibility is not stated.",
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-19",
     "applicationResearch": {
       "routeType": "speculative",
       "submissionMethods": [
@@ -580,7 +580,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-12"
+      "nextReviewAt": "2027-03-19"
     }
   },
   {
@@ -622,7 +622,7 @@
     "applicationUrl": "https://www.anotheraxiom.com/job-positions/general-application",
     "evidenceUrl": "https://www.anotheraxiom.com/job-positions/general-application",
     "notes": "Official General Application page says applications are kept on file and reviewed when a matching role opens. Submission is by email to jobs@anotheraxiom.com. The position is described as fully remote; the official page does not specify eligible countries.",
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-19",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -636,7 +636,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-12"
+      "nextReviewAt": "2027-03-19"
     }
   },
   {
@@ -646,7 +646,7 @@
     "applicationUrl": "https://career.apoglabs.com/",
     "evidenceUrl": "https://www.apoglabs.com/join",
     "notes": "Official studio-controlled page explicitly invites open applications. Evidence: open applications. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-19",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -658,7 +658,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-12"
+      "nextReviewAt": "2027-03-19"
     }
   },
   {
@@ -690,7 +690,7 @@
     "applicationUrl": "https://ashbornegames.com/careers",
     "evidenceUrl": "https://ashbornegames.com/careers",
     "notes": "Official studio-controlled page explicitly invites open applications. Evidence: open application. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-19",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -702,7 +702,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-12"
+      "nextReviewAt": "2027-03-19"
     }
   },
   {
@@ -712,7 +712,7 @@
     "applicationUrl": "https://askastudios.is/home-mobile/",
     "evidenceUrl": "https://askastudios.is/home-mobile/",
     "notes": "The official hiring page has a General Application and explicitly invites developers, artists, designers and other contributors to send a CV and portfolio/reel for future opportunities. It lists careers@askastudios.is and jobs@askastudios.is as application contacts. Aska describes its Reykjavík studio as remote-first; applicant-country eligibility is not specified.",
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-19",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -732,7 +732,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-13"
+      "nextReviewAt": "2027-03-19"
     }
   },
   {
@@ -742,7 +742,7 @@
     "applicationUrl": "https://jobs.eu.lever.co/asobostudio/b4b5157c-8b6d-441f-a3ed-5bd26034813f",
     "evidenceUrl": "https://www.asobostudio.com/fr/carriere",
     "notes": "Official Lever Speculative Application accepts candidates whose skills do not match a listed role. Full-time, on-site in Bordeaux; portfolio encouraged.",
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-19",
     "applicationResearch": {
       "routeType": "speculative",
       "submissionMethods": [
@@ -756,7 +756,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-13"
+      "nextReviewAt": "2027-03-19"
     }
   },
   {
@@ -1354,8 +1354,7 @@
       "routeStatus": "active",
       "sourceType": "official_company_site",
       "nextReviewAt": "2027-03-13"
-    },
-    "addedAt": "2026-11-29T03:42:33Z"
+    }
   },
   {
     "name": "Byte",
@@ -6210,8 +6209,7 @@
       "routeStatus": "active",
       "sourceType": "official_company_site",
       "nextReviewAt": "2027-03-18"
-    },
-    "addedAt": "2026-11-29T03:42:33Z"
+    }
   },
   {
     "name": "Rad Games",
@@ -6779,6 +6777,29 @@
       "sourceType": "official_company_site",
       "nextReviewAt": "2027-01-28"
     }
+  },
+  {
+    "name": "Selene Games",
+    "country": "Not stated",
+    "websiteUrl": "https://www.selenegames.com/",
+    "applicationUrl": "https://selenegames.com/careers",
+    "evidenceUrl": "https://selenegames.com/careers",
+    "notes": "Official studio-controlled page explicitly invites open applications. Evidence: Open application. Hiring geography is not inferred from headquarters.",
+    "checkedAt": "2026-12-19",
+    "applicationResearch": {
+      "routeType": "open",
+      "submissionMethods": [
+        "website_form"
+      ],
+      "workModel": "remote",
+      "eligibleLocations": [],
+      "disciplineScope": [],
+      "relatedApplicationUrls": [],
+      "routeStatus": "active",
+      "sourceType": "official_company_site",
+      "nextReviewAt": "2027-03-19"
+    },
+    "addedAt": "2026-12-19T09:03:28Z"
   },
   {
     "name": "Sencorp Games",
