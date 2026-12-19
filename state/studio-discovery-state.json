@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T18:57:38.509346+00:00",
+  "updated_at": "2026-12-19T22:42:00.921392+00:00",
   "feed_cursors": {
-    "wikidata_video_game_developers": "Q142458113",
+    "wikidata_video_game_developers": "Q4051487",
     "wikidata_game_developer_credits": "",
     "wikidata_video_game_companies": "",
-    "gamedevmap": "1201",
+    "gamedevmap": "1301",
     "wikidata_video_game_industry": "Q106753220",
-    "igdb_companies": "71345",
-    "scottish_games_industry": ""
+    "igdb_companies": "71774",
+    "scottish_games_industry": "100"
   },
   "feed_done": {
     "wikidata_video_game_developers": false,
@@ -20,7 +20,7 @@
     "scottish_games_industry": false
   },
   "feed_index": 1,
-  "cycle": 246,
+  "cycle": 247,
   "cycle_additions": 1,
   "empty_cycles": 0,
   "saturated": false,
@@ -574083,25 +574083,25 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-13T18:31:25.646756+00:00"
+      "last_checked_at": "2026-12-19T22:17:47.108956+00:00"
     },
     "Code Wizards Group": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-13T18:31:34.536311+00:00"
+      "last_checked_at": "2026-12-19T22:17:53.474956+00:00"
     },
     "CraftiGames": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-13T18:31:46.470009+00:00"
+      "last_checked_at": "2026-12-19T22:18:04.839128+00:00"
     },
     "Cyanide Studio": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-14T06:31:40.270196+00:00"
+      "last_checked_at": "2026-12-19T22:18:16.593959+00:00"
     },
     "Cybernation Team": {
       "negative_count": 0,
@@ -574191,31 +574191,31 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-13T18:31:38.028566+00:00"
+      "last_checked_at": "2026-12-19T22:17:56.580000+00:00"
     },
     "Cold Symmetry": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-13T18:31:39.372337+00:00"
+      "last_checked_at": "2026-12-19T22:17:57.923890+00:00"
     },
     "Couch Heroes": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-13T18:31:44.855380+00:00"
+      "last_checked_at": "2026-12-19T22:18:03.210112+00:00"
     },
     "Crystal Dynamics": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-13T18:31:49.784976+00:00"
+      "last_checked_at": "2026-12-19T22:18:08.159924+00:00"
     },
     "Cutting Corner Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-14T06:31:37.944303+00:00"
+      "last_checked_at": "2026-12-19T22:18:13.818051+00:00"
     },
     "Cyborn": {
       "negative_count": 0,
@@ -575799,19 +575799,19 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "unknown",
-      "last_checked_at": "2026-12-13T18:31:31.889831+00:00"
+      "last_checked_at": "2026-12-19T22:17:51.714311+00:00"
     },
     "Codebox Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "unknown",
-      "last_checked_at": "2026-12-13T18:31:36.194314+00:00"
+      "last_checked_at": "2026-12-19T22:17:54.866563+00:00"
     },
     "Com2uS Europe GmbH": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-13T18:31:41.437047+00:00"
+      "last_checked_at": "2026-12-19T22:17:59.950551+00:00"
     },
     "Cyberborz Interactive": {
       "negative_count": 0,
@@ -576084,7 +576084,7 @@
       "last_checked_at": "2026-12-19T18:33:41.796396+00:00"
     }
   },
-  "route_check_index": 66,
+  "route_check_index": 78,
   "stats": {
     "candidates_seen": 29220,
     "routes_verified": 143,
@@ -576105,11 +576105,11 @@
       "last_pass_verified": 0,
       "last_pass_incomplete_candidates": 28,
       "cycle_candidate_entities": 1,
-      "consecutive_failures": 1,
-      "last_error": "RuntimeError: Wikidata returned HTTP 502",
+      "consecutive_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-19T18:56:33.487860+00:00",
-      "last_success_at": "2026-12-19T18:55:22.755118+00:00",
-      "next_retry_at": "2026-12-19T19:01:33.487879+00:00"
+      "last_success_at": "2026-12-19T22:42:00.395411+00:00",
+      "next_retry_at": null
     },
     "wikidata_game_developer_credits": {
       "cycle": 198,
@@ -576123,19 +576123,19 @@
       "last_pass_verified": 0,
       "last_pass_incomplete_candidates": 0,
       "cycle_candidate_entities": 0,
-      "consecutive_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-19T18:41:05.678932+00:00",
+      "consecutive_failures": 3,
+      "last_error": "RuntimeError: Wikidata batch failed safely: TimeoutError",
+      "last_failure_at": "2026-12-19T22:38:35.665523+00:00",
       "last_success_at": "2026-12-19T18:49:07.955725+00:00",
-      "next_retry_at": null
+      "next_retry_at": "2026-12-19T22:58:35.665544+00:00"
     },
     "wikidata_video_game_companies": {
-      "cycle": 243,
+      "cycle": 244,
       "cycle_additions": 0,
-      "empty_cycles": 42,
+      "empty_cycles": 43,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-12-19T18:57:38.505441+00:00",
+      "last_pass_completed_at": "2026-12-19T22:42:00.919287+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -576144,7 +576144,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-06T22:00:53.147777+00:00",
-      "last_success_at": "2026-12-19T18:36:34.528589+00:00",
+      "last_success_at": "2026-12-19T22:20:17.161198+00:00",
       "next_retry_at": null
     },
     "gamedevmap": {
@@ -576162,7 +576162,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-08T10:07:45.439016+00:00",
-      "last_success_at": "2026-12-19T18:39:07.281894+00:00",
+      "last_success_at": "2026-12-19T22:22:45.759307+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_industry": {
@@ -576177,11 +576177,11 @@
       "last_pass_candidates": 4,
       "last_pass_verified": 0,
       "last_pass_incomplete_candidates": 759,
-      "consecutive_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-18T08:31:28.127070+00:00",
+      "consecutive_failures": 1,
+      "last_error": "RuntimeError: Wikidata returned HTTP 502",
+      "last_failure_at": "2026-12-19T22:21:38.722067+00:00",
       "last_success_at": "2026-12-19T18:38:00.091935+00:00",
-      "next_retry_at": null
+      "next_retry_at": "2026-12-19T22:26:38.722086+00:00"
     },
     "igdb_companies": {
       "cycle": 22,
@@ -576198,7 +576198,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-19T18:39:08.570793+00:00",
+      "last_success_at": "2026-12-19T22:22:47.255285+00:00",
       "next_retry_at": null
     },
     "scottish_games_industry": {
@@ -576216,7 +576216,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-18T19:22:49.908068+00:00",
-      "last_success_at": "2026-12-19T18:39:36.867906+00:00",
+      "last_success_at": "2026-12-19T22:24:49.384678+00:00",
       "next_retry_at": null
     }
   },
