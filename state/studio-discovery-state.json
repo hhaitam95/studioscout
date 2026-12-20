@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T14:08:23.677103+00:00",
+  "updated_at": "2026-12-20T15:39:05.551969+00:00",
   "feed_cursors": {
-    "wikidata_video_game_developers": "Q161223",
+    "wikidata_video_game_developers": "Q5942495",
     "wikidata_game_developer_credits": "",
     "wikidata_video_game_companies": "",
-    "gamedevmap": "2201",
-    "wikidata_video_game_industry": "Q116897780",
-    "igdb_companies": "75099",
-    "scottish_games_industry": ""
+    "gamedevmap": "2301",
+    "wikidata_video_game_industry": "Q118558729",
+    "igdb_companies": "75377",
+    "scottish_games_industry": "100"
   },
   "feed_done": {
     "wikidata_video_game_developers": false,
@@ -20,7 +20,7 @@
     "scottish_games_industry": false
   },
   "feed_index": 1,
-  "cycle": 251,
+  "cycle": 252,
   "cycle_additions": 1,
   "empty_cycles": 0,
   "saturated": false,
@@ -574465,67 +574465,67 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-16T00:31:06.576578+00:00"
+      "last_checked_at": "2026-12-20T15:18:15.907487+00:00"
     },
     "Headless Chicken Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "unknown",
-      "last_checked_at": "2026-12-16T00:31:08.479671+00:00"
+      "last_checked_at": "2026-12-20T15:18:17.756891+00:00"
     },
     "Hindsight Studios": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-16T00:31:12.923871+00:00"
+      "last_checked_at": "2026-12-20T15:18:20.264740+00:00"
     },
     "Honeyfrost": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-16T00:31:14.476460+00:00"
+      "last_checked_at": "2026-12-20T15:18:21.806221+00:00"
     },
     "Hugecalf Studios": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-16T00:31:17.526989+00:00"
+      "last_checked_at": "2026-12-20T15:18:25.179850+00:00"
     },
     "HundredStar Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "unknown",
-      "last_checked_at": "2026-12-16T00:31:19.073802+00:00"
+      "last_checked_at": "2026-12-20T15:18:26.594071+00:00"
     },
     "HVNT Entertainment": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-16T00:31:20.680549+00:00"
+      "last_checked_at": "2026-12-20T15:18:28.243951+00:00"
     },
     "HypeHype": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "unknown",
-      "last_checked_at": "2026-12-16T00:31:20.891519+00:00"
+      "last_checked_at": "2026-12-20T15:18:28.477221+00:00"
     },
     "Hypemasters": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-16T00:31:22.406472+00:00"
+      "last_checked_at": "2026-12-20T15:18:30.056891+00:00"
     },
     "Hyperkani": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-16T00:31:23.848212+00:00"
+      "last_checked_at": "2026-12-20T15:18:31.648305+00:00"
     },
     "Implicit Conversions": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-16T01:36:36.667069+00:00"
+      "last_checked_at": "2026-12-20T15:18:35.058621+00:00"
     },
     "Ingame Studios": {
       "negative_count": 0,
@@ -575989,7 +575989,7 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-16T01:36:34.979423+00:00"
+      "last_checked_at": "2026-12-20T15:18:33.504043+00:00"
     },
     "IO Interactive": {
       "negative_count": 0,
@@ -576154,7 +576154,7 @@
       "last_checked_at": "2026-12-19T18:33:41.796396+00:00"
     }
   },
-  "route_check_index": 126,
+  "route_check_index": 138,
   "stats": {
     "candidates_seen": 29225,
     "routes_verified": 143,
@@ -576178,16 +576178,16 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-19T18:56:33.487860+00:00",
-      "last_success_at": "2026-12-20T14:08:21.840396+00:00",
+      "last_success_at": "2026-12-20T15:39:05.103079+00:00",
       "next_retry_at": null
     },
     "wikidata_game_developer_credits": {
-      "cycle": 201,
+      "cycle": 202,
       "cycle_additions": 0,
-      "empty_cycles": 188,
+      "empty_cycles": 189,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-12-20T14:08:23.668905+00:00",
+      "last_pass_completed_at": "2026-12-20T15:39:05.546266+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -576196,16 +576196,16 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-20T01:29:44.402883+00:00",
-      "last_success_at": "2026-12-20T13:57:05.264190+00:00",
+      "last_success_at": "2026-12-20T15:27:53.645140+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_companies": {
-      "cycle": 248,
+      "cycle": 249,
       "cycle_additions": 0,
-      "empty_cycles": 47,
+      "empty_cycles": 48,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-12-20T14:08:23.668905+00:00",
+      "last_pass_completed_at": "2026-12-20T15:39:05.546266+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -576214,7 +576214,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-20T01:30:53.584270+00:00",
-      "last_success_at": "2026-12-20T13:50:54.859294+00:00",
+      "last_success_at": "2026-12-20T15:20:07.035424+00:00",
       "next_retry_at": null
     },
     "gamedevmap": {
@@ -576232,7 +576232,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-08T10:07:45.439016+00:00",
-      "last_success_at": "2026-12-20T13:53:09.926519+00:00",
+      "last_success_at": "2026-12-20T15:22:21.266707+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_industry": {
@@ -576250,7 +576250,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-19T22:21:38.722067+00:00",
-      "last_success_at": "2026-12-20T13:52:02.506636+00:00",
+      "last_success_at": "2026-12-20T15:21:13.929237+00:00",
       "next_retry_at": null
     },
     "igdb_companies": {
@@ -576268,7 +576268,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-20T13:53:11.204590+00:00",
+      "last_success_at": "2026-12-20T15:22:22.604567+00:00",
       "next_retry_at": null
     },
     "scottish_games_industry": {
@@ -576286,7 +576286,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-18T19:22:49.908068+00:00",
-      "last_success_at": "2026-12-20T13:53:39.695444+00:00",
+      "last_success_at": "2026-12-20T15:24:24.675089+00:00",
       "next_retry_at": null
     }
   },
