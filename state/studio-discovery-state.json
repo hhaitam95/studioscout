@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T19:12:10.085397+00:00",
+  "updated_at": "2026-12-20T20:27:06.295781+00:00",
   "feed_cursors": {
-    "wikidata_video_game_developers": "",
+    "wikidata_video_game_developers": "Q115257433",
     "wikidata_game_developer_credits": "",
     "wikidata_video_game_companies": "",
-    "gamedevmap": "",
-    "wikidata_video_game_industry": "Q138133413",
-    "igdb_companies": "75651",
+    "gamedevmap": "201",
+    "wikidata_video_game_industry": "Q140680718",
+    "igdb_companies": "76365",
     "scottish_games_industry": "100"
   },
   "feed_done": {
@@ -19,8 +19,8 @@
     "igdb_companies": false,
     "scottish_games_industry": false
   },
-  "feed_index": 4,
-  "cycle": 253,
+  "feed_index": 1,
+  "cycle": 254,
   "cycle_additions": 1,
   "empty_cycles": 0,
   "saturated": false,
@@ -574080,6 +574080,126 @@
       "attempts": 1,
       "cycle": 252,
       "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:75827": {
+      "qid": "IGDB:75827",
+      "source_cursor": "75827",
+      "entity_url": "https://www.igdb.com/companies/slashjoule",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Slashjoule",
+      "website": "https://seesaawiki.jp/slashjoule/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 22,
+      "status": "needs_review",
+      "discovered_at": "2026-12-20T20:10:46.165767+00:00",
+      "checked_at": "2026-12-20T20:26:52.060090+00:00",
+      "next_check_at": "2027-01-19",
+      "attempts": 1,
+      "cycle": 253,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:75860": {
+      "qid": "IGDB:75860",
+      "source_cursor": "75860",
+      "entity_url": "https://www.igdb.com/companies/daiichikosho",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Daiichikosho",
+      "website": "https://en.dkkaraoke.co.jp/corporate/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 22,
+      "status": "needs_review",
+      "discovered_at": "2026-12-20T20:10:46.166176+00:00",
+      "checked_at": "2026-12-20T20:26:52.060120+00:00",
+      "next_check_at": "2027-01-19",
+      "attempts": 1,
+      "cycle": 253,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
+    },
+    "IGDB:75928": {
+      "qid": "IGDB:75928",
+      "source_cursor": "75928",
+      "entity_url": "https://www.igdb.com/companies/nc-gaming",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "NC Gaming",
+      "website": "https://ncgaming.net/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 22,
+      "status": "no_route",
+      "discovered_at": "2026-12-20T20:10:46.166280+00:00",
+      "checked_at": "2026-12-20T20:26:52.060132+00:00",
+      "next_check_at": "2027-03-20",
+      "attempts": 1,
+      "cycle": 253,
+      "reason": "no_explicit_speculative_route_found"
+    },
+    "IGDB:76245": {
+      "qid": "IGDB:76245",
+      "source_cursor": "76245",
+      "entity_url": "https://www.igdb.com/companies/ikaan-studio",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Ikaan Studio",
+      "website": "https://ikaanstudio.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 22,
+      "status": "retry",
+      "discovered_at": "2026-12-20T20:15:31.664497+00:00",
+      "checked_at": "2026-12-20T20:26:52.060140+00:00",
+      "next_check_at": "2026-12-27",
+      "attempts": 1,
+      "cycle": 253,
+      "reason": "robots-disallowed"
+    },
+    "IGDB:76328": {
+      "qid": "IGDB:76328",
+      "source_cursor": "76328",
+      "entity_url": "https://www.igdb.com/companies/shiromofu-factory",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Shiromofu Factory",
+      "website": "https://shiromofufactory.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 22,
+      "status": "needs_review",
+      "discovered_at": "2026-12-20T20:15:31.667301+00:00",
+      "checked_at": "2026-12-20T20:26:52.060147+00:00",
+      "next_check_at": "2027-01-19",
+      "attempts": 1,
+      "cycle": 253,
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     }
   },
   "route_checks": {
@@ -574627,61 +574747,61 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-16T12:32:06.947099+00:00"
+      "last_checked_at": "2026-12-20T20:09:56.139219+00:00"
     },
     "Kinetic Games": {
       "negative_count": 0,
       "gone_count": 0,
-      "last_result": "active",
-      "last_checked_at": "2026-12-16T12:32:08.403570+00:00"
+      "last_result": "unknown",
+      "last_checked_at": "2026-12-20T20:09:57.441833+00:00"
     },
     "Kitfox Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-16T12:32:10.309188+00:00"
+      "last_checked_at": "2026-12-20T20:09:59.343465+00:00"
     },
     "Kolibri Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-16T12:32:15.699408+00:00"
+      "last_checked_at": "2026-12-20T20:10:18.958407+00:00"
     },
     "KORION": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-16T12:32:17.764750+00:00"
+      "last_checked_at": "2026-12-20T20:10:22.666249+00:00"
     },
     "Krillbite Studios": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-16T12:32:19.374602+00:00"
+      "last_checked_at": "2026-12-20T20:10:24.507252+00:00"
     },
     "Kuuasema": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-16T12:32:20.801868+00:00"
+      "last_checked_at": "2026-12-20T20:10:26.269421+00:00"
     },
     "Kylotonn": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-16T12:32:23.919110+00:00"
+      "last_checked_at": "2026-12-20T20:10:30.053749+00:00"
     },
     "Larian Studios": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-16T21:49:53.994036+00:00"
+      "last_checked_at": "2026-12-20T20:10:34.181781+00:00"
     },
     "LBC Studio": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-16T21:50:00.273663+00:00"
+      "last_checked_at": "2026-12-20T20:10:41.470580+00:00"
     },
     "Lightheart Entertainment": {
       "negative_count": 0,
@@ -576061,13 +576181,13 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-16T12:32:12.985547+00:00"
+      "last_checked_at": "2026-12-20T20:10:02.339607+00:00"
     },
     "Laki Studios": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-16T12:32:25.219335+00:00"
+      "last_checked_at": "2026-12-20T20:10:31.459258+00:00"
     },
     "Liquid Ice Studios": {
       "negative_count": 0,
@@ -576202,13 +576322,13 @@
       "last_checked_at": "2026-12-19T18:33:41.796396+00:00"
     }
   },
-  "route_check_index": 150,
+  "route_check_index": 162,
   "stats": {
-    "candidates_seen": 29227,
+    "candidates_seen": 29233,
     "routes_verified": 143,
     "excluded": 122,
-    "no_route": 10677,
-    "needs_review": 14445
+    "no_route": 10678,
+    "needs_review": 14448
   },
   "source_stats": {
     "wikidata_video_game_developers": {
@@ -576226,16 +576346,16 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-19T18:56:33.487860+00:00",
-      "last_success_at": "2026-12-20T19:07:34.758529+00:00",
+      "last_success_at": "2026-12-20T20:26:51.514260+00:00",
       "next_retry_at": null
     },
     "wikidata_game_developer_credits": {
-      "cycle": 203,
+      "cycle": 204,
       "cycle_additions": 0,
-      "empty_cycles": 190,
+      "empty_cycles": 191,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-12-20T19:12:10.077004+00:00",
+      "last_pass_completed_at": "2026-12-20T20:27:06.291532+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -576244,16 +576364,16 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-20T01:29:44.402883+00:00",
-      "last_success_at": "2026-12-20T19:00:59.049730+00:00",
+      "last_success_at": "2026-12-20T20:18:55.673275+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_companies": {
-      "cycle": 250,
+      "cycle": 251,
       "cycle_additions": 0,
-      "empty_cycles": 49,
+      "empty_cycles": 50,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-12-20T19:12:10.077004+00:00",
+      "last_pass_completed_at": "2026-12-20T20:27:06.291532+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -576262,7 +576382,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-20T01:30:53.584270+00:00",
-      "last_success_at": "2026-12-20T18:55:20.575623+00:00",
+      "last_success_at": "2026-12-20T20:13:16.655203+00:00",
       "next_retry_at": null
     },
     "gamedevmap": {
@@ -576280,7 +576400,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-08T10:07:45.439016+00:00",
-      "last_success_at": "2026-12-20T18:57:34.699854+00:00",
+      "last_success_at": "2026-12-20T20:15:30.443314+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_industry": {
@@ -576298,13 +576418,13 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-19T22:21:38.722067+00:00",
-      "last_success_at": "2026-12-20T19:12:08.071728+00:00",
+      "last_success_at": "2026-12-20T20:14:24.295149+00:00",
       "next_retry_at": null
     },
     "igdb_companies": {
       "cycle": 22,
       "cycle_additions": 1,
-      "cycle_candidate_entities": 64,
+      "cycle_candidate_entities": 70,
       "empty_cycles": 0,
       "saturated": false,
       "complete": false,
@@ -576316,7 +576436,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-20T18:57:35.715998+00:00",
+      "last_success_at": "2026-12-20T20:15:31.147251+00:00",
       "next_retry_at": null
     },
     "scottish_games_industry": {
@@ -576331,11 +576451,11 @@
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
       "last_pass_incomplete_candidates": 25,
-      "consecutive_failures": 1,
-      "last_error": "RuntimeError: Scottish Games Industry file index unavailable: robots-disallowed",
-      "last_failure_at": "2026-12-20T18:57:36.170297+00:00",
+      "consecutive_failures": 2,
+      "last_error": "RuntimeError: Scottish Games Industry file index unavailable: non-public-host-or-dns-failure",
+      "last_failure_at": "2026-12-20T20:10:46.179613+00:00",
       "last_success_at": "2026-12-20T15:24:24.675089+00:00",
-      "next_retry_at": "2026-12-20T19:02:36.170305+00:00"
+      "next_retry_at": "2026-12-20T20:20:46.179623+00:00"
     }
   },
   "identity_review_queue": [
@@ -641402,6 +641522,18 @@
       "reason": "same_official_domain_different_entity_name",
       "status": "needs_review",
       "discovered_at": "2026-12-20T13:53:11.631623+00:00"
+    },
+    {
+      "qid": "IGDB:76321",
+      "name": "Isaac22",
+      "website": "https://romhacking.com/user/Isaac22",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "entity_url": "https://www.igdb.com/companies/isaac22",
+      "related_candidate_qid": "IGDB:40394",
+      "reason": "same_official_domain_different_entity_name",
+      "status": "needs_review",
+      "discovered_at": "2026-12-20T20:15:31.667256+00:00"
     }
   ]
 }
