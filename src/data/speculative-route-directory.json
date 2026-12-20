@@ -2335,7 +2335,7 @@
     "applicationUrl": "https://www.ernstborg.studio/career",
     "evidenceUrl": "https://www.ernstborg.studio/career",
     "notes": "Official Careers page explicitly says applicants may submit an open application by emailing a CV and portfolio to job@ernstborg.studio. The studio is based in Malmö and says relocation help may be available for the right candidate. No remote-work or applicant-country eligibility is stated.",
-    "checkedAt": "2026-12-14",
+    "checkedAt": "2026-12-20",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -2354,7 +2354,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-14"
+      "nextReviewAt": "2027-03-20"
     }
   },
   {
@@ -2364,7 +2364,7 @@
     "applicationUrl": "https://www.eidosmontreal.com/careers/",
     "evidenceUrl": "https://www.eidosmontreal.com/news/tips-for-your-application/",
     "notes": "Paused pending a directly usable general submission channel. Eidos-Montréal's official application advice article explicitly discusses spontaneous applications and asks candidates to prepare a CV, cover letter and portfolio, but its linked Careers page currently exposes individual job postings through Dayforce and no dedicated open/general application form. The record is retained for review; do not treat the current job list as a verified general application route.",
-    "checkedAt": "2026-12-14",
+    "checkedAt": "2026-12-20",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [],
@@ -2376,7 +2376,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "paused",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-14"
+      "nextReviewAt": "2027-03-20"
     }
   },
   {
@@ -2386,7 +2386,7 @@
     "applicationUrl": "https://electricsquare.com/come-join-us/",
     "evidenceUrl": "https://electricsquare.com/come-join-us/",
     "notes": "Official Come Join Us page explicitly welcomes speculative applications when no current vacancy fits and asks applicants to email a CV and cover letter to Charlotte.pook@electricsquare.com. Electric Square has bases in the UK and Malta and says its flexible work-from-home policy allows it to consider candidates from anywhere in the world. Applicant work rights and the exact arrangement remain role-specific.",
-    "checkedAt": "2026-12-14",
+    "checkedAt": "2026-12-20",
     "applicationResearch": {
       "routeType": "speculative",
       "submissionMethods": [
@@ -2400,7 +2400,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-14"
+      "nextReviewAt": "2027-03-20"
     }
   },
   {
@@ -2505,7 +2505,7 @@
     "applicationUrl": "https://www.fakefishgames.com/jobs/open-application",
     "evidenceUrl": "https://www.fakefishgames.com/jobs",
     "notes": "Official Careers page explicitly tells candidates not to hesitate to fill out the Open Application form if no current role fits. The dedicated application asks candidates who do not see their job listed to submit information so the studio can keep them in mind for future opportunities. FakeFish is an independent game-development studio working on Barotrauma and an undisclosed second game. Its current About page describes a flexible workplace with headquarters in Turku and a smaller Helsinki office. The Open Application page reports a team of about 25 people as of early 2023; the current homepage describes about 20 people, so the older role-page figure should not be treated as current headcount.",
-    "checkedAt": "2026-12-14",
+    "checkedAt": "2026-12-20",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -2530,7 +2530,7 @@
       ],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-14"
+      "nextReviewAt": "2027-03-20"
     }
   },
   {
@@ -2540,7 +2540,7 @@
     "applicationUrl": "https://www.fasttravelgames.com/career",
     "evidenceUrl": "https://www.fasttravelgames.com/career",
     "notes": "The official Careers page invites open applications by email to career@fasttravelgames.com. Fast Travel Games is a Stockholm-based VR developer and publisher; the open route does not state remote or cross-border eligibility.",
-    "checkedAt": "2026-12-14",
+    "checkedAt": "2026-12-20",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -2554,7 +2554,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-14"
+      "nextReviewAt": "2027-03-20"
     },
     "submissionMethods": [
       "email"
@@ -2570,7 +2570,7 @@
     "applicationUrl": "https://favogames.com/careers",
     "evidenceUrl": "https://favogames.com/careers",
     "notes": "The official Careers page has an explicit Open application option for candidates with skills not listed in the current roles and asks how they would improve the studio's games. The site form accepts a CV and portfolio link, is used to consider applicants for jobs, and says the studio replies to every application. The five-person Istanbul team says it works remotely from anywhere; country-specific legal/contract arrangements are not detailed.",
-    "checkedAt": "2026-12-14",
+    "checkedAt": "2026-12-20",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -2584,7 +2584,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-14"
+      "nextReviewAt": "2027-03-20"
     }
   },
   {
@@ -2594,7 +2594,7 @@
     "applicationUrl": "https://fawkesgames.com/en/careers/",
     "evidenceUrl": "https://fawkesgames.com/en/careers/",
     "notes": "The official Careers page explicitly invites spontaneous applications by email and says work can be remote from anywhere. Its landing page still lists five freelance disciplines (Unity game engineering, 2D game art, game design, production and pixel art), with Europe-friendly time zones preferred. The linked Breezy ATS currently exposes one concrete vacancy: Senior Unreal Engineer (contractor), worldwide remote, 12-month contract, Eastern Europe preferred, requiring 5+ years of Unreal Engine and strong C++/Blueprint/shader experience. The landing-page role list and live ATS board are not fully aligned; confirm the specific role before applying.",
-    "checkedAt": "2026-12-14",
+    "checkedAt": "2026-12-20",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -2620,7 +2620,7 @@
       ],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-14"
+      "nextReviewAt": "2027-03-20"
     }
   },
   {
@@ -2630,7 +2630,7 @@
     "applicationUrl": "https://careers.fenris.com/en/register-your-interest/new",
     "evidenceUrl": "https://fenris.com/careers",
     "notes": "The official careers FAQ says applicants without a matching vacancy can make a general application and have their CV added to the database. The linked Pinpoint careers platform has a dedicated “Register Your Interest” form under “Speculative Applications”, with CV upload and location/department preferences.",
-    "checkedAt": "2026-12-15",
+    "checkedAt": "2026-12-20",
     "applicationResearch": {
       "routeType": "speculative",
       "submissionMethods": [
@@ -2644,7 +2644,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "employer_managed_career_platform",
-      "nextReviewAt": "2027-03-15"
+      "nextReviewAt": "2027-03-20"
     }
   },
   {
@@ -2654,7 +2654,7 @@
     "applicationUrl": "https://www.flashbulbgames.com/blank",
     "evidenceUrl": "https://www.flashbulbgames.com/blank",
     "notes": "The official Jobs page states there are currently no open positions and explicitly invites unsolicited applications by email to job@flashbulbgames.com. The studio's July 2026 privacy policy confirms that job applications are processed when submitted by email. Remote and cross-border applicant eligibility are not stated.",
-    "checkedAt": "2026-12-15",
+    "checkedAt": "2026-12-20",
     "applicationResearch": {
       "routeType": "unsolicited",
       "submissionMethods": [
@@ -2668,7 +2668,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-15"
+      "nextReviewAt": "2027-03-20"
     }
   },
   {
