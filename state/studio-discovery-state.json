@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T23:57:29.869116+00:00",
+  "updated_at": "2026-12-21T03:08:17.106069+00:00",
   "feed_cursors": {
-    "wikidata_video_game_developers": "Q2577763",
+    "wikidata_video_game_developers": "Q7663678",
     "wikidata_game_developer_credits": "",
     "wikidata_video_game_companies": "",
-    "gamedevmap": "701",
-    "wikidata_video_game_industry": "Q2353877",
-    "igdb_companies": "78151",
-    "scottish_games_industry": ""
+    "gamedevmap": "801",
+    "wikidata_video_game_industry": "Q2510684",
+    "igdb_companies": "78631",
+    "scottish_games_industry": "100"
   },
   "feed_done": {
     "wikidata_video_game_developers": false,
@@ -20,7 +20,7 @@
     "scottish_games_industry": false
   },
   "feed_index": 1,
-  "cycle": 256,
+  "cycle": 257,
   "cycle_additions": 1,
   "empty_cycles": 0,
   "saturated": false,
@@ -574390,6 +574390,54 @@
       "attempts": 1,
       "cycle": 255,
       "reason": "no_explicit_speculative_route_found"
+    },
+    "IGDB:78213": {
+      "qid": "IGDB:78213",
+      "source_cursor": "78213",
+      "entity_url": "https://www.igdb.com/companies/tomyatemo",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Tomyatemo",
+      "website": "https://atemo.cl/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 22,
+      "status": "queued",
+      "discovered_at": "2026-12-21T02:47:55.483119+00:00",
+      "checked_at": null,
+      "next_check_at": null,
+      "attempts": 0,
+      "cycle": 256,
+      "reason": null
+    },
+    "IGDB:78450": {
+      "qid": "IGDB:78450",
+      "source_cursor": "78450",
+      "entity_url": "https://www.igdb.com/companies/overlkd-studio",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "OverLKD Studio",
+      "website": "https://www.overlkd.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 22,
+      "status": "queued",
+      "discovered_at": "2026-12-21T02:47:55.487533+00:00",
+      "checked_at": null,
+      "next_check_at": null,
+      "attempts": 0,
+      "cycle": 256,
+      "reason": null
     }
   },
   "route_checks": {
@@ -575117,67 +575165,67 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-17T02:32:18.505922+00:00"
+      "last_checked_at": "2026-12-21T02:42:52.562432+00:00"
     },
     "Monstronauts": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "unknown",
-      "last_checked_at": "2026-12-17T02:32:20.441653+00:00"
+      "last_checked_at": "2026-12-21T02:42:54.372828+00:00"
     },
     "MVRX games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-17T02:32:22.892666+00:00"
+      "last_checked_at": "2026-12-21T02:42:56.753410+00:00"
     },
     "Myrkur": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-17T02:32:26.076348+00:00"
+      "last_checked_at": "2026-12-21T02:42:59.534764+00:00"
     },
     "Nacon Studio Milan": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-17T02:32:30.232199+00:00"
+      "last_checked_at": "2026-12-21T02:43:03.881074+00:00"
     },
     "Ndemic Creations": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-17T02:32:32.505738+00:00"
+      "last_checked_at": "2026-12-21T02:43:06.036549+00:00"
     },
     "Next Level Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-17T02:32:35.303845+00:00"
+      "last_checked_at": "2026-12-21T02:43:08.908865+00:00"
     },
     "Nikity Games Studio": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "unknown",
-      "last_checked_at": "2026-12-17T02:32:37.430384+00:00"
+      "last_checked_at": "2026-12-21T02:43:10.307915+00:00"
     },
     "No Roof Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-17T02:32:38.719732+00:00"
+      "last_checked_at": "2026-12-21T02:43:11.912007+00:00"
     },
     "Nomad Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-17T10:03:42.534050+00:00"
+      "last_checked_at": "2026-12-21T02:43:13.322014+00:00"
     },
     "Nordeus (Take-Two Interactive Software)": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-17T10:03:46.334317+00:00"
+      "last_checked_at": "2026-12-21T02:43:18.130005+00:00"
     },
     "Obsidian Entertainment": {
       "negative_count": 0,
@@ -576485,7 +576533,7 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-17T02:32:33.907302+00:00"
+      "last_checked_at": "2026-12-21T02:43:07.475808+00:00"
     },
     "Playing History": {
       "negative_count": 0,
@@ -576512,9 +576560,9 @@
       "last_checked_at": "2026-12-19T18:33:41.796396+00:00"
     }
   },
-  "route_check_index": 186,
+  "route_check_index": 198,
   "stats": {
-    "candidates_seen": 29242,
+    "candidates_seen": 29245,
     "routes_verified": 143,
     "excluded": 122,
     "no_route": 10682,
@@ -576536,34 +576584,34 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-20T23:51:05.503277+00:00",
-      "last_success_at": "2026-12-20T23:57:25.125931+00:00",
+      "last_success_at": "2026-12-21T03:08:16.518698+00:00",
       "next_retry_at": null
     },
     "wikidata_game_developer_credits": {
-      "cycle": 205,
+      "cycle": 206,
       "cycle_additions": 0,
-      "empty_cycles": 192,
+      "empty_cycles": 193,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-12-20T23:14:01.025567+00:00",
+      "last_pass_completed_at": "2026-12-21T03:08:17.101975+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
       "last_pass_incomplete_candidates": 0,
       "cycle_candidate_entities": 0,
-      "consecutive_failures": 2,
-      "last_error": "RuntimeError: Wikidata batch failed safely: TimeoutError",
+      "consecutive_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-20T23:49:51.987109+00:00",
-      "last_success_at": "2026-12-20T23:02:45.792999+00:00",
-      "next_retry_at": "2026-12-20T23:59:51.987129+00:00"
+      "last_success_at": "2026-12-21T02:53:45.728915+00:00",
+      "next_retry_at": null
     },
     "wikidata_video_game_companies": {
-      "cycle": 253,
+      "cycle": 254,
       "cycle_additions": 0,
-      "empty_cycles": 52,
+      "empty_cycles": 53,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-12-20T23:57:29.863628+00:00",
+      "last_pass_completed_at": "2026-12-21T03:08:17.101975+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -576572,7 +576620,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-20T01:30:53.584270+00:00",
-      "last_success_at": "2026-12-20T23:43:57.904486+00:00",
+      "last_success_at": "2026-12-21T02:45:31.514883+00:00",
       "next_retry_at": null
     },
     "gamedevmap": {
@@ -576590,7 +576638,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-08T10:07:45.439016+00:00",
-      "last_success_at": "2026-12-20T23:56:05.138486+00:00",
+      "last_success_at": "2026-12-21T02:47:53.487521+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_industry": {
@@ -576608,13 +576656,13 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-19T22:21:38.722067+00:00",
-      "last_success_at": "2026-12-20T23:54:59.037023+00:00",
+      "last_success_at": "2026-12-21T02:46:46.016242+00:00",
       "next_retry_at": null
     },
     "igdb_companies": {
       "cycle": 22,
       "cycle_additions": 1,
-      "cycle_candidate_entities": 78,
+      "cycle_candidate_entities": 81,
       "empty_cycles": 0,
       "saturated": false,
       "complete": false,
@@ -576626,7 +576674,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-20T23:56:05.766043+00:00",
+      "last_success_at": "2026-12-21T02:47:54.922405+00:00",
       "next_retry_at": null
     },
     "scottish_games_industry": {
@@ -576644,7 +576692,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-20T20:10:46.179613+00:00",
-      "last_success_at": "2026-12-20T23:47:34.730113+00:00",
+      "last_success_at": "2026-12-21T02:49:57.204492+00:00",
       "next_retry_at": null
     }
   },
@@ -641736,6 +641784,18 @@
       "reason": "same_official_domain_different_entity_name",
       "status": "needs_review",
       "discovered_at": "2026-12-20T23:47:06.774784+00:00"
+    },
+    {
+      "qid": "IGDB:78427",
+      "name": "Kabomb",
+      "website": "https://kabomb.newgrounds.com/",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "entity_url": "https://www.igdb.com/companies/kabomb",
+      "related_candidate_qid": "IGDB:4442",
+      "reason": "same_official_domain_different_entity_name",
+      "status": "needs_review",
+      "discovered_at": "2026-12-21T02:47:55.487031+00:00"
     }
   ]
 }
