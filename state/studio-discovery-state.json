@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T19:51:54.458491+00:00",
+  "updated_at": "2026-12-22T22:52:06.715160+00:00",
   "feed_cursors": {
-    "wikidata_video_game_developers": "Q123597861",
-    "wikidata_game_developer_credits": "Q95",
+    "wikidata_video_game_developers": "Q4050746",
+    "wikidata_game_developer_credits": "",
     "wikidata_video_game_companies": "",
     "gamedevmap": "",
-    "wikidata_video_game_industry": "Q3281900",
+    "wikidata_video_game_industry": "Q3503991",
     "igdb_companies": "87928",
     "scottish_games_industry": "100"
   },
@@ -19,8 +19,8 @@
     "igdb_companies": true,
     "scottish_games_industry": false
   },
-  "feed_index": 2,
-  "cycle": 268,
+  "feed_index": 1,
+  "cycle": 269,
   "cycle_additions": 1,
   "empty_cycles": 0,
   "saturated": false,
@@ -576122,13 +576122,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:06.620265+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:20.996893+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:84678": {
       "qid": "IGDB:84678",
@@ -576146,13 +576146,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:06.620364+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:20.996920+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:84684": {
       "qid": "IGDB:84684",
@@ -576170,13 +576170,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:06.620382+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:20.996928+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:84732": {
       "qid": "IGDB:84732",
@@ -576194,13 +576194,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:06.620421+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:20.996934+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:84746": {
       "qid": "IGDB:84746",
@@ -576218,13 +576218,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:06.620867+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:20.996939+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:84770": {
       "qid": "IGDB:84770",
@@ -576242,13 +576242,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:06.620900+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:20.996944+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:84779": {
       "qid": "IGDB:84779",
@@ -576266,13 +576266,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:06.620921+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:20.996948+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:84892": {
       "qid": "IGDB:84892",
@@ -576290,13 +576290,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "retry",
       "discovered_at": "2026-12-22T04:12:06.621342+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:20.996953+00:00",
+      "next_check_at": "2026-12-29",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "robots-disallowed"
     },
     "IGDB:84938": {
       "qid": "IGDB:84938",
@@ -576314,13 +576314,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:32.841473+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:31.343566+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:84957": {
       "qid": "IGDB:84957",
@@ -576338,13 +576338,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:32.842250+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:31.343606+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:84959": {
       "qid": "IGDB:84959",
@@ -576362,13 +576362,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:32.842275+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:31.343617+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:84967": {
       "qid": "IGDB:84967",
@@ -576386,13 +576386,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:32.842558+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:31.343624+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:84970": {
       "qid": "IGDB:84970",
@@ -576410,13 +576410,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:32.842578+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:31.343630+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:85030": {
       "qid": "IGDB:85030",
@@ -576434,13 +576434,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:32.842875+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:31.343637+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85038": {
       "qid": "IGDB:85038",
@@ -576458,13 +576458,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:32.842894+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:31.343642+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85041": {
       "qid": "IGDB:85041",
@@ -576482,13 +576482,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "retry",
       "discovered_at": "2026-12-22T04:12:32.842914+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:31.343649+00:00",
+      "next_check_at": "2026-12-29",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "non-public-host-or-dns-failure"
     },
     "IGDB:85050": {
       "qid": "IGDB:85050",
@@ -576506,13 +576506,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:32.842937+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:34.057443+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85059": {
       "qid": "IGDB:85059",
@@ -576530,13 +576530,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:32.842952+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:34.057510+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:85064": {
       "qid": "IGDB:85064",
@@ -576554,13 +576554,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:32.842990+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:34.057520+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85150": {
       "qid": "IGDB:85150",
@@ -576578,13 +576578,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "retry",
       "discovered_at": "2026-12-22T04:12:32.843280+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:34.057529+00:00",
+      "next_check_at": "2026-12-29",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "robots-disallowed"
     },
     "IGDB:85172": {
       "qid": "IGDB:85172",
@@ -576602,13 +576602,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:32.843300+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:34.057537+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85261": {
       "qid": "IGDB:85261",
@@ -576626,13 +576626,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.309652+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:34.057544+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85303": {
       "qid": "IGDB:85303",
@@ -576650,13 +576650,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.310146+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:34.057550+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85308": {
       "qid": "IGDB:85308",
@@ -576674,13 +576674,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "retry",
       "discovered_at": "2026-12-22T04:12:33.310493+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:34.057556+00:00",
+      "next_check_at": "2026-12-29",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "robots-disallowed"
     },
     "IGDB:85323": {
       "qid": "IGDB:85323",
@@ -576698,13 +576698,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.310514+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:54.178679+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85343": {
       "qid": "IGDB:85343",
@@ -576722,13 +576722,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.310533+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:54.178735+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "relevant_career_page_unavailable"
     },
     "IGDB:85359": {
       "qid": "IGDB:85359",
@@ -576746,13 +576746,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.310549+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:54.178745+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85383": {
       "qid": "IGDB:85383",
@@ -576770,13 +576770,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.310568+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:54.178752+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85387": {
       "qid": "IGDB:85387",
@@ -576794,13 +576794,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.310587+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:54.178758+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85390": {
       "qid": "IGDB:85390",
@@ -576818,13 +576818,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.310858+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:54.178765+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85411": {
       "qid": "IGDB:85411",
@@ -576842,13 +576842,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.310880+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:54.178770+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85439": {
       "qid": "IGDB:85439",
@@ -576866,13 +576866,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "retry",
       "discovered_at": "2026-12-22T04:12:33.310897+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:50:54.178775+00:00",
+      "next_check_at": "2026-12-29",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "robots-disallowed"
     },
     "IGDB:85454": {
       "qid": "IGDB:85454",
@@ -576890,13 +576890,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.310917+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:02.904065+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85457": {
       "qid": "IGDB:85457",
@@ -576914,13 +576914,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:33.310930+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:02.904122+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:85470": {
       "qid": "IGDB:85470",
@@ -576938,13 +576938,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.310943+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:02.904133+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85514": {
       "qid": "IGDB:85514",
@@ -576962,13 +576962,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.311260+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:02.904140+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85556": {
       "qid": "IGDB:85556",
@@ -576986,13 +576986,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.311578+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:02.904150+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85579": {
       "qid": "IGDB:85579",
@@ -577010,13 +577010,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "retry",
       "discovered_at": "2026-12-22T04:12:33.311850+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:02.904158+00:00",
+      "next_check_at": "2026-12-29",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "robots-disallowed"
     },
     "IGDB:85633": {
       "qid": "IGDB:85633",
@@ -577034,13 +577034,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:33.773673+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:02.904164+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:85663": {
       "qid": "IGDB:85663",
@@ -577058,13 +577058,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.774314+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:02.904169+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85674": {
       "qid": "IGDB:85674",
@@ -577082,13 +577082,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.774334+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:05.990751+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85683": {
       "qid": "IGDB:85683",
@@ -577106,13 +577106,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.774350+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:05.990771+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85698": {
       "qid": "IGDB:85698",
@@ -577130,13 +577130,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:33.774368+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:05.990779+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:85708": {
       "qid": "IGDB:85708",
@@ -577154,13 +577154,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:33.774385+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:05.990787+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:85720": {
       "qid": "IGDB:85720",
@@ -577178,13 +577178,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.774401+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:05.990792+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85756": {
       "qid": "IGDB:85756",
@@ -577202,13 +577202,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.774678+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:05.990797+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85787": {
       "qid": "IGDB:85787",
@@ -577226,13 +577226,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.774702+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:05.990803+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85795": {
       "qid": "IGDB:85795",
@@ -577250,13 +577250,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.774718+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:05.990808+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85834": {
       "qid": "IGDB:85834",
@@ -577274,13 +577274,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.775032+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:09.606829+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85864": {
       "qid": "IGDB:85864",
@@ -577298,13 +577298,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.775057+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:09.606884+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85873": {
       "qid": "IGDB:85873",
@@ -577322,13 +577322,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.775073+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:09.606899+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85876": {
       "qid": "IGDB:85876",
@@ -577346,13 +577346,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:33.775089+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:09.606908+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85952": {
       "qid": "IGDB:85952",
@@ -577370,13 +577370,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:34.250535+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:09.606915+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:85953": {
       "qid": "IGDB:85953",
@@ -577394,13 +577394,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:34.250568+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:09.606921+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:85956": {
       "qid": "IGDB:85956",
@@ -577418,13 +577418,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.250584+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:09.606928+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85981": {
       "qid": "IGDB:85981",
@@ -577442,13 +577442,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.250606+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:09.606935+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:85997": {
       "qid": "IGDB:85997",
@@ -577466,13 +577466,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.250635+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:12.407984+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86097": {
       "qid": "IGDB:86097",
@@ -577490,13 +577490,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.251110+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:12.408040+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86102": {
       "qid": "IGDB:86102",
@@ -577514,13 +577514,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.251457+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:12.408051+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86137": {
       "qid": "IGDB:86137",
@@ -577538,13 +577538,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.252321+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:12.408063+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86149": {
       "qid": "IGDB:86149",
@@ -577562,13 +577562,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.252342+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:12.408070+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86163": {
       "qid": "IGDB:86163",
@@ -577586,13 +577586,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.252364+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:12.408077+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86173": {
       "qid": "IGDB:86173",
@@ -577610,13 +577610,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:34.252380+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:12.408084+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:86179": {
       "qid": "IGDB:86179",
@@ -577634,13 +577634,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:34.252429+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:12.408091+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:86204": {
       "qid": "IGDB:86204",
@@ -577658,13 +577658,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.252991+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:18.691552+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86234": {
       "qid": "IGDB:86234",
@@ -577682,13 +577682,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:34.253776+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:18.691580+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:86241": {
       "qid": "IGDB:86241",
@@ -577706,13 +577706,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:34.253795+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:18.691589+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:86243": {
       "qid": "IGDB:86243",
@@ -577730,13 +577730,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.253810+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:18.691598+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86256": {
       "qid": "IGDB:86256",
@@ -577754,13 +577754,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:34.253824+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:18.691604+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:86264": {
       "qid": "IGDB:86264",
@@ -577778,13 +577778,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:34.253844+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:18.691610+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:86285": {
       "qid": "IGDB:86285",
@@ -577802,13 +577802,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "retry",
       "discovered_at": "2026-12-22T04:12:34.707277+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:18.691617+00:00",
+      "next_check_at": "2026-12-29",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "robots-disallowed"
     },
     "IGDB:86291": {
       "qid": "IGDB:86291",
@@ -577826,13 +577826,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.707308+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:18.691622+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86315": {
       "qid": "IGDB:86315",
@@ -577850,13 +577850,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "retry",
       "discovered_at": "2026-12-22T04:12:34.707325+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:28.779444+00:00",
+      "next_check_at": "2026-12-29",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "non-public-host-or-dns-failure"
     },
     "IGDB:86335": {
       "qid": "IGDB:86335",
@@ -577874,13 +577874,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.707369+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:28.779505+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86351": {
       "qid": "IGDB:86351",
@@ -577898,13 +577898,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "retry",
       "discovered_at": "2026-12-22T04:12:34.707386+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:28.779521+00:00",
+      "next_check_at": "2026-12-29",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "http-status"
     },
     "IGDB:86358": {
       "qid": "IGDB:86358",
@@ -577922,13 +577922,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.707404+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:28.779529+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86363": {
       "qid": "IGDB:86363",
@@ -577946,13 +577946,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:34.707419+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:28.779537+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:86370": {
       "qid": "IGDB:86370",
@@ -577970,13 +577970,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.707434+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:28.779544+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86372": {
       "qid": "IGDB:86372",
@@ -577994,13 +577994,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.707448+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:28.779550+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86376": {
       "qid": "IGDB:86376",
@@ -578018,13 +578018,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:34.707461+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:28.779556+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:86389": {
       "qid": "IGDB:86389",
@@ -578042,13 +578042,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.707474+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:37.833965+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86390": {
       "qid": "IGDB:86390",
@@ -578066,13 +578066,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.707486+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:37.833993+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86392": {
       "qid": "IGDB:86392",
@@ -578090,13 +578090,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.707500+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:37.834001+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86394": {
       "qid": "IGDB:86394",
@@ -578114,13 +578114,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.707511+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:37.834007+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86417": {
       "qid": "IGDB:86417",
@@ -578138,13 +578138,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.707526+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:37.834012+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86418": {
       "qid": "IGDB:86418",
@@ -578162,13 +578162,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:34.707539+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:37.834018+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:86429": {
       "qid": "IGDB:86429",
@@ -578186,13 +578186,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.708316+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:37.834024+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86432": {
       "qid": "IGDB:86432",
@@ -578210,13 +578210,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.708332+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:37.834029+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86437": {
       "qid": "IGDB:86437",
@@ -578234,13 +578234,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:34.708347+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:46.582802+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:86438": {
       "qid": "IGDB:86438",
@@ -578258,13 +578258,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.708362+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:46.582861+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86439": {
       "qid": "IGDB:86439",
@@ -578282,13 +578282,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "excluded",
       "discovered_at": "2026-12-22T04:12:34.708376+00:00",
-      "checked_at": null,
+      "checked_at": "2026-12-22T22:51:46.582876+00:00",
       "next_check_at": null,
-      "attempts": 0,
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "portfolio_or_company_content_exclusion"
     },
     "IGDB:86441": {
       "qid": "IGDB:86441",
@@ -578306,13 +578306,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "retry",
       "discovered_at": "2026-12-22T04:12:34.708406+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:46.582884+00:00",
+      "next_check_at": "2026-12-29",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "robots-disallowed"
     },
     "IGDB:86443": {
       "qid": "IGDB:86443",
@@ -578330,13 +578330,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.708422+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:46.582890+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86444": {
       "qid": "IGDB:86444",
@@ -578354,13 +578354,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:34.708438+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:46.582896+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:86451": {
       "qid": "IGDB:86451",
@@ -578378,13 +578378,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "no_route",
       "discovered_at": "2026-12-22T04:12:34.708453+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:46.582903+00:00",
+      "next_check_at": "2027-03-22",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "no_explicit_speculative_route_found"
     },
     "IGDB:86475": {
       "qid": "IGDB:86475",
@@ -578402,13 +578402,13 @@
         "igdb_companies"
       ],
       "source_cycle": 22,
-      "status": "queued",
+      "status": "needs_review",
       "discovered_at": "2026-12-22T04:12:34.708471+00:00",
-      "checked_at": null,
-      "next_check_at": null,
-      "attempts": 0,
+      "checked_at": "2026-12-22T22:51:46.582909+00:00",
+      "next_check_at": "2027-01-21",
+      "attempts": 1,
       "cycle": 263,
-      "reason": null
+      "reason": "candidate_without_direct_game_development_evidence_on_official_site"
     },
     "IGDB:86479": {
       "qid": "IGDB:86479",
@@ -581951,7 +581951,8 @@
       "country_code": "",
       "company_type": "Developer",
       "sources_seen": [
-        "igdb_companies"
+        "igdb_companies",
+        "wikidata_video_game_developers"
       ],
       "source_cycle": 22,
       "status": "queued",
@@ -585057,6 +585058,28 @@
       "attempts": 0,
       "cycle": 265,
       "reason": null
+    },
+    "Q142871634": {
+      "qid": "Q142871634",
+      "entity_url": "https://www.wikidata.org/entity/Q142871634",
+      "name": "Nebule Games",
+      "website": "https://www.nebulegames.com/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "FR",
+      "company_type": "Developer",
+      "source_id": "wikidata_video_game_developers",
+      "sources_seen": [
+        "wikidata_video_game_developers"
+      ],
+      "source_cycle": 52,
+      "status": "queued",
+      "discovered_at": "2026-12-22T22:41:28.674621+00:00",
+      "checked_at": null,
+      "next_check_at": null,
+      "attempts": 0,
+      "cycle": 268,
+      "reason": null
     }
   },
   "route_checks": {
@@ -586576,67 +586599,67 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-19T00:40:21.771223+00:00"
+      "last_checked_at": "2026-12-22T22:29:50.863638+00:00"
     },
     "Virtual Programming": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-19T00:40:23.570964+00:00"
+      "last_checked_at": "2026-12-22T22:29:52.779583+00:00"
     },
     "Vyrex Interactive": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-19T00:40:25.300221+00:00"
+      "last_checked_at": "2026-12-22T22:29:54.391038+00:00"
     },
     "Walk The Frog Studio": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-19T00:40:27.609038+00:00"
+      "last_checked_at": "2026-12-22T22:29:57.174901+00:00"
     },
     "Winning Streak Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-19T00:40:31.107455+00:00"
+      "last_checked_at": "2026-12-22T22:30:01.158473+00:00"
     },
     "Wolfjaw Studios": {
       "negative_count": 0,
-      "gone_count": 0,
-      "last_result": "active",
-      "last_checked_at": "2026-12-19T00:40:32.506793+00:00"
+      "gone_count": 1,
+      "last_result": "gone",
+      "last_checked_at": "2026-12-22T22:30:02.522585+00:00"
     },
     "WolfPack Game Design": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-19T00:40:35.008861+00:00"
+      "last_checked_at": "2026-12-22T22:30:05.078374+00:00"
     },
     "Wonder Works Studio": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-19T00:40:36.349128+00:00"
+      "last_checked_at": "2026-12-22T22:30:06.442134+00:00"
     },
     "Wonderstorm": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-19T00:40:37.648505+00:00"
+      "last_checked_at": "2026-12-22T22:30:07.765028+00:00"
     },
     "Wushu Studios": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-19T00:40:39.435880+00:00"
+      "last_checked_at": "2026-12-22T22:30:10.026022+00:00"
     },
     "Yabu Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-19T02:42:55.046666+00:00"
+      "last_checked_at": "2026-12-22T22:30:11.879401+00:00"
     },
     "Yodo1": {
       "negative_count": 0,
@@ -587098,7 +587121,7 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-19T00:40:29.328296+00:00"
+      "last_checked_at": "2026-12-22T22:29:59.122667+00:00"
     },
     "Byte": {
       "negative_count": 0,
@@ -587185,13 +587208,13 @@
       "last_checked_at": "2026-12-21T23:06:35.401073+00:00"
     }
   },
-  "route_check_index": 330,
+  "route_check_index": 342,
   "stats": {
-    "candidates_seen": 29735,
+    "candidates_seen": 29736,
     "routes_verified": 143,
-    "excluded": 122,
-    "no_route": 10701,
-    "needs_review": 14802
+    "excluded": 123,
+    "no_route": 10724,
+    "needs_review": 14864
   },
   "source_stats": {
     "wikidata_video_game_developers": {
@@ -587205,20 +587228,20 @@
       "last_pass_candidates": 1,
       "last_pass_verified": 0,
       "last_pass_incomplete_candidates": 30,
-      "cycle_candidate_entities": 0,
+      "cycle_candidate_entities": 1,
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T10:02:52.182043+00:00",
-      "last_success_at": "2026-12-22T19:50:17.277487+00:00",
+      "last_success_at": "2026-12-22T22:50:20.576891+00:00",
       "next_retry_at": null
     },
     "wikidata_game_developer_credits": {
-      "cycle": 214,
+      "cycle": 215,
       "cycle_additions": 0,
-      "empty_cycles": 201,
+      "empty_cycles": 202,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-12-22T12:08:12.079873+00:00",
+      "last_pass_completed_at": "2026-12-22T22:52:06.703122+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -587227,16 +587250,16 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-22T19:30:38.901626+00:00",
-      "last_success_at": "2026-12-22T19:51:54.024069+00:00",
+      "last_success_at": "2026-12-22T22:35:55.376883+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_companies": {
-      "cycle": 265,
+      "cycle": 266,
       "cycle_additions": 0,
-      "empty_cycles": 64,
+      "empty_cycles": 65,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-12-22T19:51:54.450376+00:00",
+      "last_pass_completed_at": "2026-12-22T22:52:06.703122+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -587245,16 +587268,16 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-20T01:30:53.584270+00:00",
-      "last_success_at": "2026-12-22T19:31:55.171950+00:00",
+      "last_success_at": "2026-12-22T22:30:12.117008+00:00",
       "next_retry_at": null
     },
     "gamedevmap": {
-      "cycle": 12,
+      "cycle": 13,
       "cycle_additions": 0,
       "empty_cycles": 0,
       "saturated": false,
       "complete": true,
-      "last_pass_completed_at": "2026-12-22T19:51:54.450376+00:00",
+      "last_pass_completed_at": "2026-12-22T22:52:06.703122+00:00",
       "last_pass_status": "incomplete",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -587263,7 +587286,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-08T10:07:45.439016+00:00",
-      "last_success_at": "2026-12-22T19:34:19.676179+00:00",
+      "last_success_at": "2026-12-22T22:32:29.424106+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_industry": {
@@ -587281,7 +587304,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-22T11:55:42.812230+00:00",
-      "last_success_at": "2026-12-22T19:33:12.746530+00:00",
+      "last_success_at": "2026-12-22T22:31:22.615753+00:00",
       "next_retry_at": null
     },
     "igdb_companies": {
