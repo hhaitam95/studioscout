@@ -8426,7 +8426,7 @@
     "applicationUrl": "https://www.triangularpixels.net/jobs",
     "evidenceUrl": "https://www.triangularpixels.net/jobs",
     "notes": "Official studio-controlled page explicitly invites speculative applications. Evidence: speculative applications. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-22",
     "applicationResearch": {
       "routeType": "speculative",
       "submissionMethods": [
@@ -8438,7 +8438,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-18"
+      "nextReviewAt": "2027-03-22"
     }
   },
   {
@@ -8448,7 +8448,7 @@
     "applicationUrl": "https://job-boards.greenhouse.io/tripwireinteractive/jobs/8282003002",
     "evidenceUrl": "https://tripwireinteractive.com/careers",
     "notes": "Official studio-controlled page explicitly invites general applications. Evidence: General Application. Hiring geography is not inferred from headquarters. Automated route review: paused pending manual confirmation after the configured submission endpoint returned HTTP 404/410.",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-22",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -8460,13 +8460,13 @@
       "relatedApplicationUrls": [],
       "routeStatus": "paused",
       "sourceType": "employer_managed_career_platform",
-      "nextReviewAt": "2026-12-18",
+      "nextReviewAt": "2026-12-22",
       "routeReview": {
         "status": "pending",
         "reason": "submission_endpoint_unavailable",
         "firstDetectedAt": "2026-12-04",
-        "lastDetectedAt": "2026-12-18",
-        "consecutiveDetections": 3,
+        "lastDetectedAt": "2026-12-22",
+        "consecutiveDetections": 4,
         "originalRouteStatus": "active",
         "evidence": [
           {
@@ -8525,7 +8525,7 @@
     "applicationUrl": "https://twinharbour.teamtailor.com/jobs/6958619-unsolicited-application-twin-harbour-interactive/applications/new",
     "evidenceUrl": "https://twinharbour.teamtailor.com/jobs/6958619-unsolicited-application-twin-harbour-interactive/applications/new",
     "notes": "Official Teamtailor Unsolicited Application supports future opportunities and asks candidates to select Hamburg (Germany) or San Ġiljan (Malta), provide current residence and confirm work-permit status for Germany or Malta. Hybrid; this is not a worldwide-remote route.",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-22",
     "applicationResearch": {
       "routeType": "unsolicited",
       "submissionMethods": [
@@ -8540,7 +8540,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "studio_controlled_ats",
-      "nextReviewAt": "2027-03-18"
+      "nextReviewAt": "2027-03-22"
     }
   },
   {
@@ -8550,7 +8550,7 @@
     "applicationUrl": "https://saguenay.ubisoft.com/fr/emplois/",
     "evidenceUrl": "https://saguenay.ubisoft.com/fr/emplois/",
     "notes": "The official Ubisoft Saguenay careers page has a Candidature Spontanée section. It explicitly says that if the desired position is not advertised, applicants should send their CV and portfolio to rhsaguenay@ubisoft.com. The route is tied to the Saguenay studio; applicant-country and remote-work eligibility are not stated.",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-22",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -8564,7 +8564,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-18"
+      "nextReviewAt": "2027-03-22"
     }
   },
   {
@@ -8574,7 +8574,7 @@
     "applicationUrl": "https://job-boards.greenhouse.io/unknownworlds/jobs/7535230002",
     "evidenceUrl": "https://job-boards.greenhouse.io/unknownworlds/jobs/7535230002",
     "notes": "Official Greenhouse General Application accepts candidates for future opportunities. Team is globally distributed; eligible hiring countries are not listed. Work model: remote.",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-22",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -8586,7 +8586,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-18"
+      "nextReviewAt": "2027-03-22"
     }
   },
   {
@@ -8596,7 +8596,7 @@
     "applicationUrl": "https://www.uplift.games/careers/general-application",
     "evidenceUrl": "https://www.uplift.games/careers/general-application",
     "notes": "The official General Application is remote-first, but the studio does not publish a confirmed headquarters country on the reviewed pages. Applicants must live in and be authorized to work in the United States or United Kingdom.",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-22",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -8610,7 +8610,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-18"
+      "nextReviewAt": "2027-03-22"
     }
   },
   {
@@ -8653,7 +8653,7 @@
     "applicationUrl": "https://apply.workable.com/velanstudios/jobs/3417239",
     "evidenceUrl": "https://www.velanstudios.com/careers",
     "notes": "Official Careers page explicitly encourages applicants whose experience does not align perfectly with a listed vacancy to submit a General Application. The route is handled through Velan's Workable application form. The studio operates from Troy, New York and Toronto, Ontario; roles are hybrid, with a stated option of three days in the studio. Applicant-country eligibility should be confirmed for each role; US positions participate in E-Verify.",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-22",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -8667,7 +8667,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "employer_managed_career_platform",
-      "nextReviewAt": "2027-03-18"
+      "nextReviewAt": "2027-03-22"
     }
   },
   {
@@ -8677,7 +8677,7 @@
     "applicationUrl": "https://www.vertigo-games.com/jobs/",
     "evidenceUrl": "https://www.vertigo-games.com/jobs/",
     "notes": "Official Jobs page explicitly welcomes open applications and asks applicants to send a motivation letter, resume and/or portfolio to jobs@vertigo-games.com. HQ is Rotterdam; remote or applicant-country eligibility is not stated.",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-22",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -8689,7 +8689,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-18"
+      "nextReviewAt": "2027-03-22"
     }
   },
   {
@@ -8699,7 +8699,7 @@
     "applicationUrl": "https://vestgames.com/jobs/unsolicited-application/",
     "evidenceUrl": "https://vestgames.com/jobs/unsolicited-application/",
     "notes": "Official Unsolicited Application accepts candidates when no role is open. On-site, hybrid or remote; English required, German for full-time roles.",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-22",
     "applicationResearch": {
       "routeType": "unsolicited",
       "submissionMethods": [
@@ -8713,7 +8713,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-18"
+      "nextReviewAt": "2027-03-22"
     }
   },
   {
@@ -8723,7 +8723,7 @@
     "applicationUrl": "https://videoreality.de/team_gruendung/karriere",
     "evidenceUrl": "https://videoreality.de/team_gruendung/karriere",
     "notes": "Official studio-controlled page explicitly invites spontaneous applications. Evidence: Initiativbewerbung. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-22",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -8735,7 +8735,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-19"
+      "nextReviewAt": "2027-03-22"
     }
   },
   {
