@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T04:20:46.114360+00:00",
+  "updated_at": "2026-12-22T09:59:49.242593+00:00",
   "feed_cursors": {
     "wikidata_video_game_developers": "Q99968931",
     "wikidata_game_developer_credits": "",
     "wikidata_video_game_companies": "",
     "gamedevmap": "2301",
-    "wikidata_video_game_industry": "",
+    "wikidata_video_game_industry": "Q127248971",
     "igdb_companies": "86678",
-    "scottish_games_industry": ""
+    "scottish_games_industry": "100"
   },
   "feed_done": {
     "wikidata_video_game_developers": true,
@@ -19,8 +19,8 @@
     "igdb_companies": false,
     "scottish_games_industry": false
   },
-  "feed_index": 6,
-  "cycle": 264,
+  "feed_index": 4,
+  "cycle": 265,
   "cycle_additions": 1,
   "empty_cycles": 0,
   "saturated": false,
@@ -580508,74 +580508,74 @@
     "Stardust": {
       "negative_count": 0,
       "gone_count": 0,
-      "last_result": "active",
-      "last_checked_at": "2026-12-18T15:51:03.042829+00:00"
+      "last_result": "unknown",
+      "last_checked_at": "2026-12-22T09:36:08.604028+00:00"
     },
     "Starfish Studios": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-18T15:51:06.496694+00:00"
+      "last_checked_at": "2026-12-22T09:36:12.005744+00:00"
     },
     "StarPolar": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-18T15:51:09.354276+00:00"
+      "last_checked_at": "2026-12-22T09:36:14.520417+00:00"
     },
     "StickyStoneStudio": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-18T15:51:11.390779+00:00"
+      "last_checked_at": "2026-12-22T09:36:16.512229+00:00"
     },
     "Stitch Media": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-18T15:51:12.816309+00:00"
+      "last_checked_at": "2026-12-22T09:36:17.879449+00:00"
     },
     "Stormind Games": {
       "negative_count": 0,
       "gone_count": 0,
-      "last_result": "active",
-      "last_checked_at": "2026-12-18T15:51:14.892152+00:00"
+      "last_result": "unknown",
+      "last_checked_at": "2026-12-22T09:36:20.323536+00:00"
     },
     "Stranded Beast": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "unknown",
-      "last_checked_at": "2026-12-18T15:51:16.367919+00:00"
+      "last_checked_at": "2026-12-22T09:36:21.835686+00:00"
     },
     "Stratosphere Games": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "unknown",
-      "last_checked_at": "2026-12-18T15:51:20.541776+00:00"
+      "last_checked_at": "2026-12-22T09:36:26.216636+00:00"
     },
     "Streamline Studios": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-18T15:51:23.965584+00:00"
+      "last_checked_at": "2026-12-22T09:36:29.588268+00:00"
     },
     "Studio 316": {
       "negative_count": 0,
       "gone_count": 0,
-      "last_result": "active",
-      "last_checked_at": "2026-12-18T15:51:26.239536+00:00"
+      "last_result": "unknown",
+      "last_checked_at": "2026-12-22T09:36:31.441118+00:00"
     },
     "Studio 555": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-18T15:51:27.987782+00:00"
+      "last_checked_at": "2026-12-22T09:36:33.217247+00:00"
     },
     "Studios DRAMA": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-18T19:18:46.244642+00:00"
+      "last_checked_at": "2026-12-22T09:36:34.712878+00:00"
     },
     "Stunlock Studios": {
       "negative_count": 0,
@@ -581394,7 +581394,7 @@
       "last_checked_at": "2026-12-21T23:06:35.401073+00:00"
     }
   },
-  "route_check_index": 282,
+  "route_check_index": 294,
   "stats": {
     "candidates_seen": 29482,
     "routes_verified": 143,
@@ -581422,12 +581422,12 @@
       "next_retry_at": null
     },
     "wikidata_game_developer_credits": {
-      "cycle": 212,
+      "cycle": 213,
       "cycle_additions": 0,
-      "empty_cycles": 199,
+      "empty_cycles": 200,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-12-22T04:20:46.104293+00:00",
+      "last_pass_completed_at": "2026-12-22T09:59:49.236310+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -581436,16 +581436,16 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T19:31:37.795019+00:00",
-      "last_success_at": "2026-12-22T04:07:42.669071+00:00",
+      "last_success_at": "2026-12-22T09:43:29.995994+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_companies": {
-      "cycle": 261,
+      "cycle": 262,
       "cycle_additions": 0,
-      "empty_cycles": 60,
+      "empty_cycles": 61,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-12-22T04:20:46.104293+00:00",
+      "last_pass_completed_at": "2026-12-22T09:59:49.236310+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -581454,7 +581454,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-20T01:30:53.584270+00:00",
-      "last_success_at": "2026-12-22T04:02:20.070355+00:00",
+      "last_success_at": "2026-12-22T09:40:03.518949+00:00",
       "next_retry_at": null
     },
     "gamedevmap": {
@@ -581490,7 +581490,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-19T22:21:38.722067+00:00",
-      "last_success_at": "2026-12-22T04:11:00.735917+00:00",
+      "last_success_at": "2026-12-22T09:59:48.812521+00:00",
       "next_retry_at": null
     },
     "igdb_companies": {
@@ -581526,7 +581526,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-20T20:10:46.179613+00:00",
-      "last_success_at": "2026-12-22T04:12:31.971369+00:00",
+      "last_success_at": "2026-12-22T09:38:36.448238+00:00",
       "next_retry_at": null
     }
   },
