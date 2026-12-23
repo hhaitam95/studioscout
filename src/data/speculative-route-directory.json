@@ -176,7 +176,7 @@
     "applicationUrl": "https://www.aarise.games/jobs/",
     "evidenceUrl": "https://www.aarise.games/jobs/",
     "notes": "Official Jobs page invites spontaneous applications and provides a form; asks for a CV and portfolio/showreel. Studio is in La Rochelle; listed roles are on-site or hybrid.",
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-23",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -188,7 +188,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-12"
+      "nextReviewAt": "2027-03-23"
     }
   },
   {
@@ -232,7 +232,7 @@
     "applicationUrl": "https://abbeygames.com/jobs/",
     "evidenceUrl": "https://abbeygames.com/jobs/",
     "notes": "Official studio-controlled page explicitly invites open applications. Evidence: Open applications. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-23",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -244,7 +244,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-12"
+      "nextReviewAt": "2027-03-23"
     }
   },
   {
@@ -254,7 +254,7 @@
     "applicationUrl": "https://www.about-fun.com/jobs-open-application",
     "evidenceUrl": "https://www.about-fun.com/jobs",
     "notes": "Official studio-controlled page explicitly invites open applications. Evidence: Open Application. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-23",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -266,7 +266,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-19"
+      "nextReviewAt": "2027-03-23"
     }
   },
   {
@@ -276,7 +276,7 @@
     "applicationUrl": "https://www.abrakam.com/contact",
     "evidenceUrl": "https://www.abrakam.com/careers",
     "notes": "Official Careers page links a “Spontaneous apply” route and invites candidates whose profile does not match a current opening to send a CV and portfolio. The official Contact page explicitly identifies careers@abrakam.com for spontaneous applications and includes “Job application” in its enquiry form. The company is based at an official address in Angleur, Liège; remote and applicant-country eligibility are not stated.",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-23",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -293,7 +293,7 @@
       ],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-19"
+      "nextReviewAt": "2027-03-23"
     }
   },
   {
@@ -327,7 +327,7 @@
     "applicationUrl": "https://www.abyssal-interactive.com/en/careers",
     "evidenceUrl": "https://www.abyssal-interactive.com/en/careers",
     "notes": "Official careers page invites spontaneous applications if no listed role fits. Current freelance roles are remote; speculative applicant eligibility is not stated.",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-23",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -339,7 +339,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-19"
+      "nextReviewAt": "2027-03-23"
     }
   },
   {
@@ -349,7 +349,7 @@
     "applicationUrl": "https://adeninteractive.com/careers/",
     "evidenceUrl": "https://adeninteractive.com/careers/",
     "notes": "Official careers page invites spontaneous applications for roles in Portugal or remote, including full-time, part-time, contract and freelance.",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-23",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -363,7 +363,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-19"
+      "nextReviewAt": "2027-03-23"
     }
   },
   {
@@ -397,7 +397,7 @@
     "applicationUrl": "https://aetherstudios.com/vacancy/general-application/",
     "evidenceUrl": "https://aetherstudios.com/vacancy/general-application/",
     "notes": "Official Jobs page lists a General Application and explicitly asks applicants to email jobs@aetherstudios.com with a resume, portfolio and cover letter. The form/page asks candidates to describe how they see themselves fitting into the team. The application page does not state remote or applicant-country eligibility.",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-23",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -419,7 +419,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-19"
+      "nextReviewAt": "2027-03-23"
     }
   },
   {
@@ -429,7 +429,7 @@
     "applicationUrl": "https://www.aethrastudios.com/careers/",
     "evidenceUrl": "https://www.aethrastudios.com/careers/",
     "notes": "Official Careers page explicitly invites open applications by email to jobs@aethrastudios.com, with a portfolio and the type of work the applicant wants to do. Current listed roles are remote across Europe with CET overlap.",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-23",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -443,7 +443,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-19"
+      "nextReviewAt": "2027-03-23"
     }
   },
   {
@@ -453,7 +453,7 @@
     "applicationUrl": "https://agate.id/job/open-application-lead-3d-artist/",
     "evidenceUrl": "https://agate.id/job/open-application-lead-3d-artist/",
     "notes": "Official Open Application pages place candidates into Agate's future-role pool. These are discipline-specific listings for Lead 3D Artist, Technical Artist, 3D Artist and 2D Artist rather than an unrestricted general application. The primary route is the Lead 3D Artist pool; the additional official discipline-specific routes are linked as related application URLs. The pages describe a hybrid work system.",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-23",
     "applicationResearch": {
       "routeType": "discipline_specific",
       "submissionMethods": [
@@ -476,7 +476,7 @@
       ],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-19"
+      "nextReviewAt": "2027-03-23"
     }
   },
   {
@@ -6798,8 +6798,7 @@
       "routeStatus": "active",
       "sourceType": "official_company_site",
       "nextReviewAt": "2027-03-21"
-    },
-    "addedAt": "2026-12-19T09:03:28Z"
+    }
   },
   {
     "name": "Sencorp Games",
@@ -8542,6 +8541,29 @@
       "sourceType": "studio_controlled_ats",
       "nextReviewAt": "2027-03-22"
     }
+  },
+  {
+    "name": "Two Tails",
+    "country": "Not stated",
+    "websiteUrl": "https://www.two-tails.com/",
+    "applicationUrl": "https://www.two-tails.com/jobs/",
+    "evidenceUrl": "https://www.two-tails.com/jobs/",
+    "notes": "Official studio-controlled page explicitly invites speculative applications. Evidence: speculative applications. Hiring geography is not inferred from headquarters.",
+    "checkedAt": "2026-12-23",
+    "applicationResearch": {
+      "routeType": "speculative",
+      "submissionMethods": [
+        "website_form"
+      ],
+      "workModel": "not_stated",
+      "eligibleLocations": [],
+      "disciplineScope": [],
+      "relatedApplicationUrls": [],
+      "routeStatus": "active",
+      "sourceType": "official_company_site",
+      "nextReviewAt": "2027-03-23"
+    },
+    "addedAt": "2026-12-23T03:21:02Z"
   },
   {
     "name": "Ubisoft Saguenay",

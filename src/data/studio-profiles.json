@@ -17013,6 +17013,31 @@
     "scale": "AA",
     "scaleBasis": "recorded"
   },
+  "Two Tails": {
+    "description": "Not yet researched. The studio was identified through public game-industry data and has an application route verified on its official site.",
+    "headquarters": {
+      "city": null,
+      "country": "Not stated",
+      "countryCode": "",
+      "label": "Not disclosed · IGDB"
+    },
+    "otherLocations": [],
+    "companyType": [
+      "Developer"
+    ],
+    "ownership": "Not yet researched",
+    "parentCompany": null,
+    "industryScale": "Mixed / Unclassified",
+    "teamSize": "Not disclosed",
+    "teamSizeAsOf": null,
+    "focus": [],
+    "popularGames": [],
+    "profileSources": [
+      "https://www.igdb.com/companies/two-tails",
+      "https://www.two-tails.com/"
+    ],
+    "applicationLocation": "Not specified · confirm on the official application route"
+  },
   "Ubisoft Saguenay": {
     "description": "Ubisoft's Saguenay development studio in Québec, part of the company's Canadian studio network. The studio has contributed to large Ubisoft productions and officially identifies NFL Primetime Fantasy as a project it spearheaded.",
     "headquarters": {
