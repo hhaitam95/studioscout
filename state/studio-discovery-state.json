@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T11:15:37.572705+00:00",
+  "updated_at": "2026-12-23T16:13:49.871482+00:00",
   "feed_cursors": {
-    "wikidata_video_game_developers": "Q115257433",
+    "wikidata_video_game_developers": "Q18352597",
     "wikidata_game_developer_credits": "",
     "wikidata_video_game_companies": "",
-    "gamedevmap": "",
-    "wikidata_video_game_industry": "Q105221824",
-    "igdb_companies": "442",
-    "scottish_games_industry": "100"
+    "gamedevmap": "101",
+    "wikidata_video_game_industry": "Q106753220",
+    "igdb_companies": "783",
+    "scottish_games_industry": "200"
   },
   "feed_done": {
     "wikidata_video_game_developers": false,
@@ -20,7 +20,7 @@
     "scottish_games_industry": false
   },
   "feed_index": 1,
-  "cycle": 273,
+  "cycle": 274,
   "cycle_additions": 0,
   "empty_cycles": 0,
   "saturated": false,
@@ -585095,6 +585095,30 @@
       "attempts": 1,
       "cycle": 268,
       "reason": "http-status"
+    },
+    "IGDB:584": {
+      "qid": "IGDB:584",
+      "source_cursor": "584",
+      "entity_url": "https://www.igdb.com/companies/sandlot-games",
+      "source_id": "igdb_companies",
+      "source_name": "IGDB",
+      "name": "Sandlot Games",
+      "website": "https://sandlotgames.digitalchocolate.net/",
+      "country": "Not stated",
+      "hq_city": "",
+      "country_code": "",
+      "company_type": "Developer",
+      "sources_seen": [
+        "igdb_companies"
+      ],
+      "source_cycle": 23,
+      "status": "retry",
+      "discovered_at": "2026-12-23T15:56:16.923656+00:00",
+      "checked_at": "2026-12-23T16:13:49.765185+00:00",
+      "next_check_at": "2026-12-30",
+      "attempts": 1,
+      "cycle": 273,
+      "reason": "non-public-host-or-dns-failure"
     }
   },
   "route_checks": {
@@ -585180,25 +585204,25 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-19T14:43:03.810391+00:00"
+      "last_checked_at": "2026-12-23T15:51:51.762639+00:00"
     },
     "Blowfish Studios": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-19T14:43:05.249274+00:00"
+      "last_checked_at": "2026-12-23T15:51:53.170620+00:00"
     },
     "Bossa Studios": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-19T14:43:12.573943+00:00"
+      "last_checked_at": "2026-12-23T15:51:59.645575+00:00"
     },
     "Brave At Night": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-19T14:43:15.646900+00:00"
+      "last_checked_at": "2026-12-23T15:52:02.924118+00:00"
     },
     "Chimera Entertainment": {
       "negative_count": 0,
@@ -585263,8 +585287,8 @@
     "BetaDwarf": {
       "negative_count": 0,
       "gone_count": 0,
-      "last_result": "active",
-      "last_checked_at": "2026-12-19T14:42:56.101056+00:00"
+      "last_result": "unknown",
+      "last_checked_at": "2026-12-23T15:51:45.271526+00:00"
     },
     "Binary Impacts": {
       "negative_count": 0,
@@ -585276,7 +585300,7 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-19T14:43:10.759913+00:00"
+      "last_checked_at": "2026-12-23T15:51:58.319867+00:00"
     },
     "Box Dragon (Coffee Stain)": {
       "negative_count": 0,
@@ -586878,31 +586902,31 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "unknown",
-      "last_checked_at": "2026-12-19T14:42:56.454706+00:00"
+      "last_checked_at": "2026-12-23T15:51:45.600996+00:00"
     },
     "Binary Impact GmbH": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-19T14:43:00.890015+00:00"
+      "last_checked_at": "2026-12-23T15:51:48.601393+00:00"
     },
     "Blacc Studios": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-19T14:43:02.394511+00:00"
+      "last_checked_at": "2026-12-23T15:51:50.391391+00:00"
     },
     "Bonfire Studios": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-19T14:43:08.327982+00:00"
+      "last_checked_at": "2026-12-23T15:51:56.064414+00:00"
     },
     "Box Dragon": {
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-19T14:43:14.226467+00:00"
+      "last_checked_at": "2026-12-23T15:52:01.523480+00:00"
     },
     "ByteRockers' Games": {
       "negative_count": 0,
@@ -587214,7 +587238,7 @@
       "negative_count": 0,
       "gone_count": 0,
       "last_result": "active",
-      "last_checked_at": "2026-12-19T18:33:41.796396+00:00"
+      "last_checked_at": "2026-12-23T15:52:05.456913+00:00"
     },
     "Selene Games": {
       "negative_count": 0,
@@ -587223,9 +587247,9 @@
       "last_checked_at": "2026-12-21T23:06:35.401073+00:00"
     }
   },
-  "route_check_index": 43,
+  "route_check_index": 55,
   "stats": {
-    "candidates_seen": 29737,
+    "candidates_seen": 29739,
     "routes_verified": 144,
     "excluded": 124,
     "no_route": 10806,
@@ -587243,20 +587267,20 @@
       "last_pass_candidates": 2,
       "last_pass_verified": 0,
       "last_pass_incomplete_candidates": 31,
-      "cycle_candidate_entities": 0,
+      "cycle_candidate_entities": 1,
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T10:02:52.182043+00:00",
-      "last_success_at": "2026-12-23T11:15:37.137382+00:00",
+      "last_success_at": "2026-12-23T16:13:49.311178+00:00",
       "next_retry_at": null
     },
     "wikidata_game_developer_credits": {
-      "cycle": 219,
+      "cycle": 220,
       "cycle_additions": 0,
-      "empty_cycles": 206,
+      "empty_cycles": 207,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-12-23T11:15:37.566935+00:00",
+      "last_pass_completed_at": "2026-12-23T16:13:49.864786+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -587265,16 +587289,16 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-23T07:23:15.339260+00:00",
-      "last_success_at": "2026-12-23T11:07:41.428642+00:00",
+      "last_success_at": "2026-12-23T16:02:06.552959+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_companies": {
-      "cycle": 270,
+      "cycle": 271,
       "cycle_additions": 0,
-      "empty_cycles": 69,
+      "empty_cycles": 70,
       "saturated": true,
       "complete": false,
-      "last_pass_completed_at": "2026-12-23T11:15:37.566935+00:00",
+      "last_pass_completed_at": "2026-12-23T16:13:49.864786+00:00",
       "last_pass_status": "saturated",
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
@@ -587283,7 +587307,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-20T01:30:53.584270+00:00",
-      "last_success_at": "2026-12-23T11:01:55.965637+00:00",
+      "last_success_at": "2026-12-23T15:53:51.988633+00:00",
       "next_retry_at": null
     },
     "gamedevmap": {
@@ -587301,7 +587325,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-11-08T10:07:45.439016+00:00",
-      "last_success_at": "2026-12-23T11:04:11.993876+00:00",
+      "last_success_at": "2026-12-23T15:56:14.986935+00:00",
       "next_retry_at": null
     },
     "wikidata_video_game_industry": {
@@ -587319,13 +587343,13 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-22T11:55:42.812230+00:00",
-      "last_success_at": "2026-12-23T11:03:05.172607+00:00",
+      "last_success_at": "2026-12-23T15:55:07.576622+00:00",
       "next_retry_at": null
     },
     "igdb_companies": {
       "cycle": 23,
       "cycle_additions": 0,
-      "cycle_candidate_entities": 0,
+      "cycle_candidate_entities": 1,
       "empty_cycles": 0,
       "saturated": false,
       "complete": false,
@@ -587337,7 +587361,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-23T11:04:12.164368+00:00",
+      "last_success_at": "2026-12-23T15:56:16.496111+00:00",
       "next_retry_at": null
     },
     "scottish_games_industry": {
@@ -587352,11 +587376,11 @@
       "last_pass_candidates": 0,
       "last_pass_verified": 0,
       "last_pass_incomplete_candidates": 25,
-      "consecutive_failures": 2,
-      "last_error": "RuntimeError: Scottish Games Industry file index unavailable: robots-disallowed",
+      "consecutive_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-23T11:04:12.583902+00:00",
-      "last_success_at": "2026-12-22T17:18:45.169380+00:00",
-      "next_retry_at": "2026-12-23T11:14:12.583915+00:00"
+      "last_success_at": "2026-12-23T15:58:18.691945+00:00",
+      "next_retry_at": null
     }
   },
   "identity_review_queue": [
@@ -653047,6 +653071,18 @@
       "reason": "same_official_domain_different_entity_name",
       "status": "needs_review",
       "discovered_at": "2026-12-23T00:50:28.254359+00:00"
+    },
+    {
+      "qid": "Q142885005",
+      "name": "Q142885005",
+      "website": "https://web.archive.org/web/20011130034540/http://pinjata.com",
+      "source_id": "wikidata_video_game_developers",
+      "source_name": "",
+      "entity_url": "https://www.wikidata.org/entity/Q142885005",
+      "related_candidate_qid": "Q964885",
+      "reason": "same_official_domain_different_entity_name",
+      "status": "needs_review",
+      "discovered_at": "2026-12-23T16:12:40.516453+00:00"
     }
   ]
 }
