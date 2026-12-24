@@ -3787,7 +3787,7 @@
     "applicationUrl": "https://www.innogames.com/career/career-starters/index.html",
     "evidenceUrl": "https://www.innogames.com/career/faq/index.html",
     "notes": "Official studio-controlled page explicitly invites unsolicited applications. Evidence: unsolicited application. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-24",
     "applicationResearch": {
       "routeType": "unsolicited",
       "submissionMethods": [
@@ -3799,7 +3799,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-20"
+      "nextReviewAt": "2027-03-24"
     }
   },
   {
@@ -3809,7 +3809,7 @@
     "applicationUrl": "https://www.insanitycrew.com/contact-us",
     "evidenceUrl": "https://www.insanitycrew.com/contact-us",
     "notes": "Official studio-controlled page explicitly invites general applications. Evidence: submit your resume for consideration in future positions. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-24",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -3821,7 +3821,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-20"
+      "nextReviewAt": "2027-03-24"
     }
   },
   {
@@ -3831,7 +3831,7 @@
     "applicationUrl": "https://www.invictus.com/menu/contact/menu/Careers/",
     "evidenceUrl": "https://www.invictus.com/menu/contact/",
     "notes": "Official studio-controlled page explicitly invites discipline specific applications. Evidence: expression of interest. Hiring geography is not inferred from headquarters. Automated route review: paused pending manual confirmation after the configured submission endpoint returned HTTP 404/410.",
-    "checkedAt": "2026-12-16",
+    "checkedAt": "2026-12-24",
     "applicationResearch": {
       "routeType": "discipline_specific",
       "submissionMethods": [
@@ -3843,13 +3843,13 @@
       "relatedApplicationUrls": [],
       "routeStatus": "paused",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2026-12-16",
+      "nextReviewAt": "2026-12-24",
       "routeReview": {
         "status": "pending",
         "reason": "submission_endpoint_unavailable",
         "firstDetectedAt": "2026-11-29",
-        "lastDetectedAt": "2026-12-16",
-        "consecutiveDetections": 3,
+        "lastDetectedAt": "2026-12-24",
+        "consecutiveDetections": 4,
         "originalRouteStatus": "active",
         "evidence": [
           {
@@ -3868,7 +3868,7 @@
     "applicationUrl": "https://apply.ioi.dk/jobs/2380320-unsolicited-applications/1a0498c3-c941-4b03-a29a-56535ccf9011",
     "evidenceUrl": "https://ioi.dk/careers?panel=j",
     "notes": "Official careers page links an Unsolicited Applications listing on IOI's Teamtailor platform. The listing explicitly invites unsolicited applications, accepts a resume, cover letter and optional portfolio, and keeps applications on file for future openings. It lists Copenhagen, Malmö, Barcelona and Brighton as locations and says opportunities are based in the studio network including Istanbul; the listing is marked hybrid and states that onsite work is expected.",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-24",
     "applicationResearch": {
       "routeType": "unsolicited",
       "submissionMethods": [
@@ -3886,7 +3886,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "employer_managed_career_platform",
-      "nextReviewAt": "2027-03-20"
+      "nextReviewAt": "2027-03-24"
     }
   },
   {
@@ -3896,7 +3896,7 @@
     "applicationUrl": "https://www.ironfoxgames.com/careers",
     "evidenceUrl": "https://www.ironfoxgames.com/careers",
     "notes": "Official studio-controlled page explicitly invites general applications. Evidence: General Application. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-24",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -3908,7 +3908,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-20"
+      "nextReviewAt": "2027-03-24"
     }
   },
   {
@@ -3918,7 +3918,7 @@
     "applicationUrl": "https://ironrootgames.com/",
     "evidenceUrl": "https://ironrootgames.com/",
     "notes": "Official studio-controlled page explicitly invites speculative applications. Evidence: speculative applications. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-24",
     "applicationResearch": {
       "routeType": "speculative",
       "submissionMethods": [
@@ -3930,7 +3930,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-20"
+      "nextReviewAt": "2027-03-24"
     }
   },
   {
@@ -3940,7 +3940,7 @@
     "applicationUrl": "https://join.com/companies/iterationonecom/spontaneous-application",
     "evidenceUrl": "https://www.iterationone.com/",
     "notes": "The official homepage links its Career section directly to the employer's JOIN recruitment page. The JOIN page includes a dedicated Spontaneous Application and explicitly says there may be no suitable job available now, but candidates' skills may match a future role; it invites applicants to upload a CV and cover letter. Iteration One is a self-funded independent gaming studio and publisher in Karlsruhe, developing free-to-play mobile idle/tycoon games. Its live title Nightclub Tycoon is described by the employer as having been played by millions. The employer profile lists 1–10 employees. Current listed positions are in Karlsruhe, but the open application itself does not state work model or applicant-country eligibility.",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-24",
     "applicationResearch": {
       "routeType": "spontaneous",
       "submissionMethods": [
@@ -3963,7 +3963,7 @@
       ],
       "routeStatus": "active",
       "sourceType": "employer_managed_career_platform",
-      "nextReviewAt": "2027-03-20"
+      "nextReviewAt": "2027-03-24"
     }
   },
   {
@@ -3973,7 +3973,7 @@
     "applicationUrl": "https://jobs.lever.co/kabam/d62974d9-8d92-4c7b-8d56-8ee23d35904d",
     "evidenceUrl": "https://jobs.lever.co/kabam/d62974d9-8d92-4c7b-8d56-8ee23d35904d",
     "notes": "Official Lever General Application invites resumes for future consideration when no perfect role is available. The current listing is full-time, on-site in Vancouver and says applicants must already be in one of Kabam's studio cities or plan to relocate. The company lists offices in Vancouver, Montreal and Charlottetown (Canada), Los Angeles and San Francisco (United States), and Seoul (South Korea). This is not a remote application route.",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-24",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -3995,7 +3995,7 @@
       ],
       "routeStatus": "active",
       "sourceType": "employer_managed_career_platform",
-      "nextReviewAt": "2027-03-20"
+      "nextReviewAt": "2027-03-24"
     }
   },
   {
@@ -4005,7 +4005,7 @@
     "applicationUrl": "https://katal.games/careers/",
     "evidenceUrl": "https://katal.games/careers/",
     "notes": "Official careers page says there are no open roles but welcomes open applications by email with a CV or portfolio and a note about the candidate's interests.",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-24",
     "applicationResearch": {
       "routeType": "open",
       "submissionMethods": [
@@ -4017,7 +4017,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-20"
+      "nextReviewAt": "2027-03-24"
     }
   },
   {
@@ -4051,7 +4051,7 @@
     "applicationUrl": "https://www.kerberos-productions.com/",
     "evidenceUrl": "https://www.kerberos-productions.com/",
     "notes": "Official studio-controlled page explicitly invites general applications. Evidence: General Applications. Hiring geography is not inferred from headquarters.",
-    "checkedAt": "2026-12-16",
+    "checkedAt": "2026-12-24",
     "applicationResearch": {
       "routeType": "general",
       "submissionMethods": [
@@ -4063,7 +4063,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-16"
+      "nextReviewAt": "2027-03-24"
     }
   },
   {
@@ -4073,7 +4073,7 @@
     "applicationUrl": "https://www.kiagu.com/careers",
     "evidenceUrl": "https://www.kiagu.com/careers",
     "notes": "Official Careers page explicitly welcomes unsolicited applications at contact@kiagu.com and provides an application form for CVs and work samples. Studio is remote-first and headquartered in Seoul; applicant-country eligibility is not explicitly stated.",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-24",
     "applicationResearch": {
       "routeType": "unsolicited",
       "submissionMethods": [
@@ -4095,7 +4095,7 @@
       "relatedApplicationUrls": [],
       "routeStatus": "active",
       "sourceType": "official_company_site",
-      "nextReviewAt": "2027-03-20"
+      "nextReviewAt": "2027-03-24"
     }
   },
   {
